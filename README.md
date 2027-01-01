@@ -1,134 +1,118 @@
-# 🎬 Viral Reel Studio
+# Viral Reel Studio: make YouTube Shorts and Reels with code
 
-An automated, AI-powered short-form video creation workspace optimized for **Instagram Reels, YouTube Shorts, and TikTok**.
+Viral Reel Studio builds vertical 1080x1920 story videos from code. Remotion and three.js draw the characters and sets, Edge TTS or ElevenLabs reads the script, Whisper times the captions to each word, and FFmpeg handles cuts and mixing.
 
-> 📖 **Quick Links**:
-> - [WORKFLOW_GUIDE.md](file:///Users/nainik/Documents/Nainik/Nainik2509/Projects/Viral%20Reel%20Studio/WORKFLOW_GUIDE.md) — Complete 4-tool pipeline guide & commands.
-> - [REEL_STYLE_GUIDE.md](file:///Users/nainik/Documents/Nainik/Nainik2509/Projects/Viral%20Reel%20Studio/REEL_STYLE_GUIDE.md) — Reverse-engineered video editing, typography, transitions & pacing rules.
-> - [STYLE_PROFILE.md](STYLE_PROFILE.md) — Measured style from 8 reference Shorts + your brand-layer slots.
-> - [THUMBNAIL_STYLE_GUIDE.md](file:///Users/nainik/Documents/Nainik/Nainik2509/Projects/Viral%20Reel%20Studio/THUMBNAIL_STYLE_GUIDE.md) — High-CTR thumbnail formulas, visual hooks & color theory.
-> - [POSTING_TIMING_GUIDE.md](POSTING_TIMING_GUIDE.md) — Best times to post Reels & Shorts: India (IST), global (local time) and whole-world UTC overlap.
+It runs the [Doodle Story Tales](https://www.youtube.com/@DoodleStoryTalesOfficial) channel.
 
-## 🛠️ The 4 Core Tools
+> **Channel rules for @DoodleStoryTalesOfficial** live in the sibling project `../claude-shorts-animation-refined/claude-animated-shorts-main/`. Read `GROWTH-RULES.md` first (it wins on topic, hook, ending, packaging and publishing). Start each story from `MASTER-PROMPT.md`, fill `CRAFT-CARD.md` in every script, and check `VISUAL-TOOLKITS.md` before using `lemo-opuscar`, `pixelfx` or `video-shotcraft`.
 
-| Tool | Purpose | Primary Command / Location |
-|---|---|---|
-| **Hyperframes** | Agent-native Motion Graphics, Kinetic Titles & HTML/CSS/GSAP Video Overlays | `npx hyperframes` / `motion_graphics/` |
-| **FFmpeg** | Video trimming, 9:16 vertical cropping, audio mixing, and subtitle burn-in | `/opt/homebrew/bin/ffmpeg` / `scripts/video_processor.py` |
-| **Whisper** | Automatic speech-to-text and synchronized subtitle (`.srt`/`.vtt`) generation | `./.venv/bin/whisper` / `scripts/subtitles.py` |
-| **Edge AI & ElevenLabs** | Neural voiceovers (Free Edge-TTS or Hyper-Realistic ElevenLabs) | `scripts/voiceover.py` / `reel_studio.py voiceover` |
+## What do I need to run it?
 
----
-
-## 📁 Workspace Directory Structure
-
-```text
-Viral Reel Studio/
-├── Raw footage/          <- Place your camera clips, screen recordings, B-roll here
-├── style reference/      <- Place reference videos, aesthetic benchmarks, moodboards
-├── export/               <- Organized sub-folders per finished Reel (e.g. GTA_6_Launch_Eve, The_Shopkeeper_Fake_500_Note)
-│   └── <Reel_Name>/      <- Dedicated export directory per produced Reel:
-│       ├── <reel>_viral_short.mp4  <- Final 9:16 rendered short (H.264 / AAC)
-│       ├── thumbnail.png           <- High-CTR 1080x1920 thumbnail / cover
-│       ├── voiceover.mp3           <- Master voiceover track
-│       ├── subtitles.srt           <- Synced SRT subtitles
-│       ├── preview_player.html     <- Interactive browser preview player
-│       └── YOUTUBE_METADATA.md     <- Complete YouTube/Instagram metadata & SEO kit
-├── motion_graphics/      <- Hyperframes motion graphics projects & animated titles
-├── audio/                <- Working audio files & background music
-├── subtitles/            <- Working subtitle files
-├── scripts/              <- Individual tool wrappers (voiceover, subtitles, video processor)
-└── reel_studio.py        <- Master pipeline CLI orchestrating all 4 tools
-```
-
-> ⚠️ **File Hygiene Policy:** Keep root `export/` clean. Every completed reel must live inside its own `export/<Reel_Name>/` folder containing only the final video, thumbnail, voiceover, subtitles, and `YOUTUBE_METADATA.md`. All temporary/scratch cuts and intermediate frames should be cleaned up after export.
-
----
-
-## 🚀 How to Use Each Tool
-
-### 1. Voiceover (Edge AI & ElevenLabs)
-Generates natural voiceovers with adjustable pace and pitch:
+- macOS with FFmpeg from Homebrew (`/opt/homebrew/bin/ffmpeg`)
+- Node.js
+- Python 3.12
 
 ```bash
-# Edge AI (Free, neural)
-./.venv/bin/python scripts/voiceover.py --text "वायरल रील स्टूडियो में आपका स्वागत है।" --voice hi-male -o audio/voice.mp3
-
-# ElevenLabs (Hyper-realistic)
-export ELEVENLABS_API_KEY="your_api_key"
-./.venv/bin/python scripts/voiceover.py --engine elevenlabs --voice adam --text "Stop editing reels manually. Here is the automation trick." -o audio/voice.mp3
-
-# List available voices across both engines
-./.venv/bin/python scripts/voiceover.py --list-voices
+npm install
 ```
-
----
-
-### 2. Whisper (Automatic Subtitles)
-Transcribe any video or audio file to generate timestamped `.srt` subtitles:
 
 ```bash
-# Transcribe audio file to subtitles/
-./.venv/bin/python scripts/subtitles.py --input audio/sample_voiceover.mp3 --output-dir subtitles --model base
-
-# Transcribe with language constraint
-./.venv/bin/python scripts/subtitles.py --input "Raw footage/clip.mp4" --output-dir subtitles --language hi
+npm install --prefix kahani-stories
 ```
-
----
-
-### 3. FFmpeg (Video Cutting & Processing)
 
 ```bash
-# Cut / trim raw footage
-./.venv/bin/python scripts/video_processor.py cut --input "Raw footage/sample.mp4" --start 00:00:03 --duration 10 --output "export/clip_cut.mp4"
-
-# Format any horizontal (16:9) video into vertical (9:16 - 1080x1920) Reel format
-./.venv/bin/python scripts/video_processor.py reel-format --input "Raw footage/sample.mp4" --output "export/vertical_clip.mp4"
-
-# Compose full Reel: Video + Voiceover + Subtitles Burn-in + Ducked BGM
-./.venv/bin/python scripts/video_processor.py compose \
-  --video "export/vertical_clip.mp4" \
-  --audio "audio/voice.mp3" \
-  --subtitles "subtitles/voice.srt" \
-  --output "export/final_viral_reel.mp4"
+python3.12 -m venv .venv
 ```
-
----
-
-### 4. Hyperframes (Motion Graphics & Kinetic Overlays)
-Create programmatic HTML/CSS/GSAP motion graphics:
 
 ```bash
-# Scaffold a new 9:16 vertical motion graphic project
-./node_modules/.bin/hyperframes init motion_graphics/title-card --non-interactive --resolution portrait --example blank
-
-# Open local live preview studio
-cd motion_graphics/reel-intro && npx hyperframes preview
-
-# Render motion graphics composition to MP4
-cd motion_graphics/reel-intro && npx hyperframes render -o ../../export/intro_motion.mp4
-
-# Render transparent WebM overlay (for layering on top of raw footage)
-cd motion_graphics/reel-intro && npx hyperframes render --format webm -o ../../export/overlay.webm
+./.venv/bin/pip install edge-tts openai-whisper requests -r kahani-stories/requirements.txt
 ```
 
----
+For ElevenLabs voices, copy `.env.example` to `.env` and add your API key. Edge TTS needs no key.
 
-## ⚡ Master Pipeline CLI (`reel_studio.py`)
+Audio, video, most story photos and your own footage are not in git. Add your voice-overs, music and sound effects to `kahani-stories/voice/`, `music/` and `sfx/`, and your pictures to `kahani-stories/public/`.
 
-You can run the end-to-end workflow using `reel_studio.py`:
+## How do I make an animated story video?
+
+Stories live in [`kahani-stories/`](kahani-stories/). The full rules are in [`kahani-stories/CLAUDE.md`](kahani-stories/CLAUDE.md).
+
+1. Copy `stories/_template` and write `script.md`.
+2. Record the voice-over.
+3. Create word timings for the captions.
+4. Build the scenes and register them in `stories/registry.tsx`.
+5. Review still frames, then render.
+
+Run these from `kahani-stories/`:
 
 ```bash
-# Step 1: Generate AI Voiceover
-./.venv/bin/python reel_studio.py voiceover --text "5 AI tools that will save you 10 hours a day." --voice hi-male --rate "+5%" --output audio/reel1_voice.mp3
-
-# Step 2: Auto-generate Subtitles using Whisper
-./.venv/bin/python reel_studio.py subtitles --input audio/reel1_voice.mp3 --output-dir subtitles
-
-# Step 3: Cut Raw Footage
-./.venv/bin/python reel_studio.py cut --input "Raw footage/camera_clip.mp4" --start 00:00:00 --duration 15 --output export/trimmed.mp4
-
-# Step 4: Compose Final Reel with Subtitles burned in
-./.venv/bin/python reel_studio.py compose --video export/trimmed.mp4 --audio audio/reel1_voice.mp3 --subtitles subtitles/reel1_voice.srt --output export/reel1_final.mp4
+npm run voice -- --voice en-male --text "Your script" -o voice/my-story.mp3
 ```
+
+```bash
+npm run timings -- voice/my-story.mp3 --language en
+```
+
+```bash
+npm run storyboard -- <CompositionId> 0 60 150
+```
+
+```bash
+npm run render -- <CompositionId> out/my-story.mp4
+```
+
+`npm run studio` opens a live preview and `npm run typecheck` checks the code.
+
+## How do I edit footage I recorded myself?
+
+Run these from the repository root.
+
+Trim a clip:
+
+```bash
+npm run cut -- --input "Raw footage/clip.mp4" --start 00:00:03 --duration 10 --output export/trimmed.mp4
+```
+
+Turn a wide video into a vertical one:
+
+```bash
+npm run format-reel -- --input export/trimmed.mp4 --output export/vertical.mp4
+```
+
+Make subtitles from speech:
+
+```bash
+npm run subtitles -- --input audio/voice.mp3 --output-dir subtitles
+```
+
+Put video, voice, subtitles and music together:
+
+```bash
+npm run compose -- --video export/vertical.mp4 --audio audio/voice.mp3 --subtitles subtitles/voice.srt --bgm audio/music.mp3 --output export/final.mp4
+```
+
+## Which voices can I use?
+
+```bash
+npm run voice -- --list-voices
+```
+
+`hi-male`, `hi-female`, `en-male` and `en-female` are short names for Edge TTS voices. Add `--engine elevenlabs --voice adam` to use ElevenLabs.
+
+## What is in each folder?
+
+| Path | What it holds |
+| --- | --- |
+| `kahani-stories/` | Remotion project: characters, sets, captions and one folder per story |
+| `scripts/` | Voice-over, subtitle and FFmpeg tools |
+| `export/<Name>/` | Title, description, tags and subtitles for each video |
+| `brand/` | Channel logo |
+| `Raw footage/`, `References/`, `style reference/` | Your private material, kept out of git |
+| `.claude/skills/3d-character-short/` | Agent skill for 3D character Shorts |
+
+## Style and publishing guides
+
+- [Editing, captions and pacing](REEL_STYLE_GUIDE.md)
+- [Measured style profile](STYLE_PROFILE.md)
+- [Thumbnails](THUMBNAIL_STYLE_GUIDE.md)
+- [When to post Shorts and Reels, in IST and worldwide](POSTING_TIMING_GUIDE.md)
+- [What has been published](SERIES_POSTING_RECORD.md)
