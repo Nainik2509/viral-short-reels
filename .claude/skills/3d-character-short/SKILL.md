@@ -5,6 +5,25 @@ description: Make a 20-70 s vertical (1080x1920) story short with real 3D charac
 
 # 3D character story short (three.js + Remotion)
 
+## Doodle Story Tales channel rules (2026-12-05, read first)
+
+Full rules: `~/Documents/Nainik/Nainik2509/Projects/claude-shorts-animation-refined/claude-animated-shorts-main/GROWTH-RULES.md`. They win over anything older in this file for @DoodleStoryTalesOfficial.
+
+- **Lane:** English why-stories only (true stories, how/why questions). English and Hindi subtitles. Hindi/Hinglish Facts, Kahani, mythology, Cartoon, riddle, news and numbered-series formats are paused for this channel.
+- **Cadence:** 2 Shorts a day, 18:00 and 20:00 IST. A slot stays empty rather than take a film that fails the gate.
+- **Frame 0:** the danger, surprise or rule itself, large and readable with sound off. No waving or standing character, no abstract macro.
+- **Value:** one thing the viewer can use, learn or laugh at.
+- **Fingerprint:** an `OWNER LINE:` in the script, in the owner's own words. Ask for it; never invent it.
+- **Not a copy, not a template:** own angle and staging; hook, structure and ending differ from the last two films. No fixed "Comment 1 or 2" or "Next: ..." ending.
+- **Facts verified, sources linked. The owner watches the film before it is scheduled.**
+- **Packaging:** title and cover earn the click; searched words are in the title and spoken. Tags and hashtags are minor.
+- **After 48 h:** read stayed-to-watch, then average percentage viewed. Never delete and re-upload.
+- **Never automate** likes, hearts, comments, replies or subscriptions. Draft text for the owner to post.
+- **Master prompt (every new story):** `~/Documents/Nainik/Nainik2509/Projects/claude-shorts-animation-refined/claude-animated-shorts-main/MASTER-PROMPT.md`: inputs, score 10 audience problems, pick one angle, text and verbal hook, Hook/Value/Solution/CTA, one CTA matched to Follow, Comment or Save.
+- **YouTube SEO:** one searched question in the title, first description line, first 3 s of narration and subtitles; method in `~/Documents/Nainik/Nainik2509/Projects/claude-shorts-animation-refined/claude-animated-shorts-main/GROWTH-RULES.md` section 3a. YouTube only.
+- **Craft card:** fill `~/Documents/Nainik/Nainik2509/Projects/claude-shorts-animation-refined/claude-animated-shorts-main/CRAFT-CARD.md` in every script and run `python3 ~/Documents/Nainik/Nainik2509/Projects/claude-shorts-animation-refined/claude-animated-shorts-main/templates/qa/script_gate.py <script.md>` before production.
+- **Visual toolkits:** `lemo-opuscar` (99 styles), `pixelfx` (pixel effects), `video-shotcraft` (shot cards). Read `~/Documents/Nainik/Nainik2509/Projects/claude-shorts-animation-refined/claude-animated-shorts-main/VISUAL-TOOLKITS.md` before using them; script gate still comes first.
+
 Real 3D people (head, face, hands, clothes, a rig) acting in a lit 3D set, filmed by a virtual camera, edited to a
 fast hook-first script. Everything is code: no AI video generator, no downloaded models needed. Characters are
 procedural "soft vinyl toy" figures, so any story, cast and world can be made from the kit in `templates/kit/`.

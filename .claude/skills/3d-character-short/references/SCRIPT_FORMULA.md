@@ -1,5 +1,7 @@
 # Script formula - hook-first, punchy
 
+> **2026-12-05, channel Shorts:** `~/Documents/Nainik/Nainik2509/Projects/claude-shorts-animation-refined/claude-animated-shorts-main/GROWTH-RULES.md` wins. The beat sheet is a starting shape, not a template: vary it between films. Frame 0 shows the surprise. Include the owner's own line. No fixed comment-bait ending.
+
 Source: the project's measured profile (`../../STYLE_PROFILE.md`): zero pre-roll, claim in sentence 1, a turn line within ~5 s, 3-5 beats,
 payoff. This file turns it into a writing recipe for 3D character shorts. **The script is the product; the 3D is how it is shown.**
 
@@ -42,8 +44,8 @@ Test: cover everything after sentence 1 - would a stranger still want to hear se
 - **Callbacks beat new jokes** in the last 10 s: reuse a word/prop from the hook.
 - **Cut every word that does not change the picture or the joke.** Aim for 5-10 % under target, not over.
 - **Loop-friendly ending (optional):** final line that flows back into the first ("...and that's why he never bakes anymore. This man once burned water.").
-- **Comments bait (optional, interactive variant):** end on a choice or a question the audience can answer in one word.
-- No self-promotion, "subscribe", or "like" text inside the video.
+- **Closing:** follow `MASTER-PROMPT.md`: one CTA matched to the reel goal, never a recurring formula.
+- At most one CTA, per `MASTER-PROMPT.md`; no other self-promotion inside the video.
 
 ## Writing for animation (so the 3D can follow)
 Mark the script with the cue word for each visual change; `cue(words, "oven")` in code finds the frame:
