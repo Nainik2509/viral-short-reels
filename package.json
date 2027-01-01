@@ -1,23 +1,18 @@
 {
   "name": "viral-reel-studio",
   "version": "1.0.0",
-  "description": "Automated Viral Reel Creation Pipeline with Hyperframes, FFmpeg, Whisper, and Edge AI",
+  "description": "Code-built vertical story videos (1080x1920) with Remotion and three.js, plus voice-over, word-timed captions and FFmpeg helpers for Shorts and Reels.",
   "scripts": {
     "voice": "./.venv/bin/python scripts/voiceover.py",
     "subtitles": "./.venv/bin/python scripts/subtitles.py",
     "cut": "./.venv/bin/python scripts/video_processor.py cut",
     "compose": "./.venv/bin/python scripts/video_processor.py compose",
-    "format-reel": "./.venv/bin/python scripts/video_processor.py reel-format",
-    "studio": "./.venv/bin/python reel_studio.py",
-    "motion": "hyperframes"
+    "format-reel": "./.venv/bin/python scripts/video_processor.py reel-format"
   },
   "dependencies": {
     "@react-three/fiber": "^9.8.2",
-    "@remotion/bundler": "^4.0.545",
     "@remotion/cli": "^4.0.545",
-    "@remotion/renderer": "^4.0.545",
     "@remotion/three": "^4.0.545",
-    "hyperframes": "^0.9.65",
     "postprocessing": "^6.39.6",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
@@ -26,5 +21,15 @@
   },
   "devDependencies": {
     "@types/three": "^0.187.0"
-  }
+  },
+  "keywords": [
+    "remotion",
+    "youtube-shorts",
+    "instagram-reels",
+    "three-js",
+    "text-to-speech",
+    "video-automation",
+    "ffmpeg",
+    "whisper"
+  ]
 }
