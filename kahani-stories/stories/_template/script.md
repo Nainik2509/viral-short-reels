@@ -8,6 +8,19 @@
 - **Target length:** 35-65 s (about 6-12 words per second of speech, ~195 wpm)
 - **Deities in the story:** none / list (see the respect rules in ../../CLAUDE.md)
 
+## Master prompt (fill first; see MASTER-PROMPT.md)
+- Niche:
+- Target audience:
+- Raw idea:
+- Reel goal: <Follow | Comment | Save>
+- Top problem and score:
+- Viral angle:
+- Text hook:
+- Verbal hook:
+- CTA:
+
+Script order: Hook, Value, Solution, CTA.
+
 ## Voice-over (exactly what will be spoken)
 
 1. **Hook (claim, no pre-roll):** …
