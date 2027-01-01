@@ -1,0 +1,1303 @@
+{
+  "audio": "voice/chenab_bridge.mp3",
+  "language": "hi",
+  "language_probability": 1,
+  "duration": 67.848,
+  "model": "small",
+  "fps": 30,
+  "text": "एक आसी बुलेट ट्रेन जो आईफेल तावर से भी 35 मितर ज्यादा उचाई पर हवामे दोड़ती है. कश्मीर की चेनाब रिवर के उपर बना ये चेनाब रेलवे आर्च ब्रिज एंजनेरिंका एक चमतकार है. इसकी तोटल उचाई है, 359 मितर स, जो कुतुब मीनार से चारगुना और आईफेल तावर से भी काफी बड़ा है. लेकिन इस ब्रिज को बनाना दूनिया का सब से मुष्किल मिषन था. ये इलाका 266 किलमिटर पर आर की तूफानी हवाओ और जोन फाइव आर्च्ख्वेख प्रोन एर्यम आता है. इसलिये एंजनेरियर्स ने इस में सपेशल बलास्ट प्रूप स्तील यूस किया है, जोना सिर्फ माइनस बीस दिगरी तन जेल सकता है, बलकी 40 की लो आर्टी एक्स के दिरेक्ट दम्के को भी आराम से अबजोर्ब कर लेता है. 1400 क्रोर रुपाई की कोस्ट से बना ये ब्रिज कष्मीर को पिवर देश से 365 दिन जोड कर रखता है. अगर ब्रद के इस एंजिनेरिंग मिरकल पार गर्व है, तो लाइक और स्बस्क्राइप जरूर करें.",
+  "words": [
+    {
+      "i": 0,
+      "word": "एक",
+      "start": 0.0,
+      "end": 0.42,
+      "startFrame": 0,
+      "endFrame": 13
+    },
+    {
+      "i": 1,
+      "word": "आसी",
+      "start": 0.42,
+      "end": 0.78,
+      "startFrame": 13,
+      "endFrame": 23
+    },
+    {
+      "i": 2,
+      "word": "बुलेट",
+      "start": 0.78,
+      "end": 1.18,
+      "startFrame": 23,
+      "endFrame": 35
+    },
+    {
+      "i": 3,
+      "word": "ट्रेन",
+      "start": 1.18,
+      "end": 1.56,
+      "startFrame": 35,
+      "endFrame": 47
+    },
+    {
+      "i": 4,
+      "word": "जो",
+      "start": 1.56,
+      "end": 1.78,
+      "startFrame": 47,
+      "endFrame": 53
+    },
+    {
+      "i": 5,
+      "word": "आईफेल",
+      "start": 1.78,
+      "end": 2.26,
+      "startFrame": 53,
+      "endFrame": 68
+    },
+    {
+      "i": 6,
+      "word": "तावर",
+      "start": 2.26,
+      "end": 2.64,
+      "startFrame": 68,
+      "endFrame": 79
+    },
+    {
+      "i": 7,
+      "word": "से",
+      "start": 2.64,
+      "end": 2.86,
+      "startFrame": 79,
+      "endFrame": 86
+    },
+    {
+      "i": 8,
+      "word": "भी",
+      "start": 2.86,
+      "end": 3.06,
+      "startFrame": 86,
+      "endFrame": 92
+    },
+    {
+      "i": 9,
+      "word": "35",
+      "start": 3.06,
+      "end": 3.64,
+      "startFrame": 92,
+      "endFrame": 109
+    },
+    {
+      "i": 10,
+      "word": "मितर",
+      "start": 3.64,
+      "end": 4.18,
+      "startFrame": 109,
+      "endFrame": 125
+    },
+    {
+      "i": 11,
+      "word": "ज्यादा",
+      "start": 4.18,
+      "end": 4.64,
+      "startFrame": 125,
+      "endFrame": 139
+    },
+    {
+      "i": 12,
+      "word": "उचाई",
+      "start": 4.64,
+      "end": 5.0,
+      "startFrame": 139,
+      "endFrame": 150
+    },
+    {
+      "i": 13,
+      "word": "पर",
+      "start": 5.0,
+      "end": 5.24,
+      "startFrame": 150,
+      "endFrame": 157
+    },
+    {
+      "i": 14,
+      "word": "हवामे",
+      "start": 5.24,
+      "end": 5.7,
+      "startFrame": 157,
+      "endFrame": 171
+    },
+    {
+      "i": 15,
+      "word": "दोड़ती",
+      "start": 5.7,
+      "end": 6.14,
+      "startFrame": 171,
+      "endFrame": 184
+    },
+    {
+      "i": 16,
+      "word": "है.",
+      "start": 6.14,
+      "end": 6.3,
+      "startFrame": 184,
+      "endFrame": 189
+    },
+    {
+      "i": 17,
+      "word": "कश्मीर",
+      "start": 7.38,
+      "end": 8.14,
+      "startFrame": 221,
+      "endFrame": 244
+    },
+    {
+      "i": 18,
+      "word": "की",
+      "start": 8.14,
+      "end": 8.34,
+      "startFrame": 244,
+      "endFrame": 250
+    },
+    {
+      "i": 19,
+      "word": "चेनाब",
+      "start": 8.34,
+      "end": 8.82,
+      "startFrame": 250,
+      "endFrame": 265
+    },
+    {
+      "i": 20,
+      "word": "रिवर",
+      "start": 8.82,
+      "end": 9.16,
+      "startFrame": 265,
+      "endFrame": 275
+    },
+    {
+      "i": 21,
+      "word": "के",
+      "start": 9.16,
+      "end": 9.38,
+      "startFrame": 275,
+      "endFrame": 281
+    },
+    {
+      "i": 22,
+      "word": "उपर",
+      "start": 9.38,
+      "end": 9.7,
+      "startFrame": 281,
+      "endFrame": 291
+    },
+    {
+      "i": 23,
+      "word": "बना",
+      "start": 9.7,
+      "end": 10.02,
+      "startFrame": 291,
+      "endFrame": 301
+    },
+    {
+      "i": 24,
+      "word": "ये",
+      "start": 10.02,
+      "end": 10.24,
+      "startFrame": 301,
+      "endFrame": 307
+    },
+    {
+      "i": 25,
+      "word": "चेनाब",
+      "start": 10.24,
+      "end": 10.7,
+      "startFrame": 307,
+      "endFrame": 321
+    },
+    {
+      "i": 26,
+      "word": "रेलवे",
+      "start": 10.7,
+      "end": 11.2,
+      "startFrame": 321,
+      "endFrame": 336
+    },
+    {
+      "i": 27,
+      "word": "आर्च",
+      "start": 11.2,
+      "end": 11.6,
+      "startFrame": 336,
+      "endFrame": 348
+    },
+    {
+      "i": 28,
+      "word": "ब्रिज",
+      "start": 11.6,
+      "end": 11.92,
+      "startFrame": 348,
+      "endFrame": 358
+    },
+    {
+      "i": 29,
+      "word": "एंजनेरिंका",
+      "start": 11.92,
+      "end": 12.78,
+      "startFrame": 358,
+      "endFrame": 383
+    },
+    {
+      "i": 30,
+      "word": "एक",
+      "start": 12.78,
+      "end": 13.08,
+      "startFrame": 383,
+      "endFrame": 392
+    },
+    {
+      "i": 31,
+      "word": "चमतकार",
+      "start": 13.08,
+      "end": 13.66,
+      "startFrame": 392,
+      "endFrame": 410
+    },
+    {
+      "i": 32,
+      "word": "है.",
+      "start": 13.66,
+      "end": 13.82,
+      "startFrame": 410,
+      "endFrame": 415
+    },
+    {
+      "i": 33,
+      "word": "इसकी",
+      "start": 14.82,
+      "end": 15.52,
+      "startFrame": 445,
+      "endFrame": 466
+    },
+    {
+      "i": 34,
+      "word": "तोटल",
+      "start": 15.52,
+      "end": 15.92,
+      "startFrame": 466,
+      "endFrame": 478
+    },
+    {
+      "i": 35,
+      "word": "उचाई",
+      "start": 15.92,
+      "end": 16.34,
+      "startFrame": 478,
+      "endFrame": 490
+    },
+    {
+      "i": 36,
+      "word": "है,",
+      "start": 16.34,
+      "end": 16.62,
+      "startFrame": 490,
+      "endFrame": 499
+    },
+    {
+      "i": 37,
+      "word": "359",
+      "start": 16.9,
+      "end": 18.24,
+      "startFrame": 507,
+      "endFrame": 547
+    },
+    {
+      "i": 38,
+      "word": "मितर",
+      "start": 18.24,
+      "end": 18.7,
+      "startFrame": 547,
+      "endFrame": 561
+    },
+    {
+      "i": 39,
+      "word": "स,",
+      "start": 18.7,
+      "end": 18.82,
+      "startFrame": 561,
+      "endFrame": 565
+    },
+    {
+      "i": 40,
+      "word": "जो",
+      "start": 19.18,
+      "end": 19.36,
+      "startFrame": 575,
+      "endFrame": 581
+    },
+    {
+      "i": 41,
+      "word": "कुतुब",
+      "start": 19.36,
+      "end": 19.74,
+      "startFrame": 581,
+      "endFrame": 592
+    },
+    {
+      "i": 42,
+      "word": "मीनार",
+      "start": 19.74,
+      "end": 20.18,
+      "startFrame": 592,
+      "endFrame": 605
+    },
+    {
+      "i": 43,
+      "word": "से",
+      "start": 20.18,
+      "end": 20.36,
+      "startFrame": 605,
+      "endFrame": 611
+    },
+    {
+      "i": 44,
+      "word": "चारगुना",
+      "start": 20.36,
+      "end": 20.94,
+      "startFrame": 611,
+      "endFrame": 628
+    },
+    {
+      "i": 45,
+      "word": "और",
+      "start": 20.94,
+      "end": 21.24,
+      "startFrame": 628,
+      "endFrame": 637
+    },
+    {
+      "i": 46,
+      "word": "आईफेल",
+      "start": 21.24,
+      "end": 21.7,
+      "startFrame": 637,
+      "endFrame": 651
+    },
+    {
+      "i": 47,
+      "word": "तावर",
+      "start": 21.7,
+      "end": 22.06,
+      "startFrame": 651,
+      "endFrame": 662
+    },
+    {
+      "i": 48,
+      "word": "से",
+      "start": 22.06,
+      "end": 22.28,
+      "startFrame": 662,
+      "endFrame": 668
+    },
+    {
+      "i": 49,
+      "word": "भी",
+      "start": 22.28,
+      "end": 22.44,
+      "startFrame": 668,
+      "endFrame": 673
+    },
+    {
+      "i": 50,
+      "word": "काफी",
+      "start": 22.44,
+      "end": 22.84,
+      "startFrame": 673,
+      "endFrame": 685
+    },
+    {
+      "i": 51,
+      "word": "बड़ा",
+      "start": 22.84,
+      "end": 23.14,
+      "startFrame": 685,
+      "endFrame": 694
+    },
+    {
+      "i": 52,
+      "word": "है.",
+      "start": 23.14,
+      "end": 23.34,
+      "startFrame": 694,
+      "endFrame": 700
+    },
+    {
+      "i": 53,
+      "word": "लेकिन",
+      "start": 24.36,
+      "end": 25.06,
+      "startFrame": 731,
+      "endFrame": 752
+    },
+    {
+      "i": 54,
+      "word": "इस",
+      "start": 25.06,
+      "end": 25.28,
+      "startFrame": 752,
+      "endFrame": 758
+    },
+    {
+      "i": 55,
+      "word": "ब्रिज",
+      "start": 25.28,
+      "end": 25.52,
+      "startFrame": 758,
+      "endFrame": 766
+    },
+    {
+      "i": 56,
+      "word": "को",
+      "start": 25.52,
+      "end": 25.72,
+      "startFrame": 766,
+      "endFrame": 772
+    },
+    {
+      "i": 57,
+      "word": "बनाना",
+      "start": 25.72,
+      "end": 26.22,
+      "startFrame": 772,
+      "endFrame": 787
+    },
+    {
+      "i": 58,
+      "word": "दूनिया",
+      "start": 26.22,
+      "end": 26.64,
+      "startFrame": 787,
+      "endFrame": 799
+    },
+    {
+      "i": 59,
+      "word": "का",
+      "start": 26.64,
+      "end": 26.82,
+      "startFrame": 799,
+      "endFrame": 805
+    },
+    {
+      "i": 60,
+      "word": "सब",
+      "start": 26.82,
+      "end": 27.06,
+      "startFrame": 805,
+      "endFrame": 812
+    },
+    {
+      "i": 61,
+      "word": "से",
+      "start": 27.06,
+      "end": 27.26,
+      "startFrame": 812,
+      "endFrame": 818
+    },
+    {
+      "i": 62,
+      "word": "मुष्किल",
+      "start": 27.26,
+      "end": 27.64,
+      "startFrame": 818,
+      "endFrame": 829
+    },
+    {
+      "i": 63,
+      "word": "मिषन",
+      "start": 27.64,
+      "end": 27.98,
+      "startFrame": 829,
+      "endFrame": 839
+    },
+    {
+      "i": 64,
+      "word": "था.",
+      "start": 27.98,
+      "end": 28.24,
+      "startFrame": 839,
+      "endFrame": 847
+    },
+    {
+      "i": 65,
+      "word": "ये",
+      "start": 29.14,
+      "end": 29.5,
+      "startFrame": 874,
+      "endFrame": 885
+    },
+    {
+      "i": 66,
+      "word": "इलाका",
+      "start": 29.5,
+      "end": 30.0,
+      "startFrame": 885,
+      "endFrame": 900
+    },
+    {
+      "i": 67,
+      "word": "266",
+      "start": 30.0,
+      "end": 31.38,
+      "startFrame": 900,
+      "endFrame": 941
+    },
+    {
+      "i": 68,
+      "word": "किलमिटर",
+      "start": 31.38,
+      "end": 32.06,
+      "startFrame": 941,
+      "endFrame": 962
+    },
+    {
+      "i": 69,
+      "word": "पर",
+      "start": 32.06,
+      "end": 32.38,
+      "startFrame": 962,
+      "endFrame": 971
+    },
+    {
+      "i": 70,
+      "word": "आर",
+      "start": 32.38,
+      "end": 32.74,
+      "startFrame": 971,
+      "endFrame": 982
+    },
+    {
+      "i": 71,
+      "word": "की",
+      "start": 32.74,
+      "end": 32.9,
+      "startFrame": 982,
+      "endFrame": 987
+    },
+    {
+      "i": 72,
+      "word": "तूफानी",
+      "start": 32.9,
+      "end": 33.42,
+      "startFrame": 987,
+      "endFrame": 1003
+    },
+    {
+      "i": 73,
+      "word": "हवाओ",
+      "start": 33.42,
+      "end": 33.84,
+      "startFrame": 1003,
+      "endFrame": 1015
+    },
+    {
+      "i": 74,
+      "word": "और",
+      "start": 33.84,
+      "end": 34.16,
+      "startFrame": 1015,
+      "endFrame": 1025
+    },
+    {
+      "i": 75,
+      "word": "जोन",
+      "start": 34.16,
+      "end": 34.42,
+      "startFrame": 1025,
+      "endFrame": 1033
+    },
+    {
+      "i": 76,
+      "word": "फाइव",
+      "start": 34.42,
+      "end": 34.8,
+      "startFrame": 1033,
+      "endFrame": 1044
+    },
+    {
+      "i": 77,
+      "word": "आर्च्ख्वेख",
+      "start": 34.8,
+      "end": 35.4,
+      "startFrame": 1044,
+      "endFrame": 1062
+    },
+    {
+      "i": 78,
+      "word": "प्रोन",
+      "start": 35.4,
+      "end": 35.74,
+      "startFrame": 1062,
+      "endFrame": 1072
+    },
+    {
+      "i": 79,
+      "word": "एर्यम",
+      "start": 35.74,
+      "end": 36.24,
+      "startFrame": 1072,
+      "endFrame": 1087
+    },
+    {
+      "i": 80,
+      "word": "आता",
+      "start": 36.24,
+      "end": 36.66,
+      "startFrame": 1087,
+      "endFrame": 1100
+    },
+    {
+      "i": 81,
+      "word": "है.",
+      "start": 36.66,
+      "end": 36.84,
+      "startFrame": 1100,
+      "endFrame": 1105
+    },
+    {
+      "i": 82,
+      "word": "इसलिये",
+      "start": 38.02,
+      "end": 38.74,
+      "startFrame": 1141,
+      "endFrame": 1162
+    },
+    {
+      "i": 83,
+      "word": "एंजनेरियर्स",
+      "start": 38.74,
+      "end": 39.44,
+      "startFrame": 1162,
+      "endFrame": 1183
+    },
+    {
+      "i": 84,
+      "word": "ने",
+      "start": 39.44,
+      "end": 39.7,
+      "startFrame": 1183,
+      "endFrame": 1191
+    },
+    {
+      "i": 85,
+      "word": "इस",
+      "start": 39.7,
+      "end": 39.86,
+      "startFrame": 1191,
+      "endFrame": 1196
+    },
+    {
+      "i": 86,
+      "word": "में",
+      "start": 39.86,
+      "end": 40.04,
+      "startFrame": 1196,
+      "endFrame": 1201
+    },
+    {
+      "i": 87,
+      "word": "सपेशल",
+      "start": 40.04,
+      "end": 40.48,
+      "startFrame": 1201,
+      "endFrame": 1214
+    },
+    {
+      "i": 88,
+      "word": "बलास्ट",
+      "start": 40.48,
+      "end": 40.88,
+      "startFrame": 1214,
+      "endFrame": 1226
+    },
+    {
+      "i": 89,
+      "word": "प्रूप",
+      "start": 40.88,
+      "end": 41.14,
+      "startFrame": 1226,
+      "endFrame": 1234
+    },
+    {
+      "i": 90,
+      "word": "स्तील",
+      "start": 41.14,
+      "end": 41.56,
+      "startFrame": 1234,
+      "endFrame": 1247
+    },
+    {
+      "i": 91,
+      "word": "यूस",
+      "start": 41.56,
+      "end": 41.84,
+      "startFrame": 1247,
+      "endFrame": 1255
+    },
+    {
+      "i": 92,
+      "word": "किया",
+      "start": 41.84,
+      "end": 42.12,
+      "startFrame": 1255,
+      "endFrame": 1264
+    },
+    {
+      "i": 93,
+      "word": "है,",
+      "start": 42.12,
+      "end": 42.34,
+      "startFrame": 1264,
+      "endFrame": 1270
+    },
+    {
+      "i": 94,
+      "word": "जोना",
+      "start": 42.74,
+      "end": 43.08,
+      "startFrame": 1282,
+      "endFrame": 1292
+    },
+    {
+      "i": 95,
+      "word": "सिर्फ",
+      "start": 43.08,
+      "end": 43.42,
+      "startFrame": 1292,
+      "endFrame": 1303
+    },
+    {
+      "i": 96,
+      "word": "माइनस",
+      "start": 43.42,
+      "end": 43.88,
+      "startFrame": 1303,
+      "endFrame": 1316
+    },
+    {
+      "i": 97,
+      "word": "बीस",
+      "start": 43.88,
+      "end": 44.26,
+      "startFrame": 1316,
+      "endFrame": 1328
+    },
+    {
+      "i": 98,
+      "word": "दिगरी",
+      "start": 44.26,
+      "end": 44.62,
+      "startFrame": 1328,
+      "endFrame": 1339
+    },
+    {
+      "i": 99,
+      "word": "तन",
+      "start": 44.62,
+      "end": 44.9,
+      "startFrame": 1339,
+      "endFrame": 1347
+    },
+    {
+      "i": 100,
+      "word": "जेल",
+      "start": 44.9,
+      "end": 45.26,
+      "startFrame": 1347,
+      "endFrame": 1358
+    },
+    {
+      "i": 101,
+      "word": "सकता",
+      "start": 45.26,
+      "end": 45.62,
+      "startFrame": 1358,
+      "endFrame": 1369
+    },
+    {
+      "i": 102,
+      "word": "है,",
+      "start": 45.62,
+      "end": 45.78,
+      "startFrame": 1369,
+      "endFrame": 1373
+    },
+    {
+      "i": 103,
+      "word": "बलकी",
+      "start": 45.78,
+      "end": 46.4,
+      "startFrame": 1373,
+      "endFrame": 1392
+    },
+    {
+      "i": 104,
+      "word": "40",
+      "start": 46.4,
+      "end": 46.66,
+      "startFrame": 1392,
+      "endFrame": 1400
+    },
+    {
+      "i": 105,
+      "word": "की",
+      "start": 46.66,
+      "end": 47.04,
+      "startFrame": 1400,
+      "endFrame": 1411
+    },
+    {
+      "i": 106,
+      "word": "लो",
+      "start": 47.04,
+      "end": 47.28,
+      "startFrame": 1411,
+      "endFrame": 1418
+    },
+    {
+      "i": 107,
+      "word": "आर्टी",
+      "start": 47.28,
+      "end": 47.78,
+      "startFrame": 1418,
+      "endFrame": 1433
+    },
+    {
+      "i": 108,
+      "word": "एक्स",
+      "start": 47.78,
+      "end": 48.12,
+      "startFrame": 1433,
+      "endFrame": 1444
+    },
+    {
+      "i": 109,
+      "word": "के",
+      "start": 48.12,
+      "end": 48.28,
+      "startFrame": 1444,
+      "endFrame": 1448
+    },
+    {
+      "i": 110,
+      "word": "दिरेक्ट",
+      "start": 48.28,
+      "end": 48.78,
+      "startFrame": 1448,
+      "endFrame": 1463
+    },
+    {
+      "i": 111,
+      "word": "दम्के",
+      "start": 48.78,
+      "end": 49.18,
+      "startFrame": 1463,
+      "endFrame": 1475
+    },
+    {
+      "i": 112,
+      "word": "को",
+      "start": 49.18,
+      "end": 49.36,
+      "startFrame": 1475,
+      "endFrame": 1481
+    },
+    {
+      "i": 113,
+      "word": "भी",
+      "start": 49.36,
+      "end": 49.58,
+      "startFrame": 1481,
+      "endFrame": 1487
+    },
+    {
+      "i": 114,
+      "word": "आराम",
+      "start": 49.58,
+      "end": 50.08,
+      "startFrame": 1487,
+      "endFrame": 1502
+    },
+    {
+      "i": 115,
+      "word": "से",
+      "start": 50.08,
+      "end": 50.3,
+      "startFrame": 1502,
+      "endFrame": 1509
+    },
+    {
+      "i": 116,
+      "word": "अबजोर्ब",
+      "start": 50.3,
+      "end": 50.84,
+      "startFrame": 1509,
+      "endFrame": 1525
+    },
+    {
+      "i": 117,
+      "word": "कर",
+      "start": 50.84,
+      "end": 51.02,
+      "startFrame": 1525,
+      "endFrame": 1531
+    },
+    {
+      "i": 118,
+      "word": "लेता",
+      "start": 51.02,
+      "end": 51.34,
+      "startFrame": 1531,
+      "endFrame": 1540
+    },
+    {
+      "i": 119,
+      "word": "है.",
+      "start": 51.34,
+      "end": 51.56,
+      "startFrame": 1540,
+      "endFrame": 1547
+    },
+    {
+      "i": 120,
+      "word": "1400",
+      "start": 52.88,
+      "end": 53.52,
+      "startFrame": 1586,
+      "endFrame": 1606
+    },
+    {
+      "i": 121,
+      "word": "क्रोर",
+      "start": 53.52,
+      "end": 54.16,
+      "startFrame": 1606,
+      "endFrame": 1625
+    },
+    {
+      "i": 122,
+      "word": "रुपाई",
+      "start": 54.16,
+      "end": 54.48,
+      "startFrame": 1625,
+      "endFrame": 1634
+    },
+    {
+      "i": 123,
+      "word": "की",
+      "start": 54.48,
+      "end": 54.64,
+      "startFrame": 1634,
+      "endFrame": 1639
+    },
+    {
+      "i": 124,
+      "word": "कोस्ट",
+      "start": 54.64,
+      "end": 55.0,
+      "startFrame": 1639,
+      "endFrame": 1650
+    },
+    {
+      "i": 125,
+      "word": "से",
+      "start": 55.0,
+      "end": 55.18,
+      "startFrame": 1650,
+      "endFrame": 1655
+    },
+    {
+      "i": 126,
+      "word": "बना",
+      "start": 55.18,
+      "end": 55.48,
+      "startFrame": 1655,
+      "endFrame": 1664
+    },
+    {
+      "i": 127,
+      "word": "ये",
+      "start": 55.48,
+      "end": 55.74,
+      "startFrame": 1664,
+      "endFrame": 1672
+    },
+    {
+      "i": 128,
+      "word": "ब्रिज",
+      "start": 55.74,
+      "end": 56.0,
+      "startFrame": 1672,
+      "endFrame": 1680
+    },
+    {
+      "i": 129,
+      "word": "कष्मीर",
+      "start": 56.0,
+      "end": 56.58,
+      "startFrame": 1680,
+      "endFrame": 1697
+    },
+    {
+      "i": 130,
+      "word": "को",
+      "start": 56.58,
+      "end": 56.76,
+      "startFrame": 1697,
+      "endFrame": 1703
+    },
+    {
+      "i": 131,
+      "word": "पिवर",
+      "start": 56.76,
+      "end": 57.12,
+      "startFrame": 1703,
+      "endFrame": 1714
+    },
+    {
+      "i": 132,
+      "word": "देश",
+      "start": 57.12,
+      "end": 57.44,
+      "startFrame": 1714,
+      "endFrame": 1723
+    },
+    {
+      "i": 133,
+      "word": "से",
+      "start": 57.44,
+      "end": 57.7,
+      "startFrame": 1723,
+      "endFrame": 1731
+    },
+    {
+      "i": 134,
+      "word": "365",
+      "start": 57.7,
+      "end": 58.7,
+      "startFrame": 1731,
+      "endFrame": 1761
+    },
+    {
+      "i": 135,
+      "word": "दिन",
+      "start": 58.7,
+      "end": 59.48,
+      "startFrame": 1761,
+      "endFrame": 1784
+    },
+    {
+      "i": 136,
+      "word": "जोड",
+      "start": 59.48,
+      "end": 59.74,
+      "startFrame": 1784,
+      "endFrame": 1792
+    },
+    {
+      "i": 137,
+      "word": "कर",
+      "start": 59.74,
+      "end": 59.9,
+      "startFrame": 1792,
+      "endFrame": 1797
+    },
+    {
+      "i": 138,
+      "word": "रखता",
+      "start": 59.9,
+      "end": 60.3,
+      "startFrame": 1797,
+      "endFrame": 1809
+    },
+    {
+      "i": 139,
+      "word": "है.",
+      "start": 60.3,
+      "end": 60.48,
+      "startFrame": 1809,
+      "endFrame": 1814
+    },
+    {
+      "i": 140,
+      "word": "अगर",
+      "start": 61.48,
+      "end": 62.12,
+      "startFrame": 1844,
+      "endFrame": 1864
+    },
+    {
+      "i": 141,
+      "word": "ब्रद",
+      "start": 62.12,
+      "end": 62.38,
+      "startFrame": 1864,
+      "endFrame": 1871
+    },
+    {
+      "i": 142,
+      "word": "के",
+      "start": 62.38,
+      "end": 62.7,
+      "startFrame": 1871,
+      "endFrame": 1881
+    },
+    {
+      "i": 143,
+      "word": "इस",
+      "start": 62.7,
+      "end": 62.86,
+      "startFrame": 1881,
+      "endFrame": 1886
+    },
+    {
+      "i": 144,
+      "word": "एंजिनेरिंग",
+      "start": 62.86,
+      "end": 63.48,
+      "startFrame": 1886,
+      "endFrame": 1904
+    },
+    {
+      "i": 145,
+      "word": "मिरकल",
+      "start": 63.48,
+      "end": 63.86,
+      "startFrame": 1904,
+      "endFrame": 1916
+    },
+    {
+      "i": 146,
+      "word": "पार",
+      "start": 63.86,
+      "end": 64.18,
+      "startFrame": 1916,
+      "endFrame": 1925
+    },
+    {
+      "i": 147,
+      "word": "गर्व",
+      "start": 64.18,
+      "end": 64.5,
+      "startFrame": 1925,
+      "endFrame": 1935
+    },
+    {
+      "i": 148,
+      "word": "है,",
+      "start": 64.5,
+      "end": 64.7,
+      "startFrame": 1935,
+      "endFrame": 1941
+    },
+    {
+      "i": 149,
+      "word": "तो",
+      "start": 64.98,
+      "end": 65.1,
+      "startFrame": 1949,
+      "endFrame": 1953
+    },
+    {
+      "i": 150,
+      "word": "लाइक",
+      "start": 65.1,
+      "end": 65.42,
+      "startFrame": 1953,
+      "endFrame": 1963
+    },
+    {
+      "i": 151,
+      "word": "और",
+      "start": 65.42,
+      "end": 65.64,
+      "startFrame": 1963,
+      "endFrame": 1969
+    },
+    {
+      "i": 152,
+      "word": "स्बस्क्राइप",
+      "start": 65.64,
+      "end": 66.24,
+      "startFrame": 1969,
+      "endFrame": 1987
+    },
+    {
+      "i": 153,
+      "word": "जरूर",
+      "start": 66.24,
+      "end": 66.62,
+      "startFrame": 1987,
+      "endFrame": 1999
+    },
+    {
+      "i": 154,
+      "word": "करें.",
+      "start": 66.62,
+      "end": 66.94,
+      "startFrame": 1999,
+      "endFrame": 2008
+    }
+  ],
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 6.3,
+      "text": "एक आसी बुलेट ट्रेन जो आईफेल तावर से भी 35 मितर ज्यादा उचाई पर हवामे दोड़ती है."
+    },
+    {
+      "start": 7.38,
+      "end": 13.82,
+      "text": "कश्मीर की चेनाब रिवर के उपर बना ये चेनाब रेलवे आर्च ब्रिज एंजनेरिंका एक चमतकार है."
+    },
+    {
+      "start": 14.82,
+      "end": 23.34,
+      "text": "इसकी तोटल उचाई है, 359 मितर स, जो कुतुब मीनार से चारगुना और आईफेल तावर से भी काफी बड़ा है."
+    },
+    {
+      "start": 24.36,
+      "end": 28.24,
+      "text": "लेकिन इस ब्रिज को बनाना दूनिया का सब से मुष्किल मिषन था."
+    },
+    {
+      "start": 29.14,
+      "end": 36.84,
+      "text": "ये इलाका 266 किलमिटर पर आर की तूफानी हवाओ और जोन फाइव आर्च्ख्वेख प्रोन एर्यम आता है."
+    },
+    {
+      "start": 38.02,
+      "end": 42.34,
+      "text": "इसलिये एंजनेरियर्स ने इस में सपेशल बलास्ट प्रूप स्तील यूस किया है,"
+    },
+    {
+      "start": 42.74,
+      "end": 45.78,
+      "text": "जोना सिर्फ माइनस बीस दिगरी तन जेल सकता है,"
+    },
+    {
+      "start": 45.78,
+      "end": 51.56,
+      "text": "बलकी 40 की लो आर्टी एक्स के दिरेक्ट दम्के को भी आराम से अबजोर्ब कर लेता है."
+    },
+    {
+      "start": 52.88,
+      "end": 60.48,
+      "text": "1400 क्रोर रुपाई की कोस्ट से बना ये ब्रिज कष्मीर को पिवर देश से 365 दिन जोड कर रखता है."
+    },
+    {
+      "start": 61.48,
+      "end": 66.94,
+      "text": "अगर ब्रद के इस एंजिनेरिंग मिरकल पार गर्व है, तो लाइक और स्बस्क्राइप जरूर करें."
+    }
+  ]
+}

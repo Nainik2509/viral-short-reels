@@ -1,0 +1,1511 @@
+{
+  "audio": "voice/canteen_riddle.mp3",
+  "language": "hi",
+  "language_probability": 1,
+  "duration": 77.952,
+  "model": "small",
+  "fps": 30,
+  "text": "अगर तीन खाली बोटल्स वापस करने पर एक नहीं कोल्ड द्रिंक फ्री मिलती है, तो 90 रुपय में आप तोटल कितनी द्रिंक्स पीसकते हो. एक द्रिंक का प्रास है 10 रुपय. 99% लोग बोलेंगे 9 द्रिंक्स या 12 द्रिंक्स पर दोनो जवाप बilkul गलत है. द्याण से सूऊनीए Both000, पहले आप 90 रुपय से 9 द्रिंकस ख demographics creates. अन 9ressive two drinks को पीने केबाद आपंके पास रिंकाली बोटल्स अती है। इन 9 despite two bottles को वापस लेकर आप को 3 नहीं त्रिंक्स पर मिलती है! दोल हुई बारह द्रिंटश, auf in three nahi drinks ko peekar, अब ke pas threekhali bottles aati hai. इने देकर मिलती है, one aur free drink. तोटल हुई टेरह द्रिंटश, पर कहानियहाँ कतम नहीं हूँती. अब आपके ठाष बची है, only one khali bottle. तो आप स्वब कीपर से two khali bottles uudhar mangthey ho. तीन बोटल्स वापस करके मिलती है वान आखिरी द्रिंग. यू स्पीकर खाली बोटल शोप कीपर को वापस कर दू. फाइनल अनसर है चोदह द्रिंखस. कोमेंट करके बताओ क्या आपका दिमाक गूमाया नहीं?",
+  "words": [
+    {
+      "i": 0,
+      "word": "अगर",
+      "start": 0.0,
+      "end": 0.52,
+      "startFrame": 0,
+      "endFrame": 16
+    },
+    {
+      "i": 1,
+      "word": "तीन",
+      "start": 0.52,
+      "end": 0.82,
+      "startFrame": 16,
+      "endFrame": 25
+    },
+    {
+      "i": 2,
+      "word": "खाली",
+      "start": 0.82,
+      "end": 1.2,
+      "startFrame": 25,
+      "endFrame": 36
+    },
+    {
+      "i": 3,
+      "word": "बोटल्स",
+      "start": 1.2,
+      "end": 1.68,
+      "startFrame": 36,
+      "endFrame": 50
+    },
+    {
+      "i": 4,
+      "word": "वापस",
+      "start": 1.68,
+      "end": 2.08,
+      "startFrame": 50,
+      "endFrame": 62
+    },
+    {
+      "i": 5,
+      "word": "करने",
+      "start": 2.08,
+      "end": 2.42,
+      "startFrame": 62,
+      "endFrame": 73
+    },
+    {
+      "i": 6,
+      "word": "पर",
+      "start": 2.42,
+      "end": 2.7,
+      "startFrame": 73,
+      "endFrame": 81
+    },
+    {
+      "i": 7,
+      "word": "एक",
+      "start": 2.7,
+      "end": 3.04,
+      "startFrame": 81,
+      "endFrame": 91
+    },
+    {
+      "i": 8,
+      "word": "नहीं",
+      "start": 3.04,
+      "end": 3.36,
+      "startFrame": 91,
+      "endFrame": 101
+    },
+    {
+      "i": 9,
+      "word": "कोल्ड",
+      "start": 3.36,
+      "end": 3.64,
+      "startFrame": 101,
+      "endFrame": 109
+    },
+    {
+      "i": 10,
+      "word": "द्रिंक",
+      "start": 3.64,
+      "end": 3.92,
+      "startFrame": 109,
+      "endFrame": 118
+    },
+    {
+      "i": 11,
+      "word": "फ्री",
+      "start": 3.92,
+      "end": 4.14,
+      "startFrame": 118,
+      "endFrame": 124
+    },
+    {
+      "i": 12,
+      "word": "मिलती",
+      "start": 4.14,
+      "end": 4.5,
+      "startFrame": 124,
+      "endFrame": 135
+    },
+    {
+      "i": 13,
+      "word": "है,",
+      "start": 4.5,
+      "end": 4.7,
+      "startFrame": 135,
+      "endFrame": 141
+    },
+    {
+      "i": 14,
+      "word": "तो",
+      "start": 5.02,
+      "end": 5.14,
+      "startFrame": 151,
+      "endFrame": 154
+    },
+    {
+      "i": 15,
+      "word": "90",
+      "start": 5.14,
+      "end": 5.46,
+      "startFrame": 154,
+      "endFrame": 164
+    },
+    {
+      "i": 16,
+      "word": "रुपय",
+      "start": 5.46,
+      "end": 5.86,
+      "startFrame": 164,
+      "endFrame": 176
+    },
+    {
+      "i": 17,
+      "word": "में",
+      "start": 5.86,
+      "end": 6.16,
+      "startFrame": 176,
+      "endFrame": 185
+    },
+    {
+      "i": 18,
+      "word": "आप",
+      "start": 6.16,
+      "end": 6.34,
+      "startFrame": 185,
+      "endFrame": 190
+    },
+    {
+      "i": 19,
+      "word": "तोटल",
+      "start": 6.34,
+      "end": 6.72,
+      "startFrame": 190,
+      "endFrame": 202
+    },
+    {
+      "i": 20,
+      "word": "कितनी",
+      "start": 6.72,
+      "end": 7.14,
+      "startFrame": 202,
+      "endFrame": 214
+    },
+    {
+      "i": 21,
+      "word": "द्रिंक्स",
+      "start": 7.14,
+      "end": 7.46,
+      "startFrame": 214,
+      "endFrame": 224
+    },
+    {
+      "i": 22,
+      "word": "पीसकते",
+      "start": 7.46,
+      "end": 7.98,
+      "startFrame": 224,
+      "endFrame": 239
+    },
+    {
+      "i": 23,
+      "word": "हो.",
+      "start": 7.98,
+      "end": 8.16,
+      "startFrame": 239,
+      "endFrame": 245
+    },
+    {
+      "i": 24,
+      "word": "एक",
+      "start": 9.08,
+      "end": 9.36,
+      "startFrame": 272,
+      "endFrame": 281
+    },
+    {
+      "i": 25,
+      "word": "द्रिंक",
+      "start": 9.36,
+      "end": 9.66,
+      "startFrame": 281,
+      "endFrame": 290
+    },
+    {
+      "i": 26,
+      "word": "का",
+      "start": 9.66,
+      "end": 9.86,
+      "startFrame": 290,
+      "endFrame": 296
+    },
+    {
+      "i": 27,
+      "word": "प्रास",
+      "start": 9.86,
+      "end": 10.18,
+      "startFrame": 296,
+      "endFrame": 305
+    },
+    {
+      "i": 28,
+      "word": "है",
+      "start": 10.18,
+      "end": 10.4,
+      "startFrame": 305,
+      "endFrame": 312
+    },
+    {
+      "i": 29,
+      "word": "10",
+      "start": 10.4,
+      "end": 10.62,
+      "startFrame": 312,
+      "endFrame": 319
+    },
+    {
+      "i": 30,
+      "word": "रुपय.",
+      "start": 10.62,
+      "end": 11.0,
+      "startFrame": 319,
+      "endFrame": 330
+    },
+    {
+      "i": 31,
+      "word": "99",
+      "start": 11.86,
+      "end": 12.54,
+      "startFrame": 356,
+      "endFrame": 376
+    },
+    {
+      "i": 32,
+      "word": "%",
+      "start": 12.54,
+      "end": 13.04,
+      "startFrame": 376,
+      "endFrame": 391
+    },
+    {
+      "i": 33,
+      "word": "लोग",
+      "start": 13.04,
+      "end": 13.58,
+      "startFrame": 391,
+      "endFrame": 407
+    },
+    {
+      "i": 34,
+      "word": "बोलेंगे",
+      "start": 13.58,
+      "end": 14.14,
+      "startFrame": 407,
+      "endFrame": 424
+    },
+    {
+      "i": 35,
+      "word": "9",
+      "start": 14.14,
+      "end": 14.4,
+      "startFrame": 424,
+      "endFrame": 432
+    },
+    {
+      "i": 36,
+      "word": "द्रिंक्स",
+      "start": 14.4,
+      "end": 14.86,
+      "startFrame": 432,
+      "endFrame": 446
+    },
+    {
+      "i": 37,
+      "word": "या",
+      "start": 14.86,
+      "end": 15.12,
+      "startFrame": 446,
+      "endFrame": 454
+    },
+    {
+      "i": 38,
+      "word": "12",
+      "start": 15.12,
+      "end": 15.46,
+      "startFrame": 454,
+      "endFrame": 464
+    },
+    {
+      "i": 39,
+      "word": "द्रिंक्स",
+      "start": 15.46,
+      "end": 15.92,
+      "startFrame": 464,
+      "endFrame": 478
+    },
+    {
+      "i": 40,
+      "word": "पर",
+      "start": 15.92,
+      "end": 16.26,
+      "startFrame": 478,
+      "endFrame": 488
+    },
+    {
+      "i": 41,
+      "word": "दोनो",
+      "start": 16.26,
+      "end": 16.64,
+      "startFrame": 488,
+      "endFrame": 499
+    },
+    {
+      "i": 42,
+      "word": "जवाप",
+      "start": 16.64,
+      "end": 17.02,
+      "startFrame": 499,
+      "endFrame": 511
+    },
+    {
+      "i": 43,
+      "word": "बilkul",
+      "start": 17.02,
+      "end": 17.46,
+      "startFrame": 511,
+      "endFrame": 524
+    },
+    {
+      "i": 44,
+      "word": "गलत",
+      "start": 17.46,
+      "end": 17.78,
+      "startFrame": 524,
+      "endFrame": 533
+    },
+    {
+      "i": 45,
+      "word": "है.",
+      "start": 17.78,
+      "end": 17.98,
+      "startFrame": 533,
+      "endFrame": 539
+    },
+    {
+      "i": 46,
+      "word": "द्याण",
+      "start": 19.1,
+      "end": 19.78,
+      "startFrame": 573,
+      "endFrame": 593
+    },
+    {
+      "i": 47,
+      "word": "से",
+      "start": 19.78,
+      "end": 19.98,
+      "startFrame": 593,
+      "endFrame": 599
+    },
+    {
+      "i": 48,
+      "word": "सूऊनीए",
+      "start": 19.98,
+      "end": 20.42,
+      "startFrame": 599,
+      "endFrame": 613
+    },
+    {
+      "i": 49,
+      "word": "Both000,",
+      "start": 20.42,
+      "end": 21.42,
+      "startFrame": 613,
+      "endFrame": 643
+    },
+    {
+      "i": 50,
+      "word": "पहले",
+      "start": 21.42,
+      "end": 21.66,
+      "startFrame": 643,
+      "endFrame": 650
+    },
+    {
+      "i": 51,
+      "word": "आप",
+      "start": 21.66,
+      "end": 21.94,
+      "startFrame": 650,
+      "endFrame": 658
+    },
+    {
+      "i": 52,
+      "word": "90",
+      "start": 21.94,
+      "end": 22.32,
+      "startFrame": 658,
+      "endFrame": 670
+    },
+    {
+      "i": 53,
+      "word": "रुपय",
+      "start": 22.32,
+      "end": 22.74,
+      "startFrame": 670,
+      "endFrame": 682
+    },
+    {
+      "i": 54,
+      "word": "से",
+      "start": 22.74,
+      "end": 22.96,
+      "startFrame": 682,
+      "endFrame": 689
+    },
+    {
+      "i": 55,
+      "word": "9",
+      "start": 22.96,
+      "end": 23.2,
+      "startFrame": 689,
+      "endFrame": 696
+    },
+    {
+      "i": 56,
+      "word": "द्रिंकस",
+      "start": 23.2,
+      "end": 23.62,
+      "startFrame": 696,
+      "endFrame": 709
+    },
+    {
+      "i": 57,
+      "word": "ख",
+      "start": 23.62,
+      "end": 23.7,
+      "startFrame": 709,
+      "endFrame": 711
+    },
+    {
+      "i": 58,
+      "word": "demographics",
+      "start": 23.7,
+      "end": 23.92,
+      "startFrame": 711,
+      "endFrame": 718
+    },
+    {
+      "i": 59,
+      "word": "creates.",
+      "start": 23.92,
+      "end": 24.24,
+      "startFrame": 718,
+      "endFrame": 727
+    },
+    {
+      "i": 60,
+      "word": "अन",
+      "start": 24.84,
+      "end": 25.52,
+      "startFrame": 745,
+      "endFrame": 766
+    },
+    {
+      "i": 61,
+      "word": "9ressive",
+      "start": 25.52,
+      "end": 26.02,
+      "startFrame": 766,
+      "endFrame": 781
+    },
+    {
+      "i": 62,
+      "word": "two",
+      "start": 26.02,
+      "end": 26.3,
+      "startFrame": 781,
+      "endFrame": 789
+    },
+    {
+      "i": 63,
+      "word": "drinks",
+      "start": 26.3,
+      "end": 26.3,
+      "startFrame": 789,
+      "endFrame": 789
+    },
+    {
+      "i": 64,
+      "word": "को",
+      "start": 26.3,
+      "end": 26.4,
+      "startFrame": 789,
+      "endFrame": 792
+    },
+    {
+      "i": 65,
+      "word": "पीने",
+      "start": 26.4,
+      "end": 26.78,
+      "startFrame": 792,
+      "endFrame": 803
+    },
+    {
+      "i": 66,
+      "word": "केबाद",
+      "start": 26.78,
+      "end": 27.26,
+      "startFrame": 803,
+      "endFrame": 818
+    },
+    {
+      "i": 67,
+      "word": "आपंके",
+      "start": 27.26,
+      "end": 27.82,
+      "startFrame": 818,
+      "endFrame": 835
+    },
+    {
+      "i": 68,
+      "word": "पास",
+      "start": 27.82,
+      "end": 28.16,
+      "startFrame": 835,
+      "endFrame": 845
+    },
+    {
+      "i": 69,
+      "word": "रिंकाली",
+      "start": 28.16,
+      "end": 28.88,
+      "startFrame": 845,
+      "endFrame": 866
+    },
+    {
+      "i": 70,
+      "word": "बोटल्स",
+      "start": 28.88,
+      "end": 29.36,
+      "startFrame": 866,
+      "endFrame": 881
+    },
+    {
+      "i": 71,
+      "word": "अती",
+      "start": 29.36,
+      "end": 29.7,
+      "startFrame": 881,
+      "endFrame": 891
+    },
+    {
+      "i": 72,
+      "word": "है।",
+      "start": 29.7,
+      "end": 30.22,
+      "startFrame": 891,
+      "endFrame": 907
+    },
+    {
+      "i": 73,
+      "word": "इन",
+      "start": 30.22,
+      "end": 31.48,
+      "startFrame": 907,
+      "endFrame": 944
+    },
+    {
+      "i": 74,
+      "word": "9",
+      "start": 31.48,
+      "end": 31.78,
+      "startFrame": 944,
+      "endFrame": 953
+    },
+    {
+      "i": 75,
+      "word": "despite",
+      "start": 31.78,
+      "end": 32.12,
+      "startFrame": 953,
+      "endFrame": 964
+    },
+    {
+      "i": 76,
+      "word": "two",
+      "start": 32.12,
+      "end": 32.3,
+      "startFrame": 964,
+      "endFrame": 969
+    },
+    {
+      "i": 77,
+      "word": "bottles",
+      "start": 32.3,
+      "end": 32.3,
+      "startFrame": 969,
+      "endFrame": 969
+    },
+    {
+      "i": 78,
+      "word": "को",
+      "start": 32.3,
+      "end": 32.54,
+      "startFrame": 969,
+      "endFrame": 976
+    },
+    {
+      "i": 79,
+      "word": "वापस",
+      "start": 32.54,
+      "end": 32.98,
+      "startFrame": 976,
+      "endFrame": 989
+    },
+    {
+      "i": 80,
+      "word": "लेकर",
+      "start": 32.98,
+      "end": 33.4,
+      "startFrame": 989,
+      "endFrame": 1002
+    },
+    {
+      "i": 81,
+      "word": "आप",
+      "start": 33.4,
+      "end": 33.8,
+      "startFrame": 1002,
+      "endFrame": 1014
+    },
+    {
+      "i": 82,
+      "word": "को",
+      "start": 33.8,
+      "end": 34.0,
+      "startFrame": 1014,
+      "endFrame": 1020
+    },
+    {
+      "i": 83,
+      "word": "3",
+      "start": 34.0,
+      "end": 34.24,
+      "startFrame": 1020,
+      "endFrame": 1027
+    },
+    {
+      "i": 84,
+      "word": "नहीं",
+      "start": 34.24,
+      "end": 34.64,
+      "startFrame": 1027,
+      "endFrame": 1039
+    },
+    {
+      "i": 85,
+      "word": "त्रिंक्स",
+      "start": 34.64,
+      "end": 34.94,
+      "startFrame": 1039,
+      "endFrame": 1048
+    },
+    {
+      "i": 86,
+      "word": "पर",
+      "start": 34.94,
+      "end": 35.12,
+      "startFrame": 1048,
+      "endFrame": 1054
+    },
+    {
+      "i": 87,
+      "word": "मिलती",
+      "start": 35.12,
+      "end": 35.52,
+      "startFrame": 1054,
+      "endFrame": 1066
+    },
+    {
+      "i": 88,
+      "word": "है!",
+      "start": 35.52,
+      "end": 35.7,
+      "startFrame": 1066,
+      "endFrame": 1071
+    },
+    {
+      "i": 89,
+      "word": "दोल",
+      "start": 36.84,
+      "end": 37.48,
+      "startFrame": 1105,
+      "endFrame": 1124
+    },
+    {
+      "i": 90,
+      "word": "हुई",
+      "start": 37.48,
+      "end": 37.8,
+      "startFrame": 1124,
+      "endFrame": 1134
+    },
+    {
+      "i": 91,
+      "word": "बारह",
+      "start": 37.8,
+      "end": 38.16,
+      "startFrame": 1134,
+      "endFrame": 1145
+    },
+    {
+      "i": 92,
+      "word": "द्रिंटश,",
+      "start": 38.16,
+      "end": 38.7,
+      "startFrame": 1145,
+      "endFrame": 1161
+    },
+    {
+      "i": 93,
+      "word": "auf",
+      "start": 39.48,
+      "end": 39.7,
+      "startFrame": 1184,
+      "endFrame": 1191
+    },
+    {
+      "i": 94,
+      "word": "in",
+      "start": 39.7,
+      "end": 39.92,
+      "startFrame": 1191,
+      "endFrame": 1198
+    },
+    {
+      "i": 95,
+      "word": "three",
+      "start": 39.92,
+      "end": 40.22,
+      "startFrame": 1198,
+      "endFrame": 1207
+    },
+    {
+      "i": 96,
+      "word": "nahi",
+      "start": 40.22,
+      "end": 40.56,
+      "startFrame": 1207,
+      "endFrame": 1217
+    },
+    {
+      "i": 97,
+      "word": "drinks",
+      "start": 40.56,
+      "end": 40.84,
+      "startFrame": 1217,
+      "endFrame": 1225
+    },
+    {
+      "i": 98,
+      "word": "ko",
+      "start": 40.84,
+      "end": 41.06,
+      "startFrame": 1225,
+      "endFrame": 1232
+    },
+    {
+      "i": 99,
+      "word": "peekar,",
+      "start": 41.06,
+      "end": 41.52,
+      "startFrame": 1232,
+      "endFrame": 1246
+    },
+    {
+      "i": 100,
+      "word": "अब",
+      "start": 41.76,
+      "end": 41.96,
+      "startFrame": 1253,
+      "endFrame": 1259
+    },
+    {
+      "i": 101,
+      "word": "ke",
+      "start": 41.96,
+      "end": 42.08,
+      "startFrame": 1259,
+      "endFrame": 1262
+    },
+    {
+      "i": 102,
+      "word": "pas",
+      "start": 42.08,
+      "end": 42.36,
+      "startFrame": 1262,
+      "endFrame": 1271
+    },
+    {
+      "i": 103,
+      "word": "threekhali",
+      "start": 42.36,
+      "end": 43.08,
+      "startFrame": 1271,
+      "endFrame": 1292
+    },
+    {
+      "i": 104,
+      "word": "bottles",
+      "start": 43.08,
+      "end": 43.64,
+      "startFrame": 1292,
+      "endFrame": 1309
+    },
+    {
+      "i": 105,
+      "word": "aati",
+      "start": 43.64,
+      "end": 43.88,
+      "startFrame": 1309,
+      "endFrame": 1316
+    },
+    {
+      "i": 106,
+      "word": "hai.",
+      "start": 43.88,
+      "end": 44.16,
+      "startFrame": 1316,
+      "endFrame": 1325
+    },
+    {
+      "i": 107,
+      "word": "इने",
+      "start": 45.2,
+      "end": 45.84,
+      "startFrame": 1356,
+      "endFrame": 1375
+    },
+    {
+      "i": 108,
+      "word": "देकर",
+      "start": 45.84,
+      "end": 46.26,
+      "startFrame": 1375,
+      "endFrame": 1388
+    },
+    {
+      "i": 109,
+      "word": "मिलती",
+      "start": 46.26,
+      "end": 46.66,
+      "startFrame": 1388,
+      "endFrame": 1400
+    },
+    {
+      "i": 110,
+      "word": "है,",
+      "start": 46.66,
+      "end": 46.82,
+      "startFrame": 1400,
+      "endFrame": 1405
+    },
+    {
+      "i": 111,
+      "word": "one",
+      "start": 46.9,
+      "end": 47.1,
+      "startFrame": 1407,
+      "endFrame": 1413
+    },
+    {
+      "i": 112,
+      "word": "aur",
+      "start": 47.1,
+      "end": 47.42,
+      "startFrame": 1413,
+      "endFrame": 1423
+    },
+    {
+      "i": 113,
+      "word": "free",
+      "start": 47.42,
+      "end": 47.72,
+      "startFrame": 1423,
+      "endFrame": 1432
+    },
+    {
+      "i": 114,
+      "word": "drink.",
+      "start": 47.72,
+      "end": 48.06,
+      "startFrame": 1432,
+      "endFrame": 1442
+    },
+    {
+      "i": 115,
+      "word": "तोटल",
+      "start": 48.78,
+      "end": 49.42,
+      "startFrame": 1463,
+      "endFrame": 1483
+    },
+    {
+      "i": 116,
+      "word": "हुई",
+      "start": 49.42,
+      "end": 49.66,
+      "startFrame": 1483,
+      "endFrame": 1490
+    },
+    {
+      "i": 117,
+      "word": "टेरह",
+      "start": 49.66,
+      "end": 50.0,
+      "startFrame": 1490,
+      "endFrame": 1500
+    },
+    {
+      "i": 118,
+      "word": "द्रिंटश,",
+      "start": 50.0,
+      "end": 50.46,
+      "startFrame": 1500,
+      "endFrame": 1514
+    },
+    {
+      "i": 119,
+      "word": "पर",
+      "start": 51.12,
+      "end": 51.52,
+      "startFrame": 1534,
+      "endFrame": 1546
+    },
+    {
+      "i": 120,
+      "word": "कहानियहाँ",
+      "start": 51.52,
+      "end": 52.32,
+      "startFrame": 1546,
+      "endFrame": 1570
+    },
+    {
+      "i": 121,
+      "word": "कतम",
+      "start": 52.32,
+      "end": 52.6,
+      "startFrame": 1570,
+      "endFrame": 1578
+    },
+    {
+      "i": 122,
+      "word": "नहीं",
+      "start": 52.6,
+      "end": 52.92,
+      "startFrame": 1578,
+      "endFrame": 1588
+    },
+    {
+      "i": 123,
+      "word": "हूँती.",
+      "start": 52.92,
+      "end": 53.2,
+      "startFrame": 1588,
+      "endFrame": 1596
+    },
+    {
+      "i": 124,
+      "word": "अब",
+      "start": 53.96,
+      "end": 54.36,
+      "startFrame": 1619,
+      "endFrame": 1631
+    },
+    {
+      "i": 125,
+      "word": "आपके",
+      "start": 54.36,
+      "end": 54.76,
+      "startFrame": 1631,
+      "endFrame": 1643
+    },
+    {
+      "i": 126,
+      "word": "ठाष",
+      "start": 54.76,
+      "end": 55.08,
+      "startFrame": 1643,
+      "endFrame": 1652
+    },
+    {
+      "i": 127,
+      "word": "बची",
+      "start": 55.08,
+      "end": 55.46,
+      "startFrame": 1652,
+      "endFrame": 1664
+    },
+    {
+      "i": 128,
+      "word": "है,",
+      "start": 55.46,
+      "end": 55.66,
+      "startFrame": 1664,
+      "endFrame": 1670
+    },
+    {
+      "i": 129,
+      "word": "only",
+      "start": 55.84,
+      "end": 55.96,
+      "startFrame": 1675,
+      "endFrame": 1679
+    },
+    {
+      "i": 130,
+      "word": "one",
+      "start": 55.96,
+      "end": 56.38,
+      "startFrame": 1679,
+      "endFrame": 1691
+    },
+    {
+      "i": 131,
+      "word": "khali",
+      "start": 56.38,
+      "end": 56.68,
+      "startFrame": 1691,
+      "endFrame": 1700
+    },
+    {
+      "i": 132,
+      "word": "bottle.",
+      "start": 56.68,
+      "end": 57.18,
+      "startFrame": 1700,
+      "endFrame": 1715
+    },
+    {
+      "i": 133,
+      "word": "तो",
+      "start": 58.16,
+      "end": 58.3,
+      "startFrame": 1745,
+      "endFrame": 1749
+    },
+    {
+      "i": 134,
+      "word": "आप",
+      "start": 58.3,
+      "end": 58.6,
+      "startFrame": 1749,
+      "endFrame": 1758
+    },
+    {
+      "i": 135,
+      "word": "स्वब",
+      "start": 58.6,
+      "end": 58.92,
+      "startFrame": 1758,
+      "endFrame": 1768
+    },
+    {
+      "i": 136,
+      "word": "कीपर",
+      "start": 58.92,
+      "end": 59.32,
+      "startFrame": 1768,
+      "endFrame": 1780
+    },
+    {
+      "i": 137,
+      "word": "से",
+      "start": 59.32,
+      "end": 59.52,
+      "startFrame": 1780,
+      "endFrame": 1786
+    },
+    {
+      "i": 138,
+      "word": "two",
+      "start": 59.52,
+      "end": 59.66,
+      "startFrame": 1786,
+      "endFrame": 1790
+    },
+    {
+      "i": 139,
+      "word": "khali",
+      "start": 59.66,
+      "end": 59.98,
+      "startFrame": 1790,
+      "endFrame": 1799
+    },
+    {
+      "i": 140,
+      "word": "bottles",
+      "start": 59.98,
+      "end": 60.56,
+      "startFrame": 1799,
+      "endFrame": 1817
+    },
+    {
+      "i": 141,
+      "word": "uudhar",
+      "start": 60.56,
+      "end": 60.98,
+      "startFrame": 1817,
+      "endFrame": 1829
+    },
+    {
+      "i": 142,
+      "word": "mangthey",
+      "start": 60.98,
+      "end": 61.44,
+      "startFrame": 1829,
+      "endFrame": 1843
+    },
+    {
+      "i": 143,
+      "word": "ho.",
+      "start": 61.44,
+      "end": 61.62,
+      "startFrame": 1843,
+      "endFrame": 1849
+    },
+    {
+      "i": 144,
+      "word": "तीन",
+      "start": 61.62,
+      "end": 62.94,
+      "startFrame": 1849,
+      "endFrame": 1888
+    },
+    {
+      "i": 145,
+      "word": "बोटल्स",
+      "start": 62.94,
+      "end": 63.4,
+      "startFrame": 1888,
+      "endFrame": 1902
+    },
+    {
+      "i": 146,
+      "word": "वापस",
+      "start": 63.4,
+      "end": 63.82,
+      "startFrame": 1902,
+      "endFrame": 1915
+    },
+    {
+      "i": 147,
+      "word": "करके",
+      "start": 63.82,
+      "end": 64.18,
+      "startFrame": 1915,
+      "endFrame": 1925
+    },
+    {
+      "i": 148,
+      "word": "मिलती",
+      "start": 64.18,
+      "end": 64.54,
+      "startFrame": 1925,
+      "endFrame": 1936
+    },
+    {
+      "i": 149,
+      "word": "है",
+      "start": 64.54,
+      "end": 64.72,
+      "startFrame": 1936,
+      "endFrame": 1942
+    },
+    {
+      "i": 150,
+      "word": "वान",
+      "start": 64.72,
+      "end": 65.06,
+      "startFrame": 1942,
+      "endFrame": 1952
+    },
+    {
+      "i": 151,
+      "word": "आखिरी",
+      "start": 65.06,
+      "end": 65.6,
+      "startFrame": 1952,
+      "endFrame": 1968
+    },
+    {
+      "i": 152,
+      "word": "द्रिंग.",
+      "start": 65.6,
+      "end": 65.92,
+      "startFrame": 1968,
+      "endFrame": 1978
+    },
+    {
+      "i": 153,
+      "word": "यू",
+      "start": 66.74,
+      "end": 67.04,
+      "startFrame": 2002,
+      "endFrame": 2011
+    },
+    {
+      "i": 154,
+      "word": "स्पीकर",
+      "start": 67.04,
+      "end": 67.54,
+      "startFrame": 2011,
+      "endFrame": 2026
+    },
+    {
+      "i": 155,
+      "word": "खाली",
+      "start": 67.54,
+      "end": 67.94,
+      "startFrame": 2026,
+      "endFrame": 2038
+    },
+    {
+      "i": 156,
+      "word": "बोटल",
+      "start": 67.94,
+      "end": 68.34,
+      "startFrame": 2038,
+      "endFrame": 2050
+    },
+    {
+      "i": 157,
+      "word": "शोप",
+      "start": 68.34,
+      "end": 68.62,
+      "startFrame": 2050,
+      "endFrame": 2059
+    },
+    {
+      "i": 158,
+      "word": "कीपर",
+      "start": 68.62,
+      "end": 69.04,
+      "startFrame": 2059,
+      "endFrame": 2071
+    },
+    {
+      "i": 159,
+      "word": "को",
+      "start": 69.04,
+      "end": 69.2,
+      "startFrame": 2071,
+      "endFrame": 2076
+    },
+    {
+      "i": 160,
+      "word": "वापस",
+      "start": 69.2,
+      "end": 69.6,
+      "startFrame": 2076,
+      "endFrame": 2088
+    },
+    {
+      "i": 161,
+      "word": "कर",
+      "start": 69.6,
+      "end": 69.76,
+      "startFrame": 2088,
+      "endFrame": 2093
+    },
+    {
+      "i": 162,
+      "word": "दू.",
+      "start": 69.76,
+      "end": 69.94,
+      "startFrame": 2093,
+      "endFrame": 2098
+    },
+    {
+      "i": 163,
+      "word": "फाइनल",
+      "start": 70.7,
+      "end": 71.38,
+      "startFrame": 2121,
+      "endFrame": 2141
+    },
+    {
+      "i": 164,
+      "word": "अनसर",
+      "start": 71.38,
+      "end": 71.9,
+      "startFrame": 2141,
+      "endFrame": 2157
+    },
+    {
+      "i": 165,
+      "word": "है",
+      "start": 71.9,
+      "end": 72.12,
+      "startFrame": 2157,
+      "endFrame": 2164
+    },
+    {
+      "i": 166,
+      "word": "चोदह",
+      "start": 72.12,
+      "end": 72.52,
+      "startFrame": 2164,
+      "endFrame": 2176
+    },
+    {
+      "i": 167,
+      "word": "द्रिंखस.",
+      "start": 72.52,
+      "end": 73.1,
+      "startFrame": 2176,
+      "endFrame": 2193
+    },
+    {
+      "i": 168,
+      "word": "कोमेंट",
+      "start": 73.82,
+      "end": 74.24,
+      "startFrame": 2215,
+      "endFrame": 2227
+    },
+    {
+      "i": 169,
+      "word": "करके",
+      "start": 74.24,
+      "end": 74.58,
+      "startFrame": 2227,
+      "endFrame": 2237
+    },
+    {
+      "i": 170,
+      "word": "बताओ",
+      "start": 74.58,
+      "end": 75.02,
+      "startFrame": 2237,
+      "endFrame": 2251
+    },
+    {
+      "i": 171,
+      "word": "क्या",
+      "start": 75.02,
+      "end": 75.46,
+      "startFrame": 2251,
+      "endFrame": 2264
+    },
+    {
+      "i": 172,
+      "word": "आपका",
+      "start": 75.46,
+      "end": 75.86,
+      "startFrame": 2264,
+      "endFrame": 2276
+    },
+    {
+      "i": 173,
+      "word": "दिमाक",
+      "start": 75.86,
+      "end": 76.26,
+      "startFrame": 2276,
+      "endFrame": 2288
+    },
+    {
+      "i": 174,
+      "word": "गूमाया",
+      "start": 76.26,
+      "end": 76.76,
+      "startFrame": 2288,
+      "endFrame": 2303
+    },
+    {
+      "i": 175,
+      "word": "नहीं?",
+      "start": 76.76,
+      "end": 77.1,
+      "startFrame": 2303,
+      "endFrame": 2313
+    }
+  ],
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 8.16,
+      "text": "अगर तीन खाली बोटल्स वापस करने पर एक नहीं कोल्ड द्रिंक फ्री मिलती है, तो 90 रुपय में आप तोटल कितनी द्रिंक्स पीसकते हो."
+    },
+    {
+      "start": 9.08,
+      "end": 11.0,
+      "text": "एक द्रिंक का प्रास है 10 रुपय."
+    },
+    {
+      "start": 11.86,
+      "end": 17.98,
+      "text": "99% लोग बोलेंगे 9 द्रिंक्स या 12 द्रिंक्स पर दोनो जवाप बilkul गलत है."
+    },
+    {
+      "start": 19.1,
+      "end": 21.42,
+      "text": "द्याण से सूऊनीए Both000,"
+    },
+    {
+      "start": 21.42,
+      "end": 24.24,
+      "text": "पहले आप 90 रुपय से 9 द्रिंकस ख demographics creates."
+    },
+    {
+      "start": 24.84,
+      "end": 30.22,
+      "text": "अन 9ressive two drinks को पीने केबाद आपंके पास रिंकाली बोटल्स अती है।"
+    },
+    {
+      "start": 30.22,
+      "end": 35.7,
+      "text": "इन 9 despite two bottles को वापस लेकर आप को 3 नहीं त्रिंक्स पर मिलती है!"
+    },
+    {
+      "start": 36.84,
+      "end": 41.52,
+      "text": "दोल हुई बारह द्रिंटश, auf in three nahi drinks ko peekar,"
+    },
+    {
+      "start": 41.76,
+      "end": 44.16,
+      "text": "अब ke pas threekhali bottles aati hai."
+    },
+    {
+      "start": 45.2,
+      "end": 48.06,
+      "text": "इने देकर मिलती है, one aur free drink."
+    },
+    {
+      "start": 48.78,
+      "end": 50.46,
+      "text": "तोटल हुई टेरह द्रिंटश,"
+    },
+    {
+      "start": 51.12,
+      "end": 53.2,
+      "text": "पर कहानियहाँ कतम नहीं हूँती."
+    },
+    {
+      "start": 53.96,
+      "end": 57.18,
+      "text": "अब आपके ठाष बची है, only one khali bottle."
+    },
+    {
+      "start": 58.16,
+      "end": 61.62,
+      "text": "तो आप स्वब कीपर से two khali bottles uudhar mangthey ho."
+    },
+    {
+      "start": 61.62,
+      "end": 65.92,
+      "text": "तीन बोटल्स वापस करके मिलती है वान आखिरी द्रिंग."
+    },
+    {
+      "start": 66.74,
+      "end": 69.94,
+      "text": "यू स्पीकर खाली बोटल शोप कीपर को वापस कर दू."
+    },
+    {
+      "start": 70.7,
+      "end": 73.1,
+      "text": "फाइनल अनसर है चोदह द्रिंखस."
+    },
+    {
+      "start": 73.82,
+      "end": 77.1,
+      "text": "कोमेंट करके बताओ क्या आपका दिमाक गूमाया नहीं?"
+    }
+  ]
+}

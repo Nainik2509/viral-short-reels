@@ -1,0 +1,1321 @@
+{
+  "audio": "voice/lunchboxes_tanks.mp3",
+  "language": "en",
+  "language_probability": 0.999,
+  "duration": 60.264,
+  "model": "small",
+  "fps": 30,
+  "text": "In 1971, 50 heavy enemy battle tanks were charging across the desert to crush an outnumbered outpost. But they were stopped dead in their tracks by 12 stainless steel lunchboxes. Here is the genius psychological bluff that saved the day. Just 120 Indian soldiers were defending the isolated Longwala Post. When 50 enemy tanks appeared on the horizon, the soldiers had almost zero anti-tank mines left. So during the dark midnight hours, they buried 12 round metal Tiffin lunchboxes shallowly under the sand with their shiny lid sticking out. When the enemy tank commander saw the metallic circles reflecting in his night vision binoculars, he panicked. He assumed it was a massive, lethal minefield. The enemy halted all 50 tanks and spent five critical hours diffusing sandwiches and roti crumbs instead of attacking. By sunrise, Indian Air Force fighter jets arrived and pulverized the entire tank fleet. A bluff that went down in military history.",
+  "words": [
+    {
+      "i": 0,
+      "word": "In",
+      "start": 0.0,
+      "end": 0.28,
+      "startFrame": 0,
+      "endFrame": 8
+    },
+    {
+      "i": 1,
+      "word": "1971,",
+      "start": 0.28,
+      "end": 1.06,
+      "startFrame": 8,
+      "endFrame": 32
+    },
+    {
+      "i": 2,
+      "word": "50",
+      "start": 1.64,
+      "end": 1.92,
+      "startFrame": 49,
+      "endFrame": 58
+    },
+    {
+      "i": 3,
+      "word": "heavy",
+      "start": 1.92,
+      "end": 2.18,
+      "startFrame": 58,
+      "endFrame": 65
+    },
+    {
+      "i": 4,
+      "word": "enemy",
+      "start": 2.18,
+      "end": 2.54,
+      "startFrame": 65,
+      "endFrame": 76
+    },
+    {
+      "i": 5,
+      "word": "battle",
+      "start": 2.54,
+      "end": 2.84,
+      "startFrame": 76,
+      "endFrame": 85
+    },
+    {
+      "i": 6,
+      "word": "tanks",
+      "start": 2.84,
+      "end": 3.22,
+      "startFrame": 85,
+      "endFrame": 97
+    },
+    {
+      "i": 7,
+      "word": "were",
+      "start": 3.22,
+      "end": 3.42,
+      "startFrame": 97,
+      "endFrame": 103
+    },
+    {
+      "i": 8,
+      "word": "charging",
+      "start": 3.42,
+      "end": 3.7,
+      "startFrame": 103,
+      "endFrame": 111
+    },
+    {
+      "i": 9,
+      "word": "across",
+      "start": 3.7,
+      "end": 4.02,
+      "startFrame": 111,
+      "endFrame": 121
+    },
+    {
+      "i": 10,
+      "word": "the",
+      "start": 4.02,
+      "end": 4.28,
+      "startFrame": 121,
+      "endFrame": 128
+    },
+    {
+      "i": 11,
+      "word": "desert",
+      "start": 4.28,
+      "end": 4.5,
+      "startFrame": 128,
+      "endFrame": 135
+    },
+    {
+      "i": 12,
+      "word": "to",
+      "start": 4.5,
+      "end": 4.72,
+      "startFrame": 135,
+      "endFrame": 142
+    },
+    {
+      "i": 13,
+      "word": "crush",
+      "start": 4.72,
+      "end": 4.96,
+      "startFrame": 142,
+      "endFrame": 149
+    },
+    {
+      "i": 14,
+      "word": "an",
+      "start": 4.96,
+      "end": 5.12,
+      "startFrame": 149,
+      "endFrame": 154
+    },
+    {
+      "i": 15,
+      "word": "outnumbered",
+      "start": 5.12,
+      "end": 5.6,
+      "startFrame": 154,
+      "endFrame": 168
+    },
+    {
+      "i": 16,
+      "word": "outpost.",
+      "start": 5.6,
+      "end": 5.98,
+      "startFrame": 168,
+      "endFrame": 179
+    },
+    {
+      "i": 17,
+      "word": "But",
+      "start": 6.76,
+      "end": 7.16,
+      "startFrame": 203,
+      "endFrame": 215
+    },
+    {
+      "i": 18,
+      "word": "they",
+      "start": 7.16,
+      "end": 7.3,
+      "startFrame": 215,
+      "endFrame": 219
+    },
+    {
+      "i": 19,
+      "word": "were",
+      "start": 7.3,
+      "end": 7.42,
+      "startFrame": 219,
+      "endFrame": 223
+    },
+    {
+      "i": 20,
+      "word": "stopped",
+      "start": 7.42,
+      "end": 7.66,
+      "startFrame": 223,
+      "endFrame": 230
+    },
+    {
+      "i": 21,
+      "word": "dead",
+      "start": 7.66,
+      "end": 7.98,
+      "startFrame": 230,
+      "endFrame": 239
+    },
+    {
+      "i": 22,
+      "word": "in",
+      "start": 7.98,
+      "end": 8.16,
+      "startFrame": 239,
+      "endFrame": 245
+    },
+    {
+      "i": 23,
+      "word": "their",
+      "start": 8.16,
+      "end": 8.28,
+      "startFrame": 245,
+      "endFrame": 248
+    },
+    {
+      "i": 24,
+      "word": "tracks",
+      "start": 8.28,
+      "end": 8.6,
+      "startFrame": 248,
+      "endFrame": 258
+    },
+    {
+      "i": 25,
+      "word": "by",
+      "start": 8.6,
+      "end": 8.82,
+      "startFrame": 258,
+      "endFrame": 265
+    },
+    {
+      "i": 26,
+      "word": "12",
+      "start": 8.82,
+      "end": 9.08,
+      "startFrame": 265,
+      "endFrame": 272
+    },
+    {
+      "i": 27,
+      "word": "stainless",
+      "start": 9.08,
+      "end": 9.54,
+      "startFrame": 272,
+      "endFrame": 286
+    },
+    {
+      "i": 28,
+      "word": "steel",
+      "start": 9.54,
+      "end": 9.88,
+      "startFrame": 286,
+      "endFrame": 296
+    },
+    {
+      "i": 29,
+      "word": "lunchboxes.",
+      "start": 9.88,
+      "end": 10.72,
+      "startFrame": 296,
+      "endFrame": 322
+    },
+    {
+      "i": 30,
+      "word": "Here",
+      "start": 11.6,
+      "end": 11.8,
+      "startFrame": 348,
+      "endFrame": 354
+    },
+    {
+      "i": 31,
+      "word": "is",
+      "start": 11.8,
+      "end": 11.94,
+      "startFrame": 354,
+      "endFrame": 358
+    },
+    {
+      "i": 32,
+      "word": "the",
+      "start": 11.94,
+      "end": 12.08,
+      "startFrame": 358,
+      "endFrame": 362
+    },
+    {
+      "i": 33,
+      "word": "genius",
+      "start": 12.08,
+      "end": 12.38,
+      "startFrame": 362,
+      "endFrame": 371
+    },
+    {
+      "i": 34,
+      "word": "psychological",
+      "start": 12.38,
+      "end": 12.98,
+      "startFrame": 371,
+      "endFrame": 389
+    },
+    {
+      "i": 35,
+      "word": "bluff",
+      "start": 12.98,
+      "end": 13.44,
+      "startFrame": 389,
+      "endFrame": 403
+    },
+    {
+      "i": 36,
+      "word": "that",
+      "start": 13.44,
+      "end": 13.68,
+      "startFrame": 403,
+      "endFrame": 410
+    },
+    {
+      "i": 37,
+      "word": "saved",
+      "start": 13.68,
+      "end": 13.96,
+      "startFrame": 410,
+      "endFrame": 419
+    },
+    {
+      "i": 38,
+      "word": "the",
+      "start": 13.96,
+      "end": 14.1,
+      "startFrame": 419,
+      "endFrame": 423
+    },
+    {
+      "i": 39,
+      "word": "day.",
+      "start": 14.1,
+      "end": 14.3,
+      "startFrame": 423,
+      "endFrame": 429
+    },
+    {
+      "i": 40,
+      "word": "Just",
+      "start": 15.28,
+      "end": 15.48,
+      "startFrame": 458,
+      "endFrame": 464
+    },
+    {
+      "i": 41,
+      "word": "120",
+      "start": 15.48,
+      "end": 16.24,
+      "startFrame": 464,
+      "endFrame": 487
+    },
+    {
+      "i": 42,
+      "word": "Indian",
+      "start": 16.24,
+      "end": 16.62,
+      "startFrame": 487,
+      "endFrame": 499
+    },
+    {
+      "i": 43,
+      "word": "soldiers",
+      "start": 16.62,
+      "end": 17.04,
+      "startFrame": 499,
+      "endFrame": 511
+    },
+    {
+      "i": 44,
+      "word": "were",
+      "start": 17.04,
+      "end": 17.34,
+      "startFrame": 511,
+      "endFrame": 520
+    },
+    {
+      "i": 45,
+      "word": "defending",
+      "start": 17.34,
+      "end": 17.64,
+      "startFrame": 520,
+      "endFrame": 529
+    },
+    {
+      "i": 46,
+      "word": "the",
+      "start": 17.64,
+      "end": 17.88,
+      "startFrame": 529,
+      "endFrame": 536
+    },
+    {
+      "i": 47,
+      "word": "isolated",
+      "start": 17.88,
+      "end": 18.36,
+      "startFrame": 536,
+      "endFrame": 551
+    },
+    {
+      "i": 48,
+      "word": "Longwala",
+      "start": 18.36,
+      "end": 18.98,
+      "startFrame": 551,
+      "endFrame": 569
+    },
+    {
+      "i": 49,
+      "word": "Post.",
+      "start": 18.98,
+      "end": 19.32,
+      "startFrame": 569,
+      "endFrame": 580
+    },
+    {
+      "i": 50,
+      "word": "When",
+      "start": 20.26,
+      "end": 20.54,
+      "startFrame": 608,
+      "endFrame": 616
+    },
+    {
+      "i": 51,
+      "word": "50",
+      "start": 20.54,
+      "end": 20.88,
+      "startFrame": 616,
+      "endFrame": 626
+    },
+    {
+      "i": 52,
+      "word": "enemy",
+      "start": 20.88,
+      "end": 21.18,
+      "startFrame": 626,
+      "endFrame": 635
+    },
+    {
+      "i": 53,
+      "word": "tanks",
+      "start": 21.18,
+      "end": 21.58,
+      "startFrame": 635,
+      "endFrame": 647
+    },
+    {
+      "i": 54,
+      "word": "appeared",
+      "start": 21.58,
+      "end": 21.88,
+      "startFrame": 647,
+      "endFrame": 656
+    },
+    {
+      "i": 55,
+      "word": "on",
+      "start": 21.88,
+      "end": 22.08,
+      "startFrame": 656,
+      "endFrame": 662
+    },
+    {
+      "i": 56,
+      "word": "the",
+      "start": 22.08,
+      "end": 22.18,
+      "startFrame": 662,
+      "endFrame": 665
+    },
+    {
+      "i": 57,
+      "word": "horizon,",
+      "start": 22.18,
+      "end": 22.6,
+      "startFrame": 665,
+      "endFrame": 678
+    },
+    {
+      "i": 58,
+      "word": "the",
+      "start": 22.92,
+      "end": 23.04,
+      "startFrame": 688,
+      "endFrame": 691
+    },
+    {
+      "i": 59,
+      "word": "soldiers",
+      "start": 23.04,
+      "end": 23.3,
+      "startFrame": 691,
+      "endFrame": 699
+    },
+    {
+      "i": 60,
+      "word": "had",
+      "start": 23.3,
+      "end": 23.58,
+      "startFrame": 699,
+      "endFrame": 707
+    },
+    {
+      "i": 61,
+      "word": "almost",
+      "start": 23.58,
+      "end": 23.88,
+      "startFrame": 707,
+      "endFrame": 716
+    },
+    {
+      "i": 62,
+      "word": "zero",
+      "start": 23.88,
+      "end": 24.2,
+      "startFrame": 716,
+      "endFrame": 726
+    },
+    {
+      "i": 63,
+      "word": "anti",
+      "start": 24.2,
+      "end": 24.56,
+      "startFrame": 726,
+      "endFrame": 737
+    },
+    {
+      "i": 64,
+      "word": "-tank",
+      "start": 24.56,
+      "end": 24.82,
+      "startFrame": 737,
+      "endFrame": 745
+    },
+    {
+      "i": 65,
+      "word": "mines",
+      "start": 24.82,
+      "end": 25.18,
+      "startFrame": 745,
+      "endFrame": 755
+    },
+    {
+      "i": 66,
+      "word": "left.",
+      "start": 25.18,
+      "end": 25.46,
+      "startFrame": 755,
+      "endFrame": 764
+    },
+    {
+      "i": 67,
+      "word": "So",
+      "start": 26.46,
+      "end": 26.72,
+      "startFrame": 794,
+      "endFrame": 802
+    },
+    {
+      "i": 68,
+      "word": "during",
+      "start": 26.72,
+      "end": 26.96,
+      "startFrame": 802,
+      "endFrame": 809
+    },
+    {
+      "i": 69,
+      "word": "the",
+      "start": 26.96,
+      "end": 27.1,
+      "startFrame": 809,
+      "endFrame": 813
+    },
+    {
+      "i": 70,
+      "word": "dark",
+      "start": 27.1,
+      "end": 27.38,
+      "startFrame": 813,
+      "endFrame": 821
+    },
+    {
+      "i": 71,
+      "word": "midnight",
+      "start": 27.38,
+      "end": 27.64,
+      "startFrame": 821,
+      "endFrame": 829
+    },
+    {
+      "i": 72,
+      "word": "hours,",
+      "start": 27.64,
+      "end": 28.16,
+      "startFrame": 829,
+      "endFrame": 845
+    },
+    {
+      "i": 73,
+      "word": "they",
+      "start": 28.48,
+      "end": 28.62,
+      "startFrame": 854,
+      "endFrame": 859
+    },
+    {
+      "i": 74,
+      "word": "buried",
+      "start": 28.62,
+      "end": 28.9,
+      "startFrame": 859,
+      "endFrame": 867
+    },
+    {
+      "i": 75,
+      "word": "12",
+      "start": 28.9,
+      "end": 29.2,
+      "startFrame": 867,
+      "endFrame": 876
+    },
+    {
+      "i": 76,
+      "word": "round",
+      "start": 29.2,
+      "end": 29.52,
+      "startFrame": 876,
+      "endFrame": 886
+    },
+    {
+      "i": 77,
+      "word": "metal",
+      "start": 29.52,
+      "end": 29.82,
+      "startFrame": 886,
+      "endFrame": 895
+    },
+    {
+      "i": 78,
+      "word": "Tiffin",
+      "start": 29.82,
+      "end": 30.2,
+      "startFrame": 895,
+      "endFrame": 906
+    },
+    {
+      "i": 79,
+      "word": "lunchboxes",
+      "start": 30.2,
+      "end": 30.86,
+      "startFrame": 906,
+      "endFrame": 926
+    },
+    {
+      "i": 80,
+      "word": "shallowly",
+      "start": 30.86,
+      "end": 31.38,
+      "startFrame": 926,
+      "endFrame": 941
+    },
+    {
+      "i": 81,
+      "word": "under",
+      "start": 31.38,
+      "end": 31.6,
+      "startFrame": 941,
+      "endFrame": 948
+    },
+    {
+      "i": 82,
+      "word": "the",
+      "start": 31.6,
+      "end": 31.74,
+      "startFrame": 948,
+      "endFrame": 952
+    },
+    {
+      "i": 83,
+      "word": "sand",
+      "start": 31.74,
+      "end": 32.06,
+      "startFrame": 952,
+      "endFrame": 962
+    },
+    {
+      "i": 84,
+      "word": "with",
+      "start": 32.06,
+      "end": 32.18,
+      "startFrame": 962,
+      "endFrame": 965
+    },
+    {
+      "i": 85,
+      "word": "their",
+      "start": 32.18,
+      "end": 32.34,
+      "startFrame": 965,
+      "endFrame": 970
+    },
+    {
+      "i": 86,
+      "word": "shiny",
+      "start": 32.34,
+      "end": 32.66,
+      "startFrame": 970,
+      "endFrame": 980
+    },
+    {
+      "i": 87,
+      "word": "lid",
+      "start": 32.66,
+      "end": 32.94,
+      "startFrame": 980,
+      "endFrame": 988
+    },
+    {
+      "i": 88,
+      "word": "sticking",
+      "start": 32.94,
+      "end": 33.2,
+      "startFrame": 988,
+      "endFrame": 996
+    },
+    {
+      "i": 89,
+      "word": "out.",
+      "start": 33.2,
+      "end": 33.54,
+      "startFrame": 996,
+      "endFrame": 1006
+    },
+    {
+      "i": 90,
+      "word": "When",
+      "start": 34.48,
+      "end": 34.64,
+      "startFrame": 1034,
+      "endFrame": 1039
+    },
+    {
+      "i": 91,
+      "word": "the",
+      "start": 34.64,
+      "end": 34.78,
+      "startFrame": 1039,
+      "endFrame": 1043
+    },
+    {
+      "i": 92,
+      "word": "enemy",
+      "start": 34.78,
+      "end": 35.02,
+      "startFrame": 1043,
+      "endFrame": 1051
+    },
+    {
+      "i": 93,
+      "word": "tank",
+      "start": 35.02,
+      "end": 35.36,
+      "startFrame": 1051,
+      "endFrame": 1061
+    },
+    {
+      "i": 94,
+      "word": "commander",
+      "start": 35.36,
+      "end": 35.78,
+      "startFrame": 1061,
+      "endFrame": 1073
+    },
+    {
+      "i": 95,
+      "word": "saw",
+      "start": 35.78,
+      "end": 36.04,
+      "startFrame": 1073,
+      "endFrame": 1081
+    },
+    {
+      "i": 96,
+      "word": "the",
+      "start": 36.04,
+      "end": 36.2,
+      "startFrame": 1081,
+      "endFrame": 1086
+    },
+    {
+      "i": 97,
+      "word": "metallic",
+      "start": 36.2,
+      "end": 36.54,
+      "startFrame": 1086,
+      "endFrame": 1096
+    },
+    {
+      "i": 98,
+      "word": "circles",
+      "start": 36.54,
+      "end": 36.94,
+      "startFrame": 1096,
+      "endFrame": 1108
+    },
+    {
+      "i": 99,
+      "word": "reflecting",
+      "start": 36.94,
+      "end": 37.4,
+      "startFrame": 1108,
+      "endFrame": 1122
+    },
+    {
+      "i": 100,
+      "word": "in",
+      "start": 37.4,
+      "end": 37.68,
+      "startFrame": 1122,
+      "endFrame": 1130
+    },
+    {
+      "i": 101,
+      "word": "his",
+      "start": 37.68,
+      "end": 37.8,
+      "startFrame": 1130,
+      "endFrame": 1134
+    },
+    {
+      "i": 102,
+      "word": "night",
+      "start": 37.8,
+      "end": 38.0,
+      "startFrame": 1134,
+      "endFrame": 1140
+    },
+    {
+      "i": 103,
+      "word": "vision",
+      "start": 38.0,
+      "end": 38.32,
+      "startFrame": 1140,
+      "endFrame": 1150
+    },
+    {
+      "i": 104,
+      "word": "binoculars,",
+      "start": 38.32,
+      "end": 39.0,
+      "startFrame": 1150,
+      "endFrame": 1170
+    },
+    {
+      "i": 105,
+      "word": "he",
+      "start": 39.34,
+      "end": 39.46,
+      "startFrame": 1180,
+      "endFrame": 1184
+    },
+    {
+      "i": 106,
+      "word": "panicked.",
+      "start": 39.46,
+      "end": 39.9,
+      "startFrame": 1184,
+      "endFrame": 1197
+    },
+    {
+      "i": 107,
+      "word": "He",
+      "start": 40.78,
+      "end": 40.98,
+      "startFrame": 1223,
+      "endFrame": 1229
+    },
+    {
+      "i": 108,
+      "word": "assumed",
+      "start": 40.98,
+      "end": 41.32,
+      "startFrame": 1229,
+      "endFrame": 1240
+    },
+    {
+      "i": 109,
+      "word": "it",
+      "start": 41.32,
+      "end": 41.5,
+      "startFrame": 1240,
+      "endFrame": 1245
+    },
+    {
+      "i": 110,
+      "word": "was",
+      "start": 41.5,
+      "end": 41.6,
+      "startFrame": 1245,
+      "endFrame": 1248
+    },
+    {
+      "i": 111,
+      "word": "a",
+      "start": 41.6,
+      "end": 41.72,
+      "startFrame": 1248,
+      "endFrame": 1252
+    },
+    {
+      "i": 112,
+      "word": "massive,",
+      "start": 41.72,
+      "end": 42.08,
+      "startFrame": 1252,
+      "endFrame": 1262
+    },
+    {
+      "i": 113,
+      "word": "lethal",
+      "start": 42.42,
+      "end": 42.68,
+      "startFrame": 1273,
+      "endFrame": 1280
+    },
+    {
+      "i": 114,
+      "word": "minefield.",
+      "start": 42.68,
+      "end": 43.2,
+      "startFrame": 1280,
+      "endFrame": 1296
+    },
+    {
+      "i": 115,
+      "word": "The",
+      "start": 44.18,
+      "end": 44.36,
+      "startFrame": 1325,
+      "endFrame": 1331
+    },
+    {
+      "i": 116,
+      "word": "enemy",
+      "start": 44.36,
+      "end": 44.62,
+      "startFrame": 1331,
+      "endFrame": 1339
+    },
+    {
+      "i": 117,
+      "word": "halted",
+      "start": 44.62,
+      "end": 45.04,
+      "startFrame": 1339,
+      "endFrame": 1351
+    },
+    {
+      "i": 118,
+      "word": "all",
+      "start": 45.04,
+      "end": 45.24,
+      "startFrame": 1351,
+      "endFrame": 1357
+    },
+    {
+      "i": 119,
+      "word": "50",
+      "start": 45.24,
+      "end": 45.52,
+      "startFrame": 1357,
+      "endFrame": 1366
+    },
+    {
+      "i": 120,
+      "word": "tanks",
+      "start": 45.52,
+      "end": 45.94,
+      "startFrame": 1366,
+      "endFrame": 1378
+    },
+    {
+      "i": 121,
+      "word": "and",
+      "start": 45.94,
+      "end": 46.14,
+      "startFrame": 1378,
+      "endFrame": 1384
+    },
+    {
+      "i": 122,
+      "word": "spent",
+      "start": 46.14,
+      "end": 46.36,
+      "startFrame": 1384,
+      "endFrame": 1391
+    },
+    {
+      "i": 123,
+      "word": "five",
+      "start": 46.36,
+      "end": 46.68,
+      "startFrame": 1391,
+      "endFrame": 1400
+    },
+    {
+      "i": 124,
+      "word": "critical",
+      "start": 46.68,
+      "end": 47.02,
+      "startFrame": 1400,
+      "endFrame": 1411
+    },
+    {
+      "i": 125,
+      "word": "hours",
+      "start": 47.02,
+      "end": 47.38,
+      "startFrame": 1411,
+      "endFrame": 1421
+    },
+    {
+      "i": 126,
+      "word": "diffusing",
+      "start": 47.38,
+      "end": 47.94,
+      "startFrame": 1421,
+      "endFrame": 1438
+    },
+    {
+      "i": 127,
+      "word": "sandwiches",
+      "start": 47.94,
+      "end": 48.36,
+      "startFrame": 1438,
+      "endFrame": 1451
+    },
+    {
+      "i": 128,
+      "word": "and",
+      "start": 48.36,
+      "end": 48.8,
+      "startFrame": 1451,
+      "endFrame": 1464
+    },
+    {
+      "i": 129,
+      "word": "roti",
+      "start": 48.8,
+      "end": 49.16,
+      "startFrame": 1464,
+      "endFrame": 1475
+    },
+    {
+      "i": 130,
+      "word": "crumbs",
+      "start": 49.16,
+      "end": 49.52,
+      "startFrame": 1475,
+      "endFrame": 1486
+    },
+    {
+      "i": 131,
+      "word": "instead",
+      "start": 49.52,
+      "end": 49.88,
+      "startFrame": 1486,
+      "endFrame": 1496
+    },
+    {
+      "i": 132,
+      "word": "of",
+      "start": 49.88,
+      "end": 50.04,
+      "startFrame": 1496,
+      "endFrame": 1501
+    },
+    {
+      "i": 133,
+      "word": "attacking.",
+      "start": 50.04,
+      "end": 50.4,
+      "startFrame": 1501,
+      "endFrame": 1512
+    },
+    {
+      "i": 134,
+      "word": "By",
+      "start": 51.24,
+      "end": 51.54,
+      "startFrame": 1537,
+      "endFrame": 1546
+    },
+    {
+      "i": 135,
+      "word": "sunrise,",
+      "start": 51.54,
+      "end": 52.06,
+      "startFrame": 1546,
+      "endFrame": 1562
+    },
+    {
+      "i": 136,
+      "word": "Indian",
+      "start": 52.5,
+      "end": 52.7,
+      "startFrame": 1575,
+      "endFrame": 1581
+    },
+    {
+      "i": 137,
+      "word": "Air",
+      "start": 52.7,
+      "end": 52.98,
+      "startFrame": 1581,
+      "endFrame": 1589
+    },
+    {
+      "i": 138,
+      "word": "Force",
+      "start": 52.98,
+      "end": 53.22,
+      "startFrame": 1589,
+      "endFrame": 1597
+    },
+    {
+      "i": 139,
+      "word": "fighter",
+      "start": 53.22,
+      "end": 53.58,
+      "startFrame": 1597,
+      "endFrame": 1607
+    },
+    {
+      "i": 140,
+      "word": "jets",
+      "start": 53.58,
+      "end": 53.88,
+      "startFrame": 1607,
+      "endFrame": 1616
+    },
+    {
+      "i": 141,
+      "word": "arrived",
+      "start": 53.88,
+      "end": 54.3,
+      "startFrame": 1616,
+      "endFrame": 1629
+    },
+    {
+      "i": 142,
+      "word": "and",
+      "start": 54.3,
+      "end": 54.56,
+      "startFrame": 1629,
+      "endFrame": 1637
+    },
+    {
+      "i": 143,
+      "word": "pulverized",
+      "start": 54.56,
+      "end": 55.18,
+      "startFrame": 1637,
+      "endFrame": 1655
+    },
+    {
+      "i": 144,
+      "word": "the",
+      "start": 55.18,
+      "end": 55.32,
+      "startFrame": 1655,
+      "endFrame": 1660
+    },
+    {
+      "i": 145,
+      "word": "entire",
+      "start": 55.32,
+      "end": 55.7,
+      "startFrame": 1660,
+      "endFrame": 1671
+    },
+    {
+      "i": 146,
+      "word": "tank",
+      "start": 55.7,
+      "end": 55.98,
+      "startFrame": 1671,
+      "endFrame": 1679
+    },
+    {
+      "i": 147,
+      "word": "fleet.",
+      "start": 55.98,
+      "end": 56.3,
+      "startFrame": 1679,
+      "endFrame": 1689
+    },
+    {
+      "i": 148,
+      "word": "A",
+      "start": 57.24,
+      "end": 57.4,
+      "startFrame": 1717,
+      "endFrame": 1722
+    },
+    {
+      "i": 149,
+      "word": "bluff",
+      "start": 57.4,
+      "end": 57.6,
+      "startFrame": 1722,
+      "endFrame": 1728
+    },
+    {
+      "i": 150,
+      "word": "that",
+      "start": 57.6,
+      "end": 57.88,
+      "startFrame": 1728,
+      "endFrame": 1736
+    },
+    {
+      "i": 151,
+      "word": "went",
+      "start": 57.88,
+      "end": 58.04,
+      "startFrame": 1736,
+      "endFrame": 1741
+    },
+    {
+      "i": 152,
+      "word": "down",
+      "start": 58.04,
+      "end": 58.3,
+      "startFrame": 1741,
+      "endFrame": 1749
+    },
+    {
+      "i": 153,
+      "word": "in",
+      "start": 58.3,
+      "end": 58.46,
+      "startFrame": 1749,
+      "endFrame": 1754
+    },
+    {
+      "i": 154,
+      "word": "military",
+      "start": 58.46,
+      "end": 58.84,
+      "startFrame": 1754,
+      "endFrame": 1765
+    },
+    {
+      "i": 155,
+      "word": "history.",
+      "start": 58.84,
+      "end": 59.3,
+      "startFrame": 1765,
+      "endFrame": 1779
+    }
+  ],
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 5.6,
+      "text": "In 1971, 50 heavy enemy battle tanks were charging across the desert to crush an outnumbered"
+    },
+    {
+      "start": 5.6,
+      "end": 10.72,
+      "text": "outpost. But they were stopped dead in their tracks by 12 stainless steel lunchboxes."
+    },
+    {
+      "start": 11.6,
+      "end": 14.3,
+      "text": "Here is the genius psychological bluff that saved the day."
+    },
+    {
+      "start": 15.28,
+      "end": 19.32,
+      "text": "Just 120 Indian soldiers were defending the isolated Longwala Post."
+    },
+    {
+      "start": 20.26,
+      "end": 25.18,
+      "text": "When 50 enemy tanks appeared on the horizon, the soldiers had almost zero anti-tank mines"
+    },
+    {
+      "start": 25.18,
+      "end": 30.86,
+      "text": "left. So during the dark midnight hours, they buried 12 round metal Tiffin lunchboxes"
+    },
+    {
+      "start": 30.86,
+      "end": 35.78,
+      "text": "shallowly under the sand with their shiny lid sticking out. When the enemy tank commander"
+    },
+    {
+      "start": 35.78,
+      "end": 39.9,
+      "text": "saw the metallic circles reflecting in his night vision binoculars, he panicked."
+    },
+    {
+      "start": 40.78,
+      "end": 46.36,
+      "text": "He assumed it was a massive, lethal minefield. The enemy halted all 50 tanks and spent"
+    },
+    {
+      "start": 46.36,
+      "end": 50.4,
+      "text": "five critical hours diffusing sandwiches and roti crumbs instead of attacking."
+    },
+    {
+      "start": 51.24,
+      "end": 56.3,
+      "text": "By sunrise, Indian Air Force fighter jets arrived and pulverized the entire tank fleet."
+    },
+    {
+      "start": 57.24,
+      "end": 59.3,
+      "text": "A bluff that went down in military history."
+    }
+  ]
+}

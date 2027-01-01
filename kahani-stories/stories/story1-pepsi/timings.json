@@ -1,0 +1,1289 @@
+{
+  "audio": "voice/pepsi_navy.mp3",
+  "language": "en",
+  "language_probability": 0.996,
+  "duration": 61.416,
+  "model": "small",
+  "fps": 30,
+  "text": "In 1989, the world's sixth largest military navy wasn't a superpower nation. It was owned by Pepsi. Sounds crazy, right? But here is how it actually happened. During the Cold War, the Soviet Union was completely broke, and their rubles were legally worthless outside the country. But Soviet citizens were obsessed with Pepsi soda. So to keep millions of soda bottles flowing into Russia, the Soviet government offered a deal. They traded 17 attack submarines, a military cruiser, a frigate, and a destroyer straight to Pepsi in exchange for $3 billion worth of soda syrup. For a brief few days, Pepsi owned a naval fleet bigger than India, Canada, and Australia. When the US Pentagon got nervous, Pepsi's CEO famously told them, Don't worry, we are disarming the Soviets faster than you guys are. Pepsi quickly flipped the fleet to a Swedish scrapyard for recycled steel. Follow for more insane true stories.",
+  "words": [
+    {
+      "i": 0,
+      "word": "In",
+      "start": 0.0,
+      "end": 0.28,
+      "startFrame": 0,
+      "endFrame": 8
+    },
+    {
+      "i": 1,
+      "word": "1989,",
+      "start": 0.28,
+      "end": 0.92,
+      "startFrame": 8,
+      "endFrame": 28
+    },
+    {
+      "i": 2,
+      "word": "the",
+      "start": 1.52,
+      "end": 1.6,
+      "startFrame": 46,
+      "endFrame": 48
+    },
+    {
+      "i": 3,
+      "word": "world's",
+      "start": 1.6,
+      "end": 2.0,
+      "startFrame": 48,
+      "endFrame": 60
+    },
+    {
+      "i": 4,
+      "word": "sixth",
+      "start": 2.0,
+      "end": 2.18,
+      "startFrame": 60,
+      "endFrame": 65
+    },
+    {
+      "i": 5,
+      "word": "largest",
+      "start": 2.18,
+      "end": 2.56,
+      "startFrame": 65,
+      "endFrame": 77
+    },
+    {
+      "i": 6,
+      "word": "military",
+      "start": 2.56,
+      "end": 3.06,
+      "startFrame": 77,
+      "endFrame": 92
+    },
+    {
+      "i": 7,
+      "word": "navy",
+      "start": 3.06,
+      "end": 3.52,
+      "startFrame": 92,
+      "endFrame": 106
+    },
+    {
+      "i": 8,
+      "word": "wasn't",
+      "start": 3.52,
+      "end": 3.88,
+      "startFrame": 106,
+      "endFrame": 116
+    },
+    {
+      "i": 9,
+      "word": "a",
+      "start": 3.88,
+      "end": 4.02,
+      "startFrame": 116,
+      "endFrame": 121
+    },
+    {
+      "i": 10,
+      "word": "superpower",
+      "start": 4.02,
+      "end": 4.32,
+      "startFrame": 121,
+      "endFrame": 130
+    },
+    {
+      "i": 11,
+      "word": "nation.",
+      "start": 4.32,
+      "end": 4.84,
+      "startFrame": 130,
+      "endFrame": 145
+    },
+    {
+      "i": 12,
+      "word": "It",
+      "start": 5.8,
+      "end": 5.98,
+      "startFrame": 174,
+      "endFrame": 179
+    },
+    {
+      "i": 13,
+      "word": "was",
+      "start": 5.98,
+      "end": 6.12,
+      "startFrame": 179,
+      "endFrame": 184
+    },
+    {
+      "i": 14,
+      "word": "owned",
+      "start": 6.12,
+      "end": 6.4,
+      "startFrame": 184,
+      "endFrame": 192
+    },
+    {
+      "i": 15,
+      "word": "by",
+      "start": 6.4,
+      "end": 6.6,
+      "startFrame": 192,
+      "endFrame": 198
+    },
+    {
+      "i": 16,
+      "word": "Pepsi.",
+      "start": 6.6,
+      "end": 6.86,
+      "startFrame": 198,
+      "endFrame": 206
+    },
+    {
+      "i": 17,
+      "word": "Sounds",
+      "start": 7.92,
+      "end": 8.26,
+      "startFrame": 238,
+      "endFrame": 248
+    },
+    {
+      "i": 18,
+      "word": "crazy,",
+      "start": 8.26,
+      "end": 8.72,
+      "startFrame": 248,
+      "endFrame": 262
+    },
+    {
+      "i": 19,
+      "word": "right?",
+      "start": 9.1,
+      "end": 9.26,
+      "startFrame": 273,
+      "endFrame": 278
+    },
+    {
+      "i": 20,
+      "word": "But",
+      "start": 10.16,
+      "end": 10.42,
+      "startFrame": 305,
+      "endFrame": 313
+    },
+    {
+      "i": 21,
+      "word": "here",
+      "start": 10.42,
+      "end": 10.66,
+      "startFrame": 313,
+      "endFrame": 320
+    },
+    {
+      "i": 22,
+      "word": "is",
+      "start": 10.66,
+      "end": 10.82,
+      "startFrame": 320,
+      "endFrame": 325
+    },
+    {
+      "i": 23,
+      "word": "how",
+      "start": 10.82,
+      "end": 11.02,
+      "startFrame": 325,
+      "endFrame": 331
+    },
+    {
+      "i": 24,
+      "word": "it",
+      "start": 11.02,
+      "end": 11.14,
+      "startFrame": 331,
+      "endFrame": 334
+    },
+    {
+      "i": 25,
+      "word": "actually",
+      "start": 11.14,
+      "end": 11.46,
+      "startFrame": 334,
+      "endFrame": 344
+    },
+    {
+      "i": 26,
+      "word": "happened.",
+      "start": 11.46,
+      "end": 11.86,
+      "startFrame": 344,
+      "endFrame": 356
+    },
+    {
+      "i": 27,
+      "word": "During",
+      "start": 12.82,
+      "end": 13.08,
+      "startFrame": 385,
+      "endFrame": 392
+    },
+    {
+      "i": 28,
+      "word": "the",
+      "start": 13.08,
+      "end": 13.24,
+      "startFrame": 392,
+      "endFrame": 397
+    },
+    {
+      "i": 29,
+      "word": "Cold",
+      "start": 13.24,
+      "end": 13.46,
+      "startFrame": 397,
+      "endFrame": 404
+    },
+    {
+      "i": 30,
+      "word": "War,",
+      "start": 13.46,
+      "end": 13.74,
+      "startFrame": 404,
+      "endFrame": 412
+    },
+    {
+      "i": 31,
+      "word": "the",
+      "start": 14.14,
+      "end": 14.2,
+      "startFrame": 424,
+      "endFrame": 426
+    },
+    {
+      "i": 32,
+      "word": "Soviet",
+      "start": 14.2,
+      "end": 14.48,
+      "startFrame": 426,
+      "endFrame": 434
+    },
+    {
+      "i": 33,
+      "word": "Union",
+      "start": 14.48,
+      "end": 14.88,
+      "startFrame": 434,
+      "endFrame": 446
+    },
+    {
+      "i": 34,
+      "word": "was",
+      "start": 14.88,
+      "end": 15.1,
+      "startFrame": 446,
+      "endFrame": 453
+    },
+    {
+      "i": 35,
+      "word": "completely",
+      "start": 15.1,
+      "end": 15.52,
+      "startFrame": 453,
+      "endFrame": 466
+    },
+    {
+      "i": 36,
+      "word": "broke,",
+      "start": 15.52,
+      "end": 15.84,
+      "startFrame": 466,
+      "endFrame": 475
+    },
+    {
+      "i": 37,
+      "word": "and",
+      "start": 16.2,
+      "end": 16.34,
+      "startFrame": 486,
+      "endFrame": 490
+    },
+    {
+      "i": 38,
+      "word": "their",
+      "start": 16.34,
+      "end": 16.46,
+      "startFrame": 490,
+      "endFrame": 494
+    },
+    {
+      "i": 39,
+      "word": "rubles",
+      "start": 16.46,
+      "end": 16.78,
+      "startFrame": 494,
+      "endFrame": 503
+    },
+    {
+      "i": 40,
+      "word": "were",
+      "start": 16.78,
+      "end": 16.96,
+      "startFrame": 503,
+      "endFrame": 509
+    },
+    {
+      "i": 41,
+      "word": "legally",
+      "start": 16.96,
+      "end": 17.2,
+      "startFrame": 509,
+      "endFrame": 516
+    },
+    {
+      "i": 42,
+      "word": "worthless",
+      "start": 17.2,
+      "end": 17.72,
+      "startFrame": 516,
+      "endFrame": 532
+    },
+    {
+      "i": 43,
+      "word": "outside",
+      "start": 17.72,
+      "end": 18.12,
+      "startFrame": 532,
+      "endFrame": 544
+    },
+    {
+      "i": 44,
+      "word": "the",
+      "start": 18.12,
+      "end": 18.4,
+      "startFrame": 544,
+      "endFrame": 552
+    },
+    {
+      "i": 45,
+      "word": "country.",
+      "start": 18.4,
+      "end": 18.72,
+      "startFrame": 552,
+      "endFrame": 562
+    },
+    {
+      "i": 46,
+      "word": "But",
+      "start": 19.62,
+      "end": 19.86,
+      "startFrame": 589,
+      "endFrame": 596
+    },
+    {
+      "i": 47,
+      "word": "Soviet",
+      "start": 19.86,
+      "end": 20.22,
+      "startFrame": 596,
+      "endFrame": 607
+    },
+    {
+      "i": 48,
+      "word": "citizens",
+      "start": 20.22,
+      "end": 20.72,
+      "startFrame": 607,
+      "endFrame": 622
+    },
+    {
+      "i": 49,
+      "word": "were",
+      "start": 20.72,
+      "end": 21.02,
+      "startFrame": 622,
+      "endFrame": 631
+    },
+    {
+      "i": 50,
+      "word": "obsessed",
+      "start": 21.02,
+      "end": 21.36,
+      "startFrame": 631,
+      "endFrame": 641
+    },
+    {
+      "i": 51,
+      "word": "with",
+      "start": 21.36,
+      "end": 21.62,
+      "startFrame": 641,
+      "endFrame": 649
+    },
+    {
+      "i": 52,
+      "word": "Pepsi",
+      "start": 21.62,
+      "end": 21.92,
+      "startFrame": 649,
+      "endFrame": 658
+    },
+    {
+      "i": 53,
+      "word": "soda.",
+      "start": 21.92,
+      "end": 22.32,
+      "startFrame": 658,
+      "endFrame": 670
+    },
+    {
+      "i": 54,
+      "word": "So",
+      "start": 23.24,
+      "end": 23.54,
+      "startFrame": 697,
+      "endFrame": 706
+    },
+    {
+      "i": 55,
+      "word": "to",
+      "start": 23.54,
+      "end": 23.7,
+      "startFrame": 706,
+      "endFrame": 711
+    },
+    {
+      "i": 56,
+      "word": "keep",
+      "start": 23.7,
+      "end": 23.86,
+      "startFrame": 711,
+      "endFrame": 716
+    },
+    {
+      "i": 57,
+      "word": "millions",
+      "start": 23.86,
+      "end": 24.22,
+      "startFrame": 716,
+      "endFrame": 727
+    },
+    {
+      "i": 58,
+      "word": "of",
+      "start": 24.22,
+      "end": 24.46,
+      "startFrame": 727,
+      "endFrame": 734
+    },
+    {
+      "i": 59,
+      "word": "soda",
+      "start": 24.46,
+      "end": 24.7,
+      "startFrame": 734,
+      "endFrame": 741
+    },
+    {
+      "i": 60,
+      "word": "bottles",
+      "start": 24.7,
+      "end": 25.08,
+      "startFrame": 741,
+      "endFrame": 752
+    },
+    {
+      "i": 61,
+      "word": "flowing",
+      "start": 25.08,
+      "end": 25.4,
+      "startFrame": 752,
+      "endFrame": 762
+    },
+    {
+      "i": 62,
+      "word": "into",
+      "start": 25.4,
+      "end": 25.68,
+      "startFrame": 762,
+      "endFrame": 770
+    },
+    {
+      "i": 63,
+      "word": "Russia,",
+      "start": 25.68,
+      "end": 26.04,
+      "startFrame": 770,
+      "endFrame": 781
+    },
+    {
+      "i": 64,
+      "word": "the",
+      "start": 26.4,
+      "end": 26.5,
+      "startFrame": 792,
+      "endFrame": 795
+    },
+    {
+      "i": 65,
+      "word": "Soviet",
+      "start": 26.5,
+      "end": 26.84,
+      "startFrame": 795,
+      "endFrame": 805
+    },
+    {
+      "i": 66,
+      "word": "government",
+      "start": 26.84,
+      "end": 27.2,
+      "startFrame": 805,
+      "endFrame": 816
+    },
+    {
+      "i": 67,
+      "word": "offered",
+      "start": 27.2,
+      "end": 27.54,
+      "startFrame": 816,
+      "endFrame": 826
+    },
+    {
+      "i": 68,
+      "word": "a",
+      "start": 27.54,
+      "end": 27.86,
+      "startFrame": 826,
+      "endFrame": 836
+    },
+    {
+      "i": 69,
+      "word": "deal.",
+      "start": 27.86,
+      "end": 28.36,
+      "startFrame": 836,
+      "endFrame": 851
+    },
+    {
+      "i": 70,
+      "word": "They",
+      "start": 29.46,
+      "end": 29.68,
+      "startFrame": 884,
+      "endFrame": 890
+    },
+    {
+      "i": 71,
+      "word": "traded",
+      "start": 29.68,
+      "end": 30.0,
+      "startFrame": 890,
+      "endFrame": 900
+    },
+    {
+      "i": 72,
+      "word": "17",
+      "start": 30.0,
+      "end": 30.52,
+      "startFrame": 900,
+      "endFrame": 916
+    },
+    {
+      "i": 73,
+      "word": "attack",
+      "start": 30.52,
+      "end": 30.92,
+      "startFrame": 916,
+      "endFrame": 928
+    },
+    {
+      "i": 74,
+      "word": "submarines,",
+      "start": 30.92,
+      "end": 31.38,
+      "startFrame": 928,
+      "endFrame": 941
+    },
+    {
+      "i": 75,
+      "word": "a",
+      "start": 31.88,
+      "end": 32.0,
+      "startFrame": 956,
+      "endFrame": 960
+    },
+    {
+      "i": 76,
+      "word": "military",
+      "start": 32.0,
+      "end": 32.32,
+      "startFrame": 960,
+      "endFrame": 970
+    },
+    {
+      "i": 77,
+      "word": "cruiser,",
+      "start": 32.32,
+      "end": 32.82,
+      "startFrame": 970,
+      "endFrame": 985
+    },
+    {
+      "i": 78,
+      "word": "a",
+      "start": 33.1,
+      "end": 33.24,
+      "startFrame": 993,
+      "endFrame": 997
+    },
+    {
+      "i": 79,
+      "word": "frigate,",
+      "start": 33.24,
+      "end": 33.58,
+      "startFrame": 997,
+      "endFrame": 1007
+    },
+    {
+      "i": 80,
+      "word": "and",
+      "start": 33.82,
+      "end": 33.94,
+      "startFrame": 1015,
+      "endFrame": 1018
+    },
+    {
+      "i": 81,
+      "word": "a",
+      "start": 33.94,
+      "end": 34.06,
+      "startFrame": 1018,
+      "endFrame": 1022
+    },
+    {
+      "i": 82,
+      "word": "destroyer",
+      "start": 34.06,
+      "end": 34.54,
+      "startFrame": 1022,
+      "endFrame": 1036
+    },
+    {
+      "i": 83,
+      "word": "straight",
+      "start": 34.54,
+      "end": 34.74,
+      "startFrame": 1036,
+      "endFrame": 1042
+    },
+    {
+      "i": 84,
+      "word": "to",
+      "start": 34.74,
+      "end": 34.98,
+      "startFrame": 1042,
+      "endFrame": 1049
+    },
+    {
+      "i": 85,
+      "word": "Pepsi",
+      "start": 34.98,
+      "end": 35.2,
+      "startFrame": 1049,
+      "endFrame": 1056
+    },
+    {
+      "i": 86,
+      "word": "in",
+      "start": 35.2,
+      "end": 35.48,
+      "startFrame": 1056,
+      "endFrame": 1064
+    },
+    {
+      "i": 87,
+      "word": "exchange",
+      "start": 35.48,
+      "end": 35.82,
+      "startFrame": 1064,
+      "endFrame": 1075
+    },
+    {
+      "i": 88,
+      "word": "for",
+      "start": 35.82,
+      "end": 36.1,
+      "startFrame": 1075,
+      "endFrame": 1083
+    },
+    {
+      "i": 89,
+      "word": "$3",
+      "start": 36.1,
+      "end": 36.4,
+      "startFrame": 1083,
+      "endFrame": 1092
+    },
+    {
+      "i": 90,
+      "word": "billion",
+      "start": 36.4,
+      "end": 36.76,
+      "startFrame": 1092,
+      "endFrame": 1103
+    },
+    {
+      "i": 91,
+      "word": "worth",
+      "start": 36.76,
+      "end": 37.3,
+      "startFrame": 1103,
+      "endFrame": 1119
+    },
+    {
+      "i": 92,
+      "word": "of",
+      "start": 37.3,
+      "end": 37.48,
+      "startFrame": 1119,
+      "endFrame": 1124
+    },
+    {
+      "i": 93,
+      "word": "soda",
+      "start": 37.48,
+      "end": 37.7,
+      "startFrame": 1124,
+      "endFrame": 1131
+    },
+    {
+      "i": 94,
+      "word": "syrup.",
+      "start": 37.7,
+      "end": 38.08,
+      "startFrame": 1131,
+      "endFrame": 1142
+    },
+    {
+      "i": 95,
+      "word": "For",
+      "start": 38.98,
+      "end": 39.24,
+      "startFrame": 1169,
+      "endFrame": 1177
+    },
+    {
+      "i": 96,
+      "word": "a",
+      "start": 39.24,
+      "end": 39.38,
+      "startFrame": 1177,
+      "endFrame": 1181
+    },
+    {
+      "i": 97,
+      "word": "brief",
+      "start": 39.38,
+      "end": 39.56,
+      "startFrame": 1181,
+      "endFrame": 1187
+    },
+    {
+      "i": 98,
+      "word": "few",
+      "start": 39.56,
+      "end": 39.82,
+      "startFrame": 1187,
+      "endFrame": 1195
+    },
+    {
+      "i": 99,
+      "word": "days,",
+      "start": 39.82,
+      "end": 40.1,
+      "startFrame": 1195,
+      "endFrame": 1203
+    },
+    {
+      "i": 100,
+      "word": "Pepsi",
+      "start": 40.56,
+      "end": 40.74,
+      "startFrame": 1217,
+      "endFrame": 1222
+    },
+    {
+      "i": 101,
+      "word": "owned",
+      "start": 40.74,
+      "end": 41.1,
+      "startFrame": 1222,
+      "endFrame": 1233
+    },
+    {
+      "i": 102,
+      "word": "a",
+      "start": 41.1,
+      "end": 41.24,
+      "startFrame": 1233,
+      "endFrame": 1237
+    },
+    {
+      "i": 103,
+      "word": "naval",
+      "start": 41.24,
+      "end": 41.44,
+      "startFrame": 1237,
+      "endFrame": 1243
+    },
+    {
+      "i": 104,
+      "word": "fleet",
+      "start": 41.44,
+      "end": 41.76,
+      "startFrame": 1243,
+      "endFrame": 1253
+    },
+    {
+      "i": 105,
+      "word": "bigger",
+      "start": 41.76,
+      "end": 42.06,
+      "startFrame": 1253,
+      "endFrame": 1262
+    },
+    {
+      "i": 106,
+      "word": "than",
+      "start": 42.06,
+      "end": 42.24,
+      "startFrame": 1262,
+      "endFrame": 1267
+    },
+    {
+      "i": 107,
+      "word": "India,",
+      "start": 42.24,
+      "end": 42.58,
+      "startFrame": 1267,
+      "endFrame": 1277
+    },
+    {
+      "i": 108,
+      "word": "Canada,",
+      "start": 42.9,
+      "end": 43.2,
+      "startFrame": 1287,
+      "endFrame": 1296
+    },
+    {
+      "i": 109,
+      "word": "and",
+      "start": 43.58,
+      "end": 43.7,
+      "startFrame": 1307,
+      "endFrame": 1311
+    },
+    {
+      "i": 110,
+      "word": "Australia.",
+      "start": 43.7,
+      "end": 44.08,
+      "startFrame": 1311,
+      "endFrame": 1322
+    },
+    {
+      "i": 111,
+      "word": "When",
+      "start": 45.16,
+      "end": 45.36,
+      "startFrame": 1355,
+      "endFrame": 1361
+    },
+    {
+      "i": 112,
+      "word": "the",
+      "start": 45.36,
+      "end": 45.46,
+      "startFrame": 1361,
+      "endFrame": 1364
+    },
+    {
+      "i": 113,
+      "word": "US",
+      "start": 45.46,
+      "end": 45.72,
+      "startFrame": 1364,
+      "endFrame": 1372
+    },
+    {
+      "i": 114,
+      "word": "Pentagon",
+      "start": 45.72,
+      "end": 46.1,
+      "startFrame": 1372,
+      "endFrame": 1383
+    },
+    {
+      "i": 115,
+      "word": "got",
+      "start": 46.1,
+      "end": 46.52,
+      "startFrame": 1383,
+      "endFrame": 1396
+    },
+    {
+      "i": 116,
+      "word": "nervous,",
+      "start": 46.52,
+      "end": 46.86,
+      "startFrame": 1396,
+      "endFrame": 1406
+    },
+    {
+      "i": 117,
+      "word": "Pepsi's",
+      "start": 47.32,
+      "end": 47.8,
+      "startFrame": 1420,
+      "endFrame": 1434
+    },
+    {
+      "i": 118,
+      "word": "CEO",
+      "start": 47.8,
+      "end": 48.08,
+      "startFrame": 1434,
+      "endFrame": 1442
+    },
+    {
+      "i": 119,
+      "word": "famously",
+      "start": 48.08,
+      "end": 48.58,
+      "startFrame": 1442,
+      "endFrame": 1457
+    },
+    {
+      "i": 120,
+      "word": "told",
+      "start": 48.58,
+      "end": 49.0,
+      "startFrame": 1457,
+      "endFrame": 1470
+    },
+    {
+      "i": 121,
+      "word": "them,",
+      "start": 49.0,
+      "end": 49.26,
+      "startFrame": 1470,
+      "endFrame": 1478
+    },
+    {
+      "i": 122,
+      "word": "Don't",
+      "start": 49.56,
+      "end": 49.78,
+      "startFrame": 1487,
+      "endFrame": 1493
+    },
+    {
+      "i": 123,
+      "word": "worry,",
+      "start": 49.78,
+      "end": 49.98,
+      "startFrame": 1493,
+      "endFrame": 1499
+    },
+    {
+      "i": 124,
+      "word": "we",
+      "start": 50.32,
+      "end": 50.46,
+      "startFrame": 1510,
+      "endFrame": 1514
+    },
+    {
+      "i": 125,
+      "word": "are",
+      "start": 50.46,
+      "end": 50.56,
+      "startFrame": 1514,
+      "endFrame": 1517
+    },
+    {
+      "i": 126,
+      "word": "disarming",
+      "start": 50.56,
+      "end": 51.0,
+      "startFrame": 1517,
+      "endFrame": 1530
+    },
+    {
+      "i": 127,
+      "word": "the",
+      "start": 51.0,
+      "end": 51.18,
+      "startFrame": 1530,
+      "endFrame": 1535
+    },
+    {
+      "i": 128,
+      "word": "Soviets",
+      "start": 51.18,
+      "end": 51.56,
+      "startFrame": 1535,
+      "endFrame": 1547
+    },
+    {
+      "i": 129,
+      "word": "faster",
+      "start": 51.56,
+      "end": 51.98,
+      "startFrame": 1547,
+      "endFrame": 1559
+    },
+    {
+      "i": 130,
+      "word": "than",
+      "start": 51.98,
+      "end": 52.2,
+      "startFrame": 1559,
+      "endFrame": 1566
+    },
+    {
+      "i": 131,
+      "word": "you",
+      "start": 52.2,
+      "end": 52.34,
+      "startFrame": 1566,
+      "endFrame": 1570
+    },
+    {
+      "i": 132,
+      "word": "guys",
+      "start": 52.34,
+      "end": 52.54,
+      "startFrame": 1570,
+      "endFrame": 1576
+    },
+    {
+      "i": 133,
+      "word": "are.",
+      "start": 52.54,
+      "end": 52.82,
+      "startFrame": 1576,
+      "endFrame": 1585
+    },
+    {
+      "i": 134,
+      "word": "Pepsi",
+      "start": 53.76,
+      "end": 54.06,
+      "startFrame": 1613,
+      "endFrame": 1622
+    },
+    {
+      "i": 135,
+      "word": "quickly",
+      "start": 54.06,
+      "end": 54.44,
+      "startFrame": 1622,
+      "endFrame": 1633
+    },
+    {
+      "i": 136,
+      "word": "flipped",
+      "start": 54.44,
+      "end": 54.74,
+      "startFrame": 1633,
+      "endFrame": 1642
+    },
+    {
+      "i": 137,
+      "word": "the",
+      "start": 54.74,
+      "end": 54.98,
+      "startFrame": 1642,
+      "endFrame": 1649
+    },
+    {
+      "i": 138,
+      "word": "fleet",
+      "start": 54.98,
+      "end": 55.2,
+      "startFrame": 1649,
+      "endFrame": 1656
+    },
+    {
+      "i": 139,
+      "word": "to",
+      "start": 55.2,
+      "end": 55.4,
+      "startFrame": 1656,
+      "endFrame": 1662
+    },
+    {
+      "i": 140,
+      "word": "a",
+      "start": 55.4,
+      "end": 55.56,
+      "startFrame": 1662,
+      "endFrame": 1667
+    },
+    {
+      "i": 141,
+      "word": "Swedish",
+      "start": 55.56,
+      "end": 55.78,
+      "startFrame": 1667,
+      "endFrame": 1673
+    },
+    {
+      "i": 142,
+      "word": "scrapyard",
+      "start": 55.78,
+      "end": 56.48,
+      "startFrame": 1673,
+      "endFrame": 1694
+    },
+    {
+      "i": 143,
+      "word": "for",
+      "start": 56.48,
+      "end": 56.7,
+      "startFrame": 1694,
+      "endFrame": 1701
+    },
+    {
+      "i": 144,
+      "word": "recycled",
+      "start": 56.7,
+      "end": 57.14,
+      "startFrame": 1701,
+      "endFrame": 1714
+    },
+    {
+      "i": 145,
+      "word": "steel.",
+      "start": 57.14,
+      "end": 57.52,
+      "startFrame": 1714,
+      "endFrame": 1726
+    },
+    {
+      "i": 146,
+      "word": "Follow",
+      "start": 57.86,
+      "end": 58.86,
+      "startFrame": 1736,
+      "endFrame": 1766
+    },
+    {
+      "i": 147,
+      "word": "for",
+      "start": 58.86,
+      "end": 59.1,
+      "startFrame": 1766,
+      "endFrame": 1773
+    },
+    {
+      "i": 148,
+      "word": "more",
+      "start": 59.1,
+      "end": 59.26,
+      "startFrame": 1773,
+      "endFrame": 1778
+    },
+    {
+      "i": 149,
+      "word": "insane",
+      "start": 59.26,
+      "end": 59.64,
+      "startFrame": 1778,
+      "endFrame": 1789
+    },
+    {
+      "i": 150,
+      "word": "true",
+      "start": 59.64,
+      "end": 59.96,
+      "startFrame": 1789,
+      "endFrame": 1799
+    },
+    {
+      "i": 151,
+      "word": "stories.",
+      "start": 59.96,
+      "end": 60.38,
+      "startFrame": 1799,
+      "endFrame": 1811
+    }
+  ],
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.84,
+      "text": "In 1989, the world's sixth largest military navy wasn't a superpower nation."
+    },
+    {
+      "start": 5.8,
+      "end": 11.86,
+      "text": "It was owned by Pepsi. Sounds crazy, right? But here is how it actually happened."
+    },
+    {
+      "start": 12.82,
+      "end": 17.2,
+      "text": "During the Cold War, the Soviet Union was completely broke, and their rubles were legally"
+    },
+    {
+      "start": 17.2,
+      "end": 22.32,
+      "text": "worthless outside the country. But Soviet citizens were obsessed with Pepsi soda."
+    },
+    {
+      "start": 23.24,
+      "end": 27.86,
+      "text": "So to keep millions of soda bottles flowing into Russia, the Soviet government offered a"
+    },
+    {
+      "start": 27.86,
+      "end": 34.54,
+      "text": "deal. They traded 17 attack submarines, a military cruiser, a frigate, and a destroyer"
+    },
+    {
+      "start": 34.54,
+      "end": 40.1,
+      "text": "straight to Pepsi in exchange for $3 billion worth of soda syrup. For a brief few days,"
+    },
+    {
+      "start": 40.56,
+      "end": 44.08,
+      "text": "Pepsi owned a naval fleet bigger than India, Canada, and Australia."
+    },
+    {
+      "start": 45.16,
+      "end": 49.26,
+      "text": "When the US Pentagon got nervous, Pepsi's CEO famously told them,"
+    },
+    {
+      "start": 49.56,
+      "end": 52.82,
+      "text": "Don't worry, we are disarming the Soviets faster than you guys are."
+    },
+    {
+      "start": 53.76,
+      "end": 57.52,
+      "text": "Pepsi quickly flipped the fleet to a Swedish scrapyard for recycled steel."
+    },
+    {
+      "start": 57.86,
+      "end": 60.38,
+      "text": "Follow for more insane true stories."
+    }
+  ]
+}
