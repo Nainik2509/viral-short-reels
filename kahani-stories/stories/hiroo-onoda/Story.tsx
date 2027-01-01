@@ -8,9 +8,10 @@ import {
   staticFile,
   useCurrentFrame,
   useVideoConfig,
+  Sequence,
 } from "remotion";
 import { Captions, SafeZoneGuide } from "../../src/captions";
-import { FONT_STACK } from "../../src/lib/constants";
+import { FONT_STACK, SFX_GAIN } from "../../src/lib/constants";
 import type { WordTiming } from "../../src/lib/timings";
 import timings from "./timings.json";
 
@@ -42,9 +43,6 @@ export const Story: React.FC<{ showSafeZone?: boolean }> = ({
     return acc;
   }, 0);
 
-  // Sound effect triggers helper
-  const isSfxActive = (startF: number, durationF: number = 30) =>
-    frame >= startF && frame < startF + durationF;
 
   return (
     <AbsoluteFill style={{ backgroundColor: "#05070E", overflow: "hidden" }}>
@@ -1135,51 +1133,51 @@ export const Story: React.FC<{ showSafeZone?: boolean }> = ({
       />
 
       {/* 3. Transition & Impact SFX */}
-      {isSfxActive(0) && (
-        <Audio src={staticFile("sfx/whoosh-cinematic.mp3")} volume={0.8} />
-      )}
-      {isSfxActive(25) && (
-        <Audio src={staticFile("sfx/impact-bass-1.mp3")} volume={0.85} />
-      )}
-      {isSfxActive(70) && (
-        <Audio src={staticFile("sfx/riser.mp3")} volume={0.65} />
-      )}
-      {isSfxActive(185) && (
-        <Audio src={staticFile("sfx/whoosh.mp3")} volume={0.75} />
-      )}
-      {isSfxActive(280) && (
-        <Audio src={staticFile("sfx/glitch-1.mp3")} volume={0.7} />
-      )}
-      {isSfxActive(340) && (
-        <Audio src={staticFile("sfx/impact-bass-2.mp3")} volume={0.85} />
-      )}
-      {isSfxActive(435) && (
-        <Audio src={staticFile("sfx/whoosh.mp3")} volume={0.7} />
-      )}
-      {isSfxActive(460) && (
-        <Audio src={staticFile("sfx/pop.mp3")} volume={0.6} />
-      )}
-      {isSfxActive(620) && (
-        <Audio src={staticFile("sfx/glitch-2.mp3")} volume={0.75} />
-      )}
-      {isSfxActive(690) && (
-        <Audio src={staticFile("sfx/impact-bass-1.mp3")} volume={0.9} />
-      )}
-      {isSfxActive(755) && (
-        <Audio src={staticFile("sfx/whoosh-short.mp3")} volume={0.75} />
-      )}
-      {isSfxActive(860) && (
-        <Audio src={staticFile("sfx/pop.mp3")} volume={0.6} />
-      )}
-      {isSfxActive(985) && (
-        <Audio src={staticFile("sfx/whoosh-cinematic.mp3")} volume={0.8} />
-      )}
-      {isSfxActive(1080) && (
-        <Audio src={staticFile("sfx/impact-bass-2.mp3")} volume={0.85} />
-      )}
-      {isSfxActive(1175) && (
-        <Audio src={staticFile("sfx/impact-bass-1.mp3")} volume={0.95} />
-      )}
+      <Sequence from={0} durationInFrames={30} layout="none">
+        <Audio src={staticFile("sfx/whoosh-cinematic.mp3")} volume={0.8 * SFX_GAIN} />
+      </Sequence>
+      <Sequence from={25} durationInFrames={30} layout="none">
+        <Audio src={staticFile("sfx/impact-bass-1.mp3")} volume={0.85 * SFX_GAIN} />
+      </Sequence>
+      <Sequence from={70} durationInFrames={30} layout="none">
+        <Audio src={staticFile("sfx/riser.mp3")} volume={0.65 * SFX_GAIN} />
+      </Sequence>
+      <Sequence from={185} durationInFrames={30} layout="none">
+        <Audio src={staticFile("sfx/whoosh.mp3")} volume={0.75 * SFX_GAIN} />
+      </Sequence>
+      <Sequence from={280} durationInFrames={30} layout="none">
+        <Audio src={staticFile("sfx/glitch-1.mp3")} volume={0.7 * SFX_GAIN} />
+      </Sequence>
+      <Sequence from={340} durationInFrames={30} layout="none">
+        <Audio src={staticFile("sfx/impact-bass-2.mp3")} volume={0.85 * SFX_GAIN} />
+      </Sequence>
+      <Sequence from={435} durationInFrames={30} layout="none">
+        <Audio src={staticFile("sfx/whoosh.mp3")} volume={0.7 * SFX_GAIN} />
+      </Sequence>
+      <Sequence from={460} durationInFrames={30} layout="none">
+        <Audio src={staticFile("sfx/pop.mp3")} volume={0.6 * SFX_GAIN} />
+      </Sequence>
+      <Sequence from={620} durationInFrames={30} layout="none">
+        <Audio src={staticFile("sfx/glitch-2.mp3")} volume={0.75 * SFX_GAIN} />
+      </Sequence>
+      <Sequence from={690} durationInFrames={30} layout="none">
+        <Audio src={staticFile("sfx/impact-bass-1.mp3")} volume={0.9 * SFX_GAIN} />
+      </Sequence>
+      <Sequence from={755} durationInFrames={30} layout="none">
+        <Audio src={staticFile("sfx/whoosh.mp3")} volume={0.75 * SFX_GAIN} />
+      </Sequence>
+      <Sequence from={860} durationInFrames={30} layout="none">
+        <Audio src={staticFile("sfx/pop.mp3")} volume={0.6 * SFX_GAIN} />
+      </Sequence>
+      <Sequence from={985} durationInFrames={30} layout="none">
+        <Audio src={staticFile("sfx/whoosh-cinematic.mp3")} volume={0.8 * SFX_GAIN} />
+      </Sequence>
+      <Sequence from={1080} durationInFrames={30} layout="none">
+        <Audio src={staticFile("sfx/impact-bass-2.mp3")} volume={0.85 * SFX_GAIN} />
+      </Sequence>
+      <Sequence from={1175} durationInFrames={30} layout="none">
+        <Audio src={staticFile("sfx/impact-bass-1.mp3")} volume={0.95 * SFX_GAIN} />
+      </Sequence>
 
       {/* Safe Zone Visual Guide (when enabled for verification) */}
       {showSafeZone && <SafeZoneGuide />}
