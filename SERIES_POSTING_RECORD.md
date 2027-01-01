@@ -33,19 +33,7 @@
 ---
 
 ## 📂 Master Production Archives (Local Storage)
-All original videos, dual-format thumbnails, interactive HTML preview players, and YouTube SEO markdown decks are safely organized per part:
-
-- **Interactive Series Player:** `export/SERIES_DASHBOARD.html`
-- **Part 1:** `export/Karna_Part_1/` (`karna_part1_viral_short.mp4`, `thumbnail_9x16.png`, `thumbnail_16x9.png`, `preview_player.html`, `YOUTUBE_METADATA.md`)
-- **Part 2:** `export/Karna_Part_2/` (`karna_part2_viral_short.mp4`, `thumbnail_9x16.png`, `thumbnail_16x9.png`, `preview_player.html`, `YOUTUBE_METADATA.md`)
-- **Part 3:** `export/Karna_Part_3/` (`karna_part3_viral_short.mp4`, `thumbnail_9x16.png`, `thumbnail_16x9.png`, `preview_player.html`, `YOUTUBE_METADATA.md`)
-- **Part 4:** `export/Karna_Part_4/` (`karna_part4_viral_short.mp4`, `thumbnail_9x16.png`, `thumbnail_16x9.png`, `preview_player.html`, `YOUTUBE_METADATA.md`)
-- **Part 5:** `export/Karna_Part_5/` (`karna_part5_viral_short.mp4`, `thumbnail_9x16.png`, `thumbnail_16x9.png`, `preview_player.html`, `YOUTUBE_METADATA.md`)
-- **Part 6:** `export/Karna_Part_6/` (`karna_part6_viral_short.mp4`, `thumbnail_9x16.png`, `thumbnail_16x9.png`, `preview_player.html`, `YOUTUBE_METADATA.md`)
-- **Part 7:** `export/Karna_Part_7/` (`karna_part7_viral_short.mp4`, `thumbnail_9x16.png`, `thumbnail_16x9.png`, `preview_player.html`, `YOUTUBE_METADATA.md`)
-- **Part 8:** `export/Karna_Part_8/` (`karna_part8_viral_short.mp4`, `thumbnail_9x16.png`, `thumbnail_16x9.png`, `preview_player.html`, `YOUTUBE_METADATA.md`)
-- **Part 9:** `export/Karna_Part_9/` (`karna_part9_viral_short.mp4`, `thumbnail_9x16.png`, `thumbnail_16x9.png`, `preview_player.html`, `YOUTUBE_METADATA.md`)
-- **Part 10:** `export/Karna_Part_10/` (`karna_part10_viral_short.mp4`, `thumbnail_9x16.png`, `thumbnail_16x9.png`, `preview_player.html`, `YOUTUBE_METADATA.md`)
+Titles, descriptions and tags for each part are in `export/Karna_Part_<n>/YOUTUBE_METADATA.md`.
 
 ---
 

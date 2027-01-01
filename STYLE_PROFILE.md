@@ -1,5 +1,9 @@
 # 🎯 Style Profile — learned from 8 reference Shorts
 
+> **2026-12-05:** for @DoodleStoryTalesOfficial read `~/Documents/Nainik/Nainik2509/Projects/claude-shorts-animation-refined/claude-animated-shorts-main/GROWTH-RULES.md` first. It wins on topic, hook, ending, packaging and publishing.
+> Every new story starts with `MASTER-PROMPT.md`.
+> Every script uses `~/Documents/Nainik/Nainik2509/Projects/claude-shorts-animation-refined/claude-animated-shorts-main/CRAFT-CARD.md`.
+
 *Measured on 2026-11-19 from the 5 linked Shorts + 3 clips already in `style reference/`.
 Raw numbers come from frame/audio analysis (cut detection, colour histograms, Whisper word timings, RMS loudness) plus visual review of contact sheets.
 This profile is **inspiration, not a template to clone** — see [What we do NOT copy](#-what-we-do-not-copy).*

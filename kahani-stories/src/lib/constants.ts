@@ -28,3 +28,6 @@ export const CAPTION_Y = 1410;
 /** Heavy sans for Latin plus a Devanagari fallback that ships with macOS. */
 export const FONT_STACK =
   '"Montserrat", "Poppins", "Noto Sans Devanagari", "Kohinoor Devanagari", "Devanagari Sangam MN", "Arial Black", Helvetica, Arial, sans-serif';
+
+/** Sound effect files peak near 0 dB, so cues are scaled down to sit under the voice. */
+export const SFX_GAIN = 0.3;

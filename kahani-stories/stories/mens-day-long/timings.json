@@ -1,2728 +1,3710 @@
 {
   "audio": "kahani-stories/voice/mens_day_long.mp3",
   "language": "en",
-  "language_probability": 0.999,
-  "duration": 136.32,
+  "language_probability": 0.998,
+  "duration": 164.328,
   "model": "small",
   "fps": 30,
-  "text": "Every single morning, before the city even wakes up, millions of men quietly put on an invisible suit of armor. They step out into the rush, a son, a brother, a father, a provider. Their shoulders might be heavy, but their backs stay straight. Because from the time they are little boys, they are taught one unspoken rule, be the pillar that never bends. At the desk, deadlines stack up. Rent is due. Medical bills arrive in quiet envelopes. A message pings on his phone, beta, did you manage the payment? Without hesitating for even a second, his fingers type back, don't worry papa, saps sorted high. Even when his own bank account is scraping zero, he smiles. Men learn to swallow fear until holding everything together feels like their only job. And then comes midnight. The commute finally ends. He pulls into the driveway, turns off the engine, and just sits. In that dark, quiet car, under the rainy amber streetlights, he doesn't check his phone. He doesn't go inside. Why? Because for 10 fleeting minutes, he doesn't have to be a protector. He doesn't have to fix anything. He doesn't have to be brave. For 10 minutes, he is just human. A gentle knock on the window breaks the silence. It's his brother, holding two cups of warm chai. No questions about work. No demands. No expectations. Just a warm smile, and four simple words, to thik hai na, bye. And right there, the invisible armor finally melts away. To every man who carries silent burdens without asking for applause. To every man who builds a shelter for others while standing in the storm. You don't have to carry the whole world alone. It's okay to feel. It's okay to rest. It's okay to ask for a hand. Today, we see you, we appreciate you, and we honor you. Happy International Men's Day.",
+  "text": "Nobody warns a little boy about the exact day his childhood ends. At seven years old, life is simple. Scraped knees are his only scars. A cardboard box is a spaceship, and his only mission is chasing paper airplanes until the streetlights flicker on. He doesn't know what rent is. He doesn't know what fear tastes like. He is wild, curious, and fearless. Then comes 19. And with it, a phrase that changes everything, you're a man now. You have to be strong. Suddenly, playtime is replaced by midnight study lamps, competitive exams, and stacks of rejection letters. For the first time, he realizes, nobody is coming to build his future for him. If he falls, there is no safety net. He has to become the safety net. By 30, he learns the art of the quiet trade-off. He buys his partner the jacket she wanted. He gets his parents their medicine on time. He buys his daughter the doll from the store window. And for himself, he wears the same pair of scuffed leather shoes for four straight years. Why? Because seeing his family never have to look at a price tag is the only luxury he actually cares about. By 40, he becomes a shield. To his children, he is invincible. A towering giant who knows all the answers and fears nothing. They don't see him staring at hospital bills late at night. They don't see the knot of panic in his stomach when work slows down. Because a father absorbs the lightning so the storm never touches his house. He cries only when everyone else is asleep, and by sunrise, the armor is right back on. And then, the rush slows down. He sits on the porch in the autumn evening. Silver hair, hands weathered by decades of honest toil. He looks across the lawn and watches his children and grandchildren laughing in the home he built stone by stone. There are no statues built for him in the city square. No parades in his name. His monument is living right in front of him, a family that was loved, protected, and safe. To the boys learning to be brave. To the young men fighting battles nobody talks about. To the fathers working 12-hour shifts with a smile on their faces. And to every man who built a shelter for others while standing in the pouring rain, you don't have to carry the whole world without a word. Today, we see your sweat. We see your sacrifices. And we honor your heart. To every man, happy International Men's Day.",
   "words": [
     {
       "i": 0,
-      "word": "Every",
+      "word": "Nobody",
       "start": 0.0,
-      "end": 0.44,
+      "end": 0.5,
       "startFrame": 0,
-      "endFrame": 13
+      "endFrame": 15
     },
     {
       "i": 1,
-      "word": "single",
-      "start": 0.44,
-      "end": 0.8,
-      "startFrame": 13,
-      "endFrame": 24
+      "word": "warns",
+      "start": 0.5,
+      "end": 0.94,
+      "startFrame": 15,
+      "endFrame": 28
     },
     {
       "i": 2,
-      "word": "morning,",
-      "start": 0.8,
-      "end": 1.2,
-      "startFrame": 24,
-      "endFrame": 36
+      "word": "a",
+      "start": 0.94,
+      "end": 1.02,
+      "startFrame": 28,
+      "endFrame": 31
     },
     {
       "i": 3,
-      "word": "before",
-      "start": 1.54,
-      "end": 1.8,
-      "startFrame": 46,
-      "endFrame": 54
+      "word": "little",
+      "start": 1.02,
+      "end": 1.16,
+      "startFrame": 31,
+      "endFrame": 35
     },
     {
       "i": 4,
-      "word": "the",
-      "start": 1.8,
-      "end": 2.02,
-      "startFrame": 54,
-      "endFrame": 61
+      "word": "boy",
+      "start": 1.16,
+      "end": 1.44,
+      "startFrame": 35,
+      "endFrame": 43
     },
     {
       "i": 5,
-      "word": "city",
-      "start": 2.02,
-      "end": 2.28,
-      "startFrame": 61,
-      "endFrame": 68
+      "word": "about",
+      "start": 1.44,
+      "end": 1.68,
+      "startFrame": 43,
+      "endFrame": 50
     },
     {
       "i": 6,
-      "word": "even",
-      "start": 2.28,
-      "end": 2.64,
-      "startFrame": 68,
-      "endFrame": 79
+      "word": "the",
+      "start": 1.68,
+      "end": 1.9,
+      "startFrame": 50,
+      "endFrame": 57
     },
     {
       "i": 7,
-      "word": "wakes",
-      "start": 2.64,
-      "end": 2.9,
-      "startFrame": 79,
-      "endFrame": 87
+      "word": "exact",
+      "start": 1.9,
+      "end": 2.3,
+      "startFrame": 57,
+      "endFrame": 69
     },
     {
       "i": 8,
-      "word": "up,",
-      "start": 2.9,
-      "end": 3.16,
-      "startFrame": 87,
-      "endFrame": 95
+      "word": "day",
+      "start": 2.3,
+      "end": 2.56,
+      "startFrame": 69,
+      "endFrame": 77
     },
     {
       "i": 9,
-      "word": "millions",
-      "start": 3.48,
-      "end": 3.78,
-      "startFrame": 104,
-      "endFrame": 113
+      "word": "his",
+      "start": 2.56,
+      "end": 2.74,
+      "startFrame": 77,
+      "endFrame": 82
     },
     {
       "i": 10,
-      "word": "of",
-      "start": 3.78,
-      "end": 4.06,
-      "startFrame": 113,
-      "endFrame": 122
+      "word": "childhood",
+      "start": 2.74,
+      "end": 3.14,
+      "startFrame": 82,
+      "endFrame": 94
     },
     {
       "i": 11,
-      "word": "men",
-      "start": 4.06,
-      "end": 4.24,
-      "startFrame": 122,
-      "endFrame": 127
+      "word": "ends.",
+      "start": 3.14,
+      "end": 3.58,
+      "startFrame": 94,
+      "endFrame": 107
     },
     {
       "i": 12,
-      "word": "quietly",
-      "start": 4.24,
-      "end": 4.72,
-      "startFrame": 127,
-      "endFrame": 142
+      "word": "At",
+      "start": 4.44,
+      "end": 4.8,
+      "startFrame": 133,
+      "endFrame": 144
     },
     {
       "i": 13,
-      "word": "put",
-      "start": 4.72,
-      "end": 5.06,
-      "startFrame": 142,
-      "endFrame": 152
+      "word": "seven",
+      "start": 4.8,
+      "end": 5.12,
+      "startFrame": 144,
+      "endFrame": 154
     },
     {
       "i": 14,
-      "word": "on",
-      "start": 5.06,
-      "end": 5.24,
-      "startFrame": 152,
-      "endFrame": 157
-    },
-    {
-      "i": 15,
-      "word": "an",
-      "start": 5.24,
-      "end": 5.36,
-      "startFrame": 157,
+      "word": "years",
+      "start": 5.12,
+      "end": 5.38,
+      "startFrame": 154,
       "endFrame": 161
     },
     {
-      "i": 16,
-      "word": "invisible",
-      "start": 5.36,
-      "end": 5.68,
+      "i": 15,
+      "word": "old,",
+      "start": 5.38,
+      "end": 5.72,
       "startFrame": 161,
-      "endFrame": 170
+      "endFrame": 172
+    },
+    {
+      "i": 16,
+      "word": "life",
+      "start": 6.0,
+      "end": 6.18,
+      "startFrame": 180,
+      "endFrame": 185
     },
     {
       "i": 17,
-      "word": "suit",
-      "start": 5.68,
-      "end": 6.1,
-      "startFrame": 170,
-      "endFrame": 183
+      "word": "is",
+      "start": 6.18,
+      "end": 6.4,
+      "startFrame": 185,
+      "endFrame": 192
     },
     {
       "i": 18,
-      "word": "of",
-      "start": 6.1,
-      "end": 6.26,
-      "startFrame": 183,
-      "endFrame": 188
+      "word": "simple.",
+      "start": 6.4,
+      "end": 6.72,
+      "startFrame": 192,
+      "endFrame": 202
     },
     {
       "i": 19,
-      "word": "armor.",
-      "start": 6.26,
-      "end": 6.52,
-      "startFrame": 188,
-      "endFrame": 196
+      "word": "Scraped",
+      "start": 7.7,
+      "end": 8.2,
+      "startFrame": 231,
+      "endFrame": 246
     },
     {
       "i": 20,
-      "word": "They",
-      "start": 7.46,
-      "end": 7.78,
-      "startFrame": 224,
-      "endFrame": 233
+      "word": "knees",
+      "start": 8.2,
+      "end": 8.42,
+      "startFrame": 246,
+      "endFrame": 253
     },
     {
       "i": 21,
-      "word": "step",
-      "start": 7.78,
-      "end": 8.04,
-      "startFrame": 233,
-      "endFrame": 241
+      "word": "are",
+      "start": 8.42,
+      "end": 8.64,
+      "startFrame": 253,
+      "endFrame": 259
     },
     {
       "i": 22,
-      "word": "out",
-      "start": 8.04,
-      "end": 8.3,
-      "startFrame": 241,
-      "endFrame": 249
+      "word": "his",
+      "start": 8.64,
+      "end": 8.78,
+      "startFrame": 259,
+      "endFrame": 263
     },
     {
       "i": 23,
-      "word": "into",
-      "start": 8.3,
-      "end": 8.54,
-      "startFrame": 249,
-      "endFrame": 256
+      "word": "only",
+      "start": 8.78,
+      "end": 9.02,
+      "startFrame": 263,
+      "endFrame": 271
     },
     {
       "i": 24,
-      "word": "the",
-      "start": 8.54,
-      "end": 8.7,
-      "startFrame": 256,
-      "endFrame": 261
+      "word": "scars.",
+      "start": 9.02,
+      "end": 9.4,
+      "startFrame": 271,
+      "endFrame": 282
     },
     {
       "i": 25,
-      "word": "rush,",
-      "start": 8.7,
-      "end": 8.94,
-      "startFrame": 261,
-      "endFrame": 268
+      "word": "A",
+      "start": 10.52,
+      "end": 10.66,
+      "startFrame": 316,
+      "endFrame": 320
     },
     {
       "i": 26,
-      "word": "a",
-      "start": 9.3,
-      "end": 9.42,
-      "startFrame": 279,
-      "endFrame": 283
+      "word": "cardboard",
+      "start": 10.66,
+      "end": 11.0,
+      "startFrame": 320,
+      "endFrame": 330
     },
     {
       "i": 27,
-      "word": "son,",
-      "start": 9.42,
-      "end": 9.72,
-      "startFrame": 283,
-      "endFrame": 292
+      "word": "box",
+      "start": 11.0,
+      "end": 11.52,
+      "startFrame": 330,
+      "endFrame": 346
     },
     {
       "i": 28,
-      "word": "a",
-      "start": 10.06,
-      "end": 10.18,
-      "startFrame": 302,
-      "endFrame": 305
+      "word": "is",
+      "start": 11.52,
+      "end": 11.66,
+      "startFrame": 346,
+      "endFrame": 350
     },
     {
       "i": 29,
-      "word": "brother,",
-      "start": 10.18,
-      "end": 10.4,
-      "startFrame": 305,
-      "endFrame": 312
+      "word": "a",
+      "start": 11.66,
+      "end": 11.76,
+      "startFrame": 350,
+      "endFrame": 353
     },
     {
       "i": 30,
-      "word": "a",
-      "start": 10.78,
-      "end": 10.88,
-      "startFrame": 323,
-      "endFrame": 326
+      "word": "spaceship,",
+      "start": 11.76,
+      "end": 12.12,
+      "startFrame": 353,
+      "endFrame": 364
     },
     {
       "i": 31,
-      "word": "father,",
-      "start": 10.88,
-      "end": 11.18,
-      "startFrame": 326,
-      "endFrame": 335
+      "word": "and",
+      "start": 12.48,
+      "end": 12.64,
+      "startFrame": 374,
+      "endFrame": 379
     },
     {
       "i": 32,
-      "word": "a",
-      "start": 11.5,
-      "end": 11.62,
-      "startFrame": 345,
-      "endFrame": 349
+      "word": "his",
+      "start": 12.64,
+      "end": 12.78,
+      "startFrame": 379,
+      "endFrame": 383
     },
     {
       "i": 33,
-      "word": "provider.",
-      "start": 11.62,
-      "end": 12.0,
-      "startFrame": 349,
-      "endFrame": 360
+      "word": "only",
+      "start": 12.78,
+      "end": 13.0,
+      "startFrame": 383,
+      "endFrame": 390
     },
     {
       "i": 34,
-      "word": "Their",
-      "start": 13.12,
-      "end": 13.32,
-      "startFrame": 394,
+      "word": "mission",
+      "start": 13.0,
+      "end": 13.34,
+      "startFrame": 390,
       "endFrame": 400
     },
     {
       "i": 35,
-      "word": "shoulders",
-      "start": 13.32,
-      "end": 13.68,
+      "word": "is",
+      "start": 13.34,
+      "end": 13.52,
       "startFrame": 400,
-      "endFrame": 410
+      "endFrame": 406
     },
     {
       "i": 36,
-      "word": "might",
-      "start": 13.68,
-      "end": 14.02,
-      "startFrame": 410,
-      "endFrame": 421
+      "word": "chasing",
+      "start": 13.52,
+      "end": 13.86,
+      "startFrame": 406,
+      "endFrame": 416
     },
     {
       "i": 37,
-      "word": "be",
-      "start": 14.02,
+      "word": "paper",
+      "start": 13.86,
       "end": 14.22,
-      "startFrame": 421,
+      "startFrame": 416,
       "endFrame": 427
     },
     {
       "i": 38,
-      "word": "heavy,",
+      "word": "airplanes",
       "start": 14.22,
-      "end": 14.56,
+      "end": 14.76,
       "startFrame": 427,
-      "endFrame": 437
+      "endFrame": 443
     },
     {
       "i": 39,
-      "word": "but",
-      "start": 14.8,
-      "end": 14.92,
-      "startFrame": 444,
-      "endFrame": 448
-    },
-    {
-      "i": 40,
-      "word": "their",
-      "start": 14.92,
+      "word": "until",
+      "start": 14.76,
       "end": 15.08,
-      "startFrame": 448,
+      "startFrame": 443,
       "endFrame": 452
     },
     {
-      "i": 41,
-      "word": "backs",
+      "i": 40,
+      "word": "the",
       "start": 15.08,
-      "end": 15.34,
+      "end": 15.26,
       "startFrame": 452,
-      "endFrame": 460
+      "endFrame": 458
+    },
+    {
+      "i": 41,
+      "word": "streetlights",
+      "start": 15.26,
+      "end": 15.7,
+      "startFrame": 458,
+      "endFrame": 471
     },
     {
       "i": 42,
-      "word": "stay",
-      "start": 15.34,
-      "end": 15.64,
-      "startFrame": 460,
-      "endFrame": 469
+      "word": "flicker",
+      "start": 15.7,
+      "end": 16.1,
+      "startFrame": 471,
+      "endFrame": 483
     },
     {
       "i": 43,
-      "word": "straight.",
-      "start": 15.64,
-      "end": 16.06,
-      "startFrame": 469,
-      "endFrame": 482
+      "word": "on.",
+      "start": 16.1,
+      "end": 16.3,
+      "startFrame": 483,
+      "endFrame": 489
     },
     {
       "i": 44,
-      "word": "Because",
-      "start": 16.88,
-      "end": 17.32,
-      "startFrame": 506,
-      "endFrame": 520
+      "word": "He",
+      "start": 17.3,
+      "end": 17.44,
+      "startFrame": 519,
+      "endFrame": 523
     },
     {
       "i": 45,
-      "word": "from",
-      "start": 17.32,
-      "end": 17.58,
-      "startFrame": 520,
-      "endFrame": 527
+      "word": "doesn't",
+      "start": 17.44,
+      "end": 17.76,
+      "startFrame": 523,
+      "endFrame": 533
     },
     {
       "i": 46,
-      "word": "the",
-      "start": 17.58,
-      "end": 17.7,
-      "startFrame": 527,
-      "endFrame": 531
+      "word": "know",
+      "start": 17.76,
+      "end": 17.94,
+      "startFrame": 533,
+      "endFrame": 538
     },
     {
       "i": 47,
-      "word": "time",
-      "start": 17.7,
-      "end": 17.98,
-      "startFrame": 531,
-      "endFrame": 539
+      "word": "what",
+      "start": 17.94,
+      "end": 18.12,
+      "startFrame": 538,
+      "endFrame": 544
     },
     {
       "i": 48,
-      "word": "they",
-      "start": 17.98,
-      "end": 18.18,
-      "startFrame": 539,
-      "endFrame": 545
+      "word": "rent",
+      "start": 18.12,
+      "end": 18.34,
+      "startFrame": 544,
+      "endFrame": 550
     },
     {
       "i": 49,
-      "word": "are",
-      "start": 18.18,
-      "end": 18.28,
-      "startFrame": 545,
-      "endFrame": 548
+      "word": "is.",
+      "start": 18.34,
+      "end": 18.72,
+      "startFrame": 550,
+      "endFrame": 562
     },
     {
       "i": 50,
-      "word": "little",
-      "start": 18.28,
-      "end": 18.48,
-      "startFrame": 548,
-      "endFrame": 554
+      "word": "He",
+      "start": 19.62,
+      "end": 19.84,
+      "startFrame": 589,
+      "endFrame": 595
     },
     {
       "i": 51,
-      "word": "boys,",
-      "start": 18.48,
-      "end": 18.84,
-      "startFrame": 554,
-      "endFrame": 565
+      "word": "doesn't",
+      "start": 19.84,
+      "end": 20.16,
+      "startFrame": 595,
+      "endFrame": 605
     },
     {
       "i": 52,
-      "word": "they",
-      "start": 19.28,
-      "end": 19.42,
-      "startFrame": 578,
-      "endFrame": 583
+      "word": "know",
+      "start": 20.16,
+      "end": 20.32,
+      "startFrame": 605,
+      "endFrame": 610
     },
     {
       "i": 53,
-      "word": "are",
-      "start": 19.42,
-      "end": 19.52,
-      "startFrame": 583,
-      "endFrame": 586
+      "word": "what",
+      "start": 20.32,
+      "end": 20.5,
+      "startFrame": 610,
+      "endFrame": 615
     },
     {
       "i": 54,
-      "word": "taught",
-      "start": 19.52,
-      "end": 19.78,
-      "startFrame": 586,
-      "endFrame": 593
+      "word": "fear",
+      "start": 20.5,
+      "end": 20.76,
+      "startFrame": 615,
+      "endFrame": 623
     },
     {
       "i": 55,
-      "word": "one",
-      "start": 19.78,
-      "end": 20.1,
-      "startFrame": 593,
-      "endFrame": 603
+      "word": "tastes",
+      "start": 20.76,
+      "end": 21.16,
+      "startFrame": 623,
+      "endFrame": 635
     },
     {
       "i": 56,
-      "word": "unspoken",
-      "start": 20.1,
-      "end": 20.7,
-      "startFrame": 603,
-      "endFrame": 621
+      "word": "like.",
+      "start": 21.16,
+      "end": 21.46,
+      "startFrame": 635,
+      "endFrame": 644
     },
     {
       "i": 57,
-      "word": "rule,",
-      "start": 20.7,
-      "end": 21.06,
-      "startFrame": 621,
-      "endFrame": 632
+      "word": "He",
+      "start": 22.38,
+      "end": 22.68,
+      "startFrame": 671,
+      "endFrame": 680
     },
     {
       "i": 58,
-      "word": "be",
-      "start": 21.46,
-      "end": 21.56,
-      "startFrame": 644,
-      "endFrame": 647
+      "word": "is",
+      "start": 22.68,
+      "end": 22.86,
+      "startFrame": 680,
+      "endFrame": 686
     },
     {
       "i": 59,
-      "word": "the",
-      "start": 21.56,
-      "end": 21.74,
-      "startFrame": 647,
-      "endFrame": 652
+      "word": "wild,",
+      "start": 22.86,
+      "end": 23.22,
+      "startFrame": 686,
+      "endFrame": 697
     },
     {
       "i": 60,
-      "word": "pillar",
-      "start": 21.74,
-      "end": 21.98,
-      "startFrame": 652,
-      "endFrame": 659
+      "word": "curious,",
+      "start": 23.58,
+      "end": 23.98,
+      "startFrame": 707,
+      "endFrame": 719
     },
     {
       "i": 61,
-      "word": "that",
-      "start": 21.98,
-      "end": 22.24,
-      "startFrame": 659,
-      "endFrame": 667
+      "word": "and",
+      "start": 24.4,
+      "end": 24.5,
+      "startFrame": 732,
+      "endFrame": 735
     },
     {
       "i": 62,
-      "word": "never",
-      "start": 22.24,
-      "end": 22.5,
-      "startFrame": 667,
-      "endFrame": 675
+      "word": "fearless.",
+      "start": 24.5,
+      "end": 24.84,
+      "startFrame": 735,
+      "endFrame": 745
     },
     {
       "i": 63,
-      "word": "bends.",
-      "start": 22.5,
-      "end": 22.92,
-      "startFrame": 675,
-      "endFrame": 688
+      "word": "Then",
+      "start": 26.02,
+      "end": 26.3,
+      "startFrame": 781,
+      "endFrame": 789
     },
     {
       "i": 64,
-      "word": "At",
-      "start": 23.98,
-      "end": 24.18,
-      "startFrame": 719,
-      "endFrame": 725
+      "word": "comes",
+      "start": 26.3,
+      "end": 26.6,
+      "startFrame": 789,
+      "endFrame": 798
     },
     {
       "i": 65,
-      "word": "the",
-      "start": 24.18,
-      "end": 24.3,
-      "startFrame": 725,
-      "endFrame": 729
+      "word": "19.",
+      "start": 26.6,
+      "end": 27.0,
+      "startFrame": 798,
+      "endFrame": 810
     },
     {
       "i": 66,
-      "word": "desk,",
-      "start": 24.3,
-      "end": 24.7,
-      "startFrame": 729,
-      "endFrame": 741
+      "word": "And",
+      "start": 27.0,
+      "end": 27.56,
+      "startFrame": 810,
+      "endFrame": 827
     },
     {
       "i": 67,
-      "word": "deadlines",
-      "start": 25.04,
-      "end": 25.36,
-      "startFrame": 751,
-      "endFrame": 761
+      "word": "with",
+      "start": 27.56,
+      "end": 28.5,
+      "startFrame": 827,
+      "endFrame": 855
     },
     {
       "i": 68,
-      "word": "stack",
-      "start": 25.36,
-      "end": 25.78,
-      "startFrame": 761,
-      "endFrame": 773
+      "word": "it,",
+      "start": 28.5,
+      "end": 28.68,
+      "startFrame": 855,
+      "endFrame": 860
     },
     {
       "i": 69,
-      "word": "up.",
-      "start": 25.78,
-      "end": 26.08,
-      "startFrame": 773,
-      "endFrame": 782
+      "word": "a",
+      "start": 28.9,
+      "end": 29.02,
+      "startFrame": 867,
+      "endFrame": 871
     },
     {
       "i": 70,
-      "word": "Rent",
-      "start": 27.04,
-      "end": 27.32,
-      "startFrame": 811,
-      "endFrame": 820
+      "word": "phrase",
+      "start": 29.02,
+      "end": 29.26,
+      "startFrame": 871,
+      "endFrame": 878
     },
     {
       "i": 71,
-      "word": "is",
-      "start": 27.32,
-      "end": 27.52,
-      "startFrame": 820,
-      "endFrame": 826
+      "word": "that",
+      "start": 29.26,
+      "end": 29.52,
+      "startFrame": 878,
+      "endFrame": 886
     },
     {
       "i": 72,
-      "word": "due.",
-      "start": 27.52,
-      "end": 27.76,
-      "startFrame": 826,
-      "endFrame": 833
+      "word": "changes",
+      "start": 29.52,
+      "end": 29.9,
+      "startFrame": 886,
+      "endFrame": 897
     },
     {
       "i": 73,
-      "word": "Medical",
-      "start": 28.5,
-      "end": 29.14,
-      "startFrame": 855,
-      "endFrame": 874
+      "word": "everything,",
+      "start": 29.9,
+      "end": 30.4,
+      "startFrame": 897,
+      "endFrame": 912
     },
     {
       "i": 74,
-      "word": "bills",
-      "start": 29.14,
-      "end": 29.6,
-      "startFrame": 874,
-      "endFrame": 888
+      "word": "you're",
+      "start": 30.8,
+      "end": 31.02,
+      "startFrame": 924,
+      "endFrame": 931
     },
     {
       "i": 75,
-      "word": "arrive",
-      "start": 29.6,
-      "end": 30.0,
-      "startFrame": 888,
-      "endFrame": 900
+      "word": "a",
+      "start": 31.02,
+      "end": 31.08,
+      "startFrame": 931,
+      "endFrame": 932
     },
     {
       "i": 76,
-      "word": "in",
-      "start": 30.0,
-      "end": 30.22,
-      "startFrame": 900,
-      "endFrame": 907
+      "word": "man",
+      "start": 31.08,
+      "end": 31.28,
+      "startFrame": 932,
+      "endFrame": 938
     },
     {
       "i": 77,
-      "word": "quiet",
-      "start": 30.22,
-      "end": 30.6,
-      "startFrame": 907,
-      "endFrame": 918
+      "word": "now.",
+      "start": 31.28,
+      "end": 31.6,
+      "startFrame": 938,
+      "endFrame": 948
     },
     {
       "i": 78,
-      "word": "envelopes.",
-      "start": 30.6,
-      "end": 31.38,
-      "startFrame": 918,
-      "endFrame": 941
-    },
-    {
-      "i": 79,
-      "word": "A",
-      "start": 32.2,
-      "end": 32.46,
-      "startFrame": 966,
-      "endFrame": 974
-    },
-    {
-      "i": 80,
-      "word": "message",
-      "start": 32.46,
-      "end": 32.74,
-      "startFrame": 974,
+      "word": "You",
+      "start": 32.56,
+      "end": 32.72,
+      "startFrame": 977,
       "endFrame": 982
     },
     {
-      "i": 81,
-      "word": "pings",
-      "start": 32.74,
-      "end": 33.16,
+      "i": 79,
+      "word": "have",
+      "start": 32.72,
+      "end": 32.92,
       "startFrame": 982,
+      "endFrame": 988
+    },
+    {
+      "i": 80,
+      "word": "to",
+      "start": 32.92,
+      "end": 33.06,
+      "startFrame": 988,
+      "endFrame": 992
+    },
+    {
+      "i": 81,
+      "word": "be",
+      "start": 33.06,
+      "end": 33.18,
+      "startFrame": 992,
       "endFrame": 995
     },
     {
       "i": 82,
-      "word": "on",
-      "start": 33.16,
-      "end": 33.36,
+      "word": "strong.",
+      "start": 33.18,
+      "end": 33.52,
       "startFrame": 995,
-      "endFrame": 1001
+      "endFrame": 1006
     },
     {
       "i": 83,
-      "word": "his",
-      "start": 33.36,
-      "end": 33.48,
-      "startFrame": 1001,
-      "endFrame": 1004
+      "word": "Suddenly,",
+      "start": 34.46,
+      "end": 35.02,
+      "startFrame": 1034,
+      "endFrame": 1051
     },
     {
       "i": 84,
-      "word": "phone,",
-      "start": 33.48,
-      "end": 33.78,
-      "startFrame": 1004,
-      "endFrame": 1013
+      "word": "playtime",
+      "start": 35.44,
+      "end": 35.82,
+      "startFrame": 1063,
+      "endFrame": 1075
     },
     {
       "i": 85,
-      "word": "beta,",
-      "start": 34.12,
-      "end": 34.34,
-      "startFrame": 1024,
-      "endFrame": 1030
+      "word": "is",
+      "start": 35.82,
+      "end": 36.04,
+      "startFrame": 1075,
+      "endFrame": 1081
     },
     {
       "i": 86,
-      "word": "did",
-      "start": 34.76,
-      "end": 34.82,
-      "startFrame": 1043,
-      "endFrame": 1045
+      "word": "replaced",
+      "start": 36.04,
+      "end": 36.34,
+      "startFrame": 1081,
+      "endFrame": 1090
     },
     {
       "i": 87,
-      "word": "you",
-      "start": 34.82,
-      "end": 34.96,
-      "startFrame": 1045,
-      "endFrame": 1049
+      "word": "by",
+      "start": 36.34,
+      "end": 36.68,
+      "startFrame": 1090,
+      "endFrame": 1100
     },
     {
       "i": 88,
-      "word": "manage",
-      "start": 34.96,
-      "end": 35.26,
-      "startFrame": 1049,
-      "endFrame": 1058
+      "word": "midnight",
+      "start": 36.68,
+      "end": 36.98,
+      "startFrame": 1100,
+      "endFrame": 1109
     },
     {
       "i": 89,
-      "word": "the",
-      "start": 35.26,
-      "end": 35.46,
-      "startFrame": 1058,
-      "endFrame": 1064
+      "word": "study",
+      "start": 36.98,
+      "end": 37.4,
+      "startFrame": 1109,
+      "endFrame": 1122
     },
     {
       "i": 90,
-      "word": "payment?",
-      "start": 35.46,
-      "end": 35.72,
-      "startFrame": 1064,
-      "endFrame": 1072
+      "word": "lamps,",
+      "start": 37.4,
+      "end": 37.86,
+      "startFrame": 1122,
+      "endFrame": 1136
     },
     {
       "i": 91,
-      "word": "Without",
-      "start": 36.82,
-      "end": 37.16,
-      "startFrame": 1105,
-      "endFrame": 1115
+      "word": "competitive",
+      "start": 38.22,
+      "end": 38.6,
+      "startFrame": 1147,
+      "endFrame": 1158
     },
     {
       "i": 92,
-      "word": "hesitating",
-      "start": 37.16,
-      "end": 37.78,
-      "startFrame": 1115,
-      "endFrame": 1133
+      "word": "exams,",
+      "start": 38.6,
+      "end": 39.16,
+      "startFrame": 1158,
+      "endFrame": 1175
     },
     {
       "i": 93,
-      "word": "for",
-      "start": 37.78,
-      "end": 38.06,
-      "startFrame": 1133,
-      "endFrame": 1142
-    },
-    {
-      "i": 94,
-      "word": "even",
-      "start": 38.06,
-      "end": 38.3,
-      "startFrame": 1142,
-      "endFrame": 1149
-    },
-    {
-      "i": 95,
-      "word": "a",
-      "start": 38.3,
-      "end": 38.5,
-      "startFrame": 1149,
-      "endFrame": 1155
-    },
-    {
-      "i": 96,
-      "word": "second,",
-      "start": 38.5,
-      "end": 38.82,
-      "startFrame": 1155,
-      "endFrame": 1165
-    },
-    {
-      "i": 97,
-      "word": "his",
-      "start": 39.18,
-      "end": 39.3,
-      "startFrame": 1175,
-      "endFrame": 1179
-    },
-    {
-      "i": 98,
-      "word": "fingers",
-      "start": 39.3,
+      "word": "and",
+      "start": 39.54,
       "end": 39.64,
-      "startFrame": 1179,
+      "startFrame": 1186,
       "endFrame": 1189
     },
     {
-      "i": 99,
-      "word": "type",
+      "i": 94,
+      "word": "stacks",
       "start": 39.64,
-      "end": 39.94,
+      "end": 39.96,
       "startFrame": 1189,
-      "endFrame": 1198
+      "endFrame": 1199
     },
     {
-      "i": 100,
-      "word": "back,",
-      "start": 39.94,
-      "end": 40.26,
-      "startFrame": 1198,
-      "endFrame": 1208
+      "i": 95,
+      "word": "of",
+      "start": 39.96,
+      "end": 40.2,
+      "startFrame": 1199,
+      "endFrame": 1206
     },
     {
-      "i": 101,
-      "word": "don't",
-      "start": 40.74,
-      "end": 40.94,
-      "startFrame": 1222,
-      "endFrame": 1228
+      "i": 96,
+      "word": "rejection",
+      "start": 40.2,
+      "end": 40.54,
+      "startFrame": 1206,
+      "endFrame": 1216
     },
     {
-      "i": 102,
-      "word": "worry",
-      "start": 40.94,
-      "end": 41.1,
-      "startFrame": 1228,
-      "endFrame": 1233
+      "i": 97,
+      "word": "letters.",
+      "start": 40.54,
+      "end": 40.96,
+      "startFrame": 1216,
+      "endFrame": 1229
     },
     {
-      "i": 103,
-      "word": "papa,",
-      "start": 41.1,
-      "end": 41.46,
-      "startFrame": 1233,
-      "endFrame": 1244
-    },
-    {
-      "i": 104,
-      "word": "saps",
-      "start": 41.9,
+      "i": 98,
+      "word": "For",
+      "start": 41.98,
       "end": 42.24,
-      "startFrame": 1257,
+      "startFrame": 1259,
       "endFrame": 1267
     },
     {
-      "i": 105,
-      "word": "sorted",
+      "i": 99,
+      "word": "the",
       "start": 42.24,
-      "end": 42.5,
+      "end": 42.36,
       "startFrame": 1267,
-      "endFrame": 1275
+      "endFrame": 1271
+    },
+    {
+      "i": 100,
+      "word": "first",
+      "start": 42.36,
+      "end": 42.58,
+      "startFrame": 1271,
+      "endFrame": 1277
+    },
+    {
+      "i": 101,
+      "word": "time,",
+      "start": 42.58,
+      "end": 42.96,
+      "startFrame": 1277,
+      "endFrame": 1289
+    },
+    {
+      "i": 102,
+      "word": "he",
+      "start": 43.26,
+      "end": 43.36,
+      "startFrame": 1298,
+      "endFrame": 1301
+    },
+    {
+      "i": 103,
+      "word": "realizes,",
+      "start": 43.36,
+      "end": 43.88,
+      "startFrame": 1301,
+      "endFrame": 1316
+    },
+    {
+      "i": 104,
+      "word": "nobody",
+      "start": 44.38,
+      "end": 44.64,
+      "startFrame": 1331,
+      "endFrame": 1339
+    },
+    {
+      "i": 105,
+      "word": "is",
+      "start": 44.64,
+      "end": 44.94,
+      "startFrame": 1339,
+      "endFrame": 1348
     },
     {
       "i": 106,
-      "word": "high.",
-      "start": 42.5,
-      "end": 42.86,
-      "startFrame": 1275,
-      "endFrame": 1286
+      "word": "coming",
+      "start": 44.94,
+      "end": 45.14,
+      "startFrame": 1348,
+      "endFrame": 1354
     },
     {
       "i": 107,
-      "word": "Even",
-      "start": 43.76,
-      "end": 44.12,
-      "startFrame": 1313,
-      "endFrame": 1324
+      "word": "to",
+      "start": 45.14,
+      "end": 45.36,
+      "startFrame": 1354,
+      "endFrame": 1361
     },
     {
       "i": 108,
-      "word": "when",
-      "start": 44.12,
-      "end": 44.32,
-      "startFrame": 1324,
-      "endFrame": 1330
+      "word": "build",
+      "start": 45.36,
+      "end": 45.56,
+      "startFrame": 1361,
+      "endFrame": 1367
     },
     {
       "i": 109,
       "word": "his",
-      "start": 44.32,
-      "end": 44.5,
-      "startFrame": 1330,
-      "endFrame": 1335
+      "start": 45.56,
+      "end": 45.76,
+      "startFrame": 1367,
+      "endFrame": 1373
     },
     {
       "i": 110,
-      "word": "own",
-      "start": 44.5,
-      "end": 44.72,
-      "startFrame": 1335,
-      "endFrame": 1342
+      "word": "future",
+      "start": 45.76,
+      "end": 46.08,
+      "startFrame": 1373,
+      "endFrame": 1382
     },
     {
       "i": 111,
-      "word": "bank",
-      "start": 44.72,
-      "end": 44.94,
-      "startFrame": 1342,
-      "endFrame": 1348
+      "word": "for",
+      "start": 46.08,
+      "end": 46.3,
+      "startFrame": 1382,
+      "endFrame": 1389
     },
     {
       "i": 112,
-      "word": "account",
-      "start": 44.94,
-      "end": 45.34,
-      "startFrame": 1348,
-      "endFrame": 1360
+      "word": "him.",
+      "start": 46.3,
+      "end": 46.52,
+      "startFrame": 1389,
+      "endFrame": 1396
     },
     {
       "i": 113,
-      "word": "is",
-      "start": 45.34,
-      "end": 45.56,
-      "startFrame": 1360,
-      "endFrame": 1367
+      "word": "If",
+      "start": 47.34,
+      "end": 47.62,
+      "startFrame": 1420,
+      "endFrame": 1429
     },
     {
       "i": 114,
-      "word": "scraping",
-      "start": 45.56,
-      "end": 45.88,
-      "startFrame": 1367,
-      "endFrame": 1376
+      "word": "he",
+      "start": 47.62,
+      "end": 47.74,
+      "startFrame": 1429,
+      "endFrame": 1432
     },
     {
       "i": 115,
-      "word": "zero,",
-      "start": 45.88,
-      "end": 46.34,
-      "startFrame": 1376,
-      "endFrame": 1390
+      "word": "falls,",
+      "start": 47.74,
+      "end": 48.06,
+      "startFrame": 1432,
+      "endFrame": 1442
     },
     {
       "i": 116,
-      "word": "he",
-      "start": 46.74,
-      "end": 46.84,
-      "startFrame": 1402,
-      "endFrame": 1405
+      "word": "there",
+      "start": 48.46,
+      "end": 48.6,
+      "startFrame": 1454,
+      "endFrame": 1458
     },
     {
       "i": 117,
-      "word": "smiles.",
-      "start": 46.84,
-      "end": 47.32,
-      "startFrame": 1405,
-      "endFrame": 1420
-    },
-    {
-      "i": 118,
-      "word": "Men",
-      "start": 48.46,
+      "word": "is",
+      "start": 48.6,
       "end": 48.72,
-      "startFrame": 1454,
+      "startFrame": 1458,
       "endFrame": 1462
     },
     {
-      "i": 119,
-      "word": "learn",
+      "i": 118,
+      "word": "no",
       "start": 48.72,
       "end": 48.94,
       "startFrame": 1462,
       "endFrame": 1468
     },
     {
-      "i": 120,
-      "word": "to",
+      "i": 119,
+      "word": "safety",
       "start": 48.94,
-      "end": 49.12,
+      "end": 49.3,
       "startFrame": 1468,
-      "endFrame": 1474
+      "endFrame": 1479
+    },
+    {
+      "i": 120,
+      "word": "net.",
+      "start": 49.3,
+      "end": 49.56,
+      "startFrame": 1479,
+      "endFrame": 1487
     },
     {
       "i": 121,
-      "word": "swallow",
-      "start": 49.12,
-      "end": 49.42,
-      "startFrame": 1474,
-      "endFrame": 1483
+      "word": "He",
+      "start": 50.5,
+      "end": 50.74,
+      "startFrame": 1515,
+      "endFrame": 1522
     },
     {
       "i": 122,
-      "word": "fear",
-      "start": 49.42,
-      "end": 49.9,
-      "startFrame": 1483,
-      "endFrame": 1497
+      "word": "has",
+      "start": 50.74,
+      "end": 50.96,
+      "startFrame": 1522,
+      "endFrame": 1529
     },
     {
       "i": 123,
-      "word": "until",
-      "start": 49.9,
-      "end": 50.2,
-      "startFrame": 1497,
-      "endFrame": 1506
+      "word": "to",
+      "start": 50.96,
+      "end": 51.1,
+      "startFrame": 1529,
+      "endFrame": 1533
     },
     {
       "i": 124,
-      "word": "holding",
-      "start": 50.2,
-      "end": 50.56,
-      "startFrame": 1506,
-      "endFrame": 1517
+      "word": "become",
+      "start": 51.1,
+      "end": 51.3,
+      "startFrame": 1533,
+      "endFrame": 1539
     },
     {
       "i": 125,
-      "word": "everything",
-      "start": 50.56,
-      "end": 51.0,
-      "startFrame": 1517,
-      "endFrame": 1530
+      "word": "the",
+      "start": 51.3,
+      "end": 51.56,
+      "startFrame": 1539,
+      "endFrame": 1547
     },
     {
       "i": 126,
-      "word": "together",
-      "start": 51.0,
-      "end": 51.42,
-      "startFrame": 1530,
-      "endFrame": 1543
-    },
-    {
-      "i": 127,
-      "word": "feels",
-      "start": 51.42,
-      "end": 51.84,
-      "startFrame": 1543,
+      "word": "safety",
+      "start": 51.56,
+      "end": 51.82,
+      "startFrame": 1547,
       "endFrame": 1555
     },
     {
-      "i": 128,
-      "word": "like",
-      "start": 51.84,
+      "i": 127,
+      "word": "net.",
+      "start": 51.82,
       "end": 52.12,
       "startFrame": 1555,
       "endFrame": 1564
     },
     {
+      "i": 128,
+      "word": "By",
+      "start": 52.96,
+      "end": 53.28,
+      "startFrame": 1589,
+      "endFrame": 1598
+    },
+    {
       "i": 129,
-      "word": "their",
-      "start": 52.12,
-      "end": 52.3,
-      "startFrame": 1564,
-      "endFrame": 1569
+      "word": "30,",
+      "start": 53.28,
+      "end": 53.62,
+      "startFrame": 1598,
+      "endFrame": 1609
     },
     {
       "i": 130,
-      "word": "only",
-      "start": 52.3,
-      "end": 52.58,
-      "startFrame": 1569,
-      "endFrame": 1577
+      "word": "he",
+      "start": 54.02,
+      "end": 54.16,
+      "startFrame": 1621,
+      "endFrame": 1625
     },
     {
       "i": 131,
-      "word": "job.",
-      "start": 52.58,
-      "end": 52.96,
-      "startFrame": 1577,
-      "endFrame": 1589
+      "word": "learns",
+      "start": 54.16,
+      "end": 54.38,
+      "startFrame": 1625,
+      "endFrame": 1631
     },
     {
       "i": 132,
-      "word": "And",
-      "start": 53.8,
-      "end": 54.14,
-      "startFrame": 1614,
-      "endFrame": 1624
+      "word": "the",
+      "start": 54.38,
+      "end": 54.6,
+      "startFrame": 1631,
+      "endFrame": 1638
     },
     {
       "i": 133,
-      "word": "then",
-      "start": 54.14,
-      "end": 54.32,
-      "startFrame": 1624,
-      "endFrame": 1630
+      "word": "art",
+      "start": 54.6,
+      "end": 54.82,
+      "startFrame": 1638,
+      "endFrame": 1645
     },
     {
       "i": 134,
-      "word": "comes",
-      "start": 54.32,
-      "end": 54.66,
-      "startFrame": 1630,
-      "endFrame": 1640
+      "word": "of",
+      "start": 54.82,
+      "end": 54.92,
+      "startFrame": 1645,
+      "endFrame": 1648
     },
     {
       "i": 135,
-      "word": "midnight.",
-      "start": 54.66,
-      "end": 54.98,
-      "startFrame": 1640,
-      "endFrame": 1649
+      "word": "the",
+      "start": 54.92,
+      "end": 55.02,
+      "startFrame": 1648,
+      "endFrame": 1651
     },
     {
       "i": 136,
-      "word": "The",
-      "start": 55.72,
-      "end": 56.32,
-      "startFrame": 1672,
-      "endFrame": 1690
+      "word": "quiet",
+      "start": 55.02,
+      "end": 55.32,
+      "startFrame": 1651,
+      "endFrame": 1660
     },
     {
       "i": 137,
-      "word": "commute",
-      "start": 56.32,
-      "end": 56.6,
-      "startFrame": 1690,
-      "endFrame": 1698
+      "word": "trade",
+      "start": 55.32,
+      "end": 55.62,
+      "startFrame": 1660,
+      "endFrame": 1669
     },
     {
       "i": 138,
-      "word": "finally",
-      "start": 56.6,
-      "end": 57.12,
-      "startFrame": 1698,
-      "endFrame": 1714
+      "word": "-off.",
+      "start": 55.62,
+      "end": 55.9,
+      "startFrame": 1669,
+      "endFrame": 1677
     },
     {
       "i": 139,
-      "word": "ends.",
-      "start": 57.12,
-      "end": 57.6,
-      "startFrame": 1714,
-      "endFrame": 1728
+      "word": "He",
+      "start": 56.52,
+      "end": 57.08,
+      "startFrame": 1696,
+      "endFrame": 1712
     },
     {
       "i": 140,
-      "word": "He",
-      "start": 58.62,
-      "end": 58.86,
-      "startFrame": 1759,
-      "endFrame": 1766
+      "word": "buys",
+      "start": 57.08,
+      "end": 57.34,
+      "startFrame": 1712,
+      "endFrame": 1720
     },
     {
       "i": 141,
-      "word": "pulls",
-      "start": 58.86,
-      "end": 59.18,
-      "startFrame": 1766,
-      "endFrame": 1775
+      "word": "his",
+      "start": 57.34,
+      "end": 57.54,
+      "startFrame": 1720,
+      "endFrame": 1726
     },
     {
       "i": 142,
-      "word": "into",
-      "start": 59.18,
-      "end": 59.4,
-      "startFrame": 1775,
-      "endFrame": 1782
+      "word": "partner",
+      "start": 57.54,
+      "end": 57.88,
+      "startFrame": 1726,
+      "endFrame": 1736
     },
     {
       "i": 143,
       "word": "the",
-      "start": 59.4,
-      "end": 59.56,
-      "startFrame": 1782,
-      "endFrame": 1787
+      "start": 57.88,
+      "end": 58.1,
+      "startFrame": 1736,
+      "endFrame": 1743
     },
     {
       "i": 144,
-      "word": "driveway,",
-      "start": 59.56,
-      "end": 59.96,
-      "startFrame": 1787,
-      "endFrame": 1799
+      "word": "jacket",
+      "start": 58.1,
+      "end": 58.4,
+      "startFrame": 1743,
+      "endFrame": 1752
     },
     {
       "i": 145,
-      "word": "turns",
-      "start": 60.4,
-      "end": 60.56,
-      "startFrame": 1812,
-      "endFrame": 1817
+      "word": "she",
+      "start": 58.4,
+      "end": 58.68,
+      "startFrame": 1752,
+      "endFrame": 1760
     },
     {
       "i": 146,
-      "word": "off",
-      "start": 60.56,
-      "end": 60.84,
-      "startFrame": 1817,
-      "endFrame": 1825
+      "word": "wanted.",
+      "start": 58.68,
+      "end": 58.96,
+      "startFrame": 1760,
+      "endFrame": 1769
     },
     {
       "i": 147,
-      "word": "the",
-      "start": 60.84,
-      "end": 61.04,
-      "startFrame": 1825,
-      "endFrame": 1831
+      "word": "He",
+      "start": 59.66,
+      "end": 60.14,
+      "startFrame": 1790,
+      "endFrame": 1804
     },
     {
       "i": 148,
-      "word": "engine,",
+      "word": "gets",
+      "start": 60.14,
+      "end": 60.32,
+      "startFrame": 1804,
+      "endFrame": 1810
+    },
+    {
+      "i": 149,
+      "word": "his",
+      "start": 60.32,
+      "end": 60.5,
+      "startFrame": 1810,
+      "endFrame": 1815
+    },
+    {
+      "i": 150,
+      "word": "parents",
+      "start": 60.5,
+      "end": 60.8,
+      "startFrame": 1815,
+      "endFrame": 1824
+    },
+    {
+      "i": 151,
+      "word": "their",
+      "start": 60.8,
+      "end": 61.04,
+      "startFrame": 1824,
+      "endFrame": 1831
+    },
+    {
+      "i": 152,
+      "word": "medicine",
       "start": 61.04,
-      "end": 61.36,
+      "end": 61.38,
       "startFrame": 1831,
       "endFrame": 1841
     },
     {
-      "i": 149,
-      "word": "and",
-      "start": 61.7,
-      "end": 61.78,
-      "startFrame": 1851,
-      "endFrame": 1853
-    },
-    {
-      "i": 150,
-      "word": "just",
-      "start": 61.78,
-      "end": 62.02,
-      "startFrame": 1853,
-      "endFrame": 1861
-    },
-    {
-      "i": 151,
-      "word": "sits.",
-      "start": 62.02,
-      "end": 62.32,
-      "startFrame": 1861,
-      "endFrame": 1870
-    },
-    {
-      "i": 152,
-      "word": "In",
-      "start": 63.38,
-      "end": 63.68,
-      "startFrame": 1901,
-      "endFrame": 1910
-    },
-    {
       "i": 153,
-      "word": "that",
-      "start": 63.68,
-      "end": 63.9,
-      "startFrame": 1910,
-      "endFrame": 1917
+      "word": "on",
+      "start": 61.38,
+      "end": 61.6,
+      "startFrame": 1841,
+      "endFrame": 1848
     },
     {
       "i": 154,
-      "word": "dark,",
-      "start": 63.9,
-      "end": 64.28,
-      "startFrame": 1917,
-      "endFrame": 1928
+      "word": "time.",
+      "start": 61.6,
+      "end": 61.9,
+      "startFrame": 1848,
+      "endFrame": 1857
     },
     {
       "i": 155,
-      "word": "quiet",
-      "start": 64.58,
-      "end": 64.88,
-      "startFrame": 1937,
-      "endFrame": 1946
+      "word": "He",
+      "start": 62.72,
+      "end": 63.08,
+      "startFrame": 1882,
+      "endFrame": 1892
     },
     {
       "i": 156,
-      "word": "car,",
-      "start": 64.88,
-      "end": 65.28,
-      "startFrame": 1946,
-      "endFrame": 1958
+      "word": "buys",
+      "start": 63.08,
+      "end": 63.32,
+      "startFrame": 1892,
+      "endFrame": 1900
     },
     {
       "i": 157,
-      "word": "under",
-      "start": 65.56,
-      "end": 65.72,
-      "startFrame": 1967,
-      "endFrame": 1972
+      "word": "his",
+      "start": 63.32,
+      "end": 63.58,
+      "startFrame": 1900,
+      "endFrame": 1907
     },
     {
       "i": 158,
-      "word": "the",
-      "start": 65.72,
-      "end": 65.92,
-      "startFrame": 1972,
-      "endFrame": 1978
+      "word": "daughter",
+      "start": 63.58,
+      "end": 63.82,
+      "startFrame": 1907,
+      "endFrame": 1915
     },
     {
       "i": 159,
-      "word": "rainy",
-      "start": 65.92,
-      "end": 66.12,
-      "startFrame": 1978,
-      "endFrame": 1984
+      "word": "the",
+      "start": 63.82,
+      "end": 64.06,
+      "startFrame": 1915,
+      "endFrame": 1922
     },
     {
       "i": 160,
-      "word": "amber",
-      "start": 66.12,
-      "end": 66.46,
-      "startFrame": 1984,
-      "endFrame": 1994
+      "word": "doll",
+      "start": 64.06,
+      "end": 64.28,
+      "startFrame": 1922,
+      "endFrame": 1928
     },
     {
       "i": 161,
-      "word": "streetlights,",
-      "start": 66.46,
-      "end": 67.12,
-      "startFrame": 1994,
-      "endFrame": 2014
+      "word": "from",
+      "start": 64.28,
+      "end": 64.46,
+      "startFrame": 1928,
+      "endFrame": 1934
     },
     {
       "i": 162,
-      "word": "he",
-      "start": 67.48,
-      "end": 67.6,
-      "startFrame": 2024,
-      "endFrame": 2028
+      "word": "the",
+      "start": 64.46,
+      "end": 64.62,
+      "startFrame": 1934,
+      "endFrame": 1939
     },
     {
       "i": 163,
-      "word": "doesn't",
-      "start": 67.6,
-      "end": 67.9,
-      "startFrame": 2028,
-      "endFrame": 2037
+      "word": "store",
+      "start": 64.62,
+      "end": 64.84,
+      "startFrame": 1939,
+      "endFrame": 1945
     },
     {
       "i": 164,
-      "word": "check",
-      "start": 67.9,
-      "end": 68.1,
-      "startFrame": 2037,
-      "endFrame": 2043
+      "word": "window.",
+      "start": 64.84,
+      "end": 65.18,
+      "startFrame": 1945,
+      "endFrame": 1955
     },
     {
       "i": 165,
-      "word": "his",
-      "start": 68.1,
-      "end": 68.32,
-      "startFrame": 2043,
-      "endFrame": 2050
+      "word": "And",
+      "start": 66.18,
+      "end": 66.4,
+      "startFrame": 1985,
+      "endFrame": 1992
     },
     {
       "i": 166,
-      "word": "phone.",
-      "start": 68.32,
-      "end": 68.62,
-      "startFrame": 2050,
-      "endFrame": 2059
+      "word": "for",
+      "start": 66.4,
+      "end": 66.56,
+      "startFrame": 1992,
+      "endFrame": 1997
     },
     {
       "i": 167,
-      "word": "He",
+      "word": "himself,",
+      "start": 66.56,
+      "end": 66.9,
+      "startFrame": 1997,
+      "endFrame": 2007
+    },
+    {
+      "i": 168,
+      "word": "he",
+      "start": 67.76,
+      "end": 68.2,
+      "startFrame": 2033,
+      "endFrame": 2046
+    },
+    {
+      "i": 169,
+      "word": "wears",
+      "start": 68.2,
+      "end": 68.44,
+      "startFrame": 2046,
+      "endFrame": 2053
+    },
+    {
+      "i": 170,
+      "word": "the",
+      "start": 68.44,
+      "end": 68.64,
+      "startFrame": 2053,
+      "endFrame": 2059
+    },
+    {
+      "i": 171,
+      "word": "same",
+      "start": 68.64,
+      "end": 68.9,
+      "startFrame": 2059,
+      "endFrame": 2067
+    },
+    {
+      "i": 172,
+      "word": "pair",
+      "start": 68.9,
+      "end": 69.14,
+      "startFrame": 2067,
+      "endFrame": 2074
+    },
+    {
+      "i": 173,
+      "word": "of",
+      "start": 69.14,
+      "end": 69.28,
+      "startFrame": 2074,
+      "endFrame": 2078
+    },
+    {
+      "i": 174,
+      "word": "scuffed",
+      "start": 69.28,
+      "end": 69.58,
+      "startFrame": 2078,
+      "endFrame": 2087
+    },
+    {
+      "i": 175,
+      "word": "leather",
       "start": 69.58,
       "end": 69.82,
       "startFrame": 2087,
       "endFrame": 2095
     },
     {
-      "i": 168,
-      "word": "doesn't",
-      "start": 69.82,
-      "end": 70.16,
-      "startFrame": 2095,
-      "endFrame": 2105
-    },
-    {
-      "i": 169,
-      "word": "go",
-      "start": 70.16,
-      "end": 70.3,
-      "startFrame": 2105,
-      "endFrame": 2109
-    },
-    {
-      "i": 170,
-      "word": "inside.",
-      "start": 70.3,
-      "end": 70.74,
-      "startFrame": 2109,
-      "endFrame": 2122
-    },
-    {
-      "i": 171,
-      "word": "Why?",
-      "start": 71.84,
-      "end": 72.18,
-      "startFrame": 2155,
-      "endFrame": 2165
-    },
-    {
-      "i": 172,
-      "word": "Because",
-      "start": 73.12,
-      "end": 73.54,
-      "startFrame": 2194,
-      "endFrame": 2206
-    },
-    {
-      "i": 173,
-      "word": "for",
-      "start": 73.54,
-      "end": 73.78,
-      "startFrame": 2206,
-      "endFrame": 2213
-    },
-    {
-      "i": 174,
-      "word": "10",
-      "start": 73.78,
-      "end": 74.06,
-      "startFrame": 2213,
-      "endFrame": 2222
-    },
-    {
-      "i": 175,
-      "word": "fleeting",
-      "start": 74.06,
-      "end": 74.4,
-      "startFrame": 2222,
-      "endFrame": 2232
-    },
-    {
       "i": 176,
-      "word": "minutes,",
-      "start": 74.4,
-      "end": 74.76,
-      "startFrame": 2232,
-      "endFrame": 2243
+      "word": "shoes",
+      "start": 69.82,
+      "end": 70.22,
+      "startFrame": 2095,
+      "endFrame": 2107
     },
     {
       "i": 177,
-      "word": "he",
-      "start": 75.2,
-      "end": 75.28,
-      "startFrame": 2256,
-      "endFrame": 2258
+      "word": "for",
+      "start": 70.22,
+      "end": 70.48,
+      "startFrame": 2107,
+      "endFrame": 2114
     },
     {
       "i": 178,
-      "word": "doesn't",
-      "start": 75.28,
-      "end": 75.6,
-      "startFrame": 2258,
-      "endFrame": 2268
+      "word": "four",
+      "start": 70.48,
+      "end": 70.74,
+      "startFrame": 2114,
+      "endFrame": 2122
     },
     {
       "i": 179,
-      "word": "have",
-      "start": 75.6,
-      "end": 75.74,
-      "startFrame": 2268,
-      "endFrame": 2272
+      "word": "straight",
+      "start": 70.74,
+      "end": 71.0,
+      "startFrame": 2122,
+      "endFrame": 2130
     },
     {
       "i": 180,
-      "word": "to",
-      "start": 75.74,
-      "end": 75.86,
-      "startFrame": 2272,
-      "endFrame": 2276
+      "word": "years.",
+      "start": 71.0,
+      "end": 71.42,
+      "startFrame": 2130,
+      "endFrame": 2143
     },
     {
       "i": 181,
-      "word": "be",
-      "start": 75.86,
-      "end": 76.0,
-      "startFrame": 2276,
-      "endFrame": 2280
+      "word": "Why?",
+      "start": 72.44,
+      "end": 72.76,
+      "startFrame": 2173,
+      "endFrame": 2183
     },
     {
       "i": 182,
-      "word": "a",
-      "start": 76.0,
-      "end": 76.1,
-      "startFrame": 2280,
-      "endFrame": 2283
+      "word": "Because",
+      "start": 73.66,
+      "end": 74.06,
+      "startFrame": 2210,
+      "endFrame": 2222
     },
     {
       "i": 183,
-      "word": "protector.",
-      "start": 76.1,
-      "end": 76.4,
-      "startFrame": 2283,
-      "endFrame": 2292
+      "word": "seeing",
+      "start": 74.06,
+      "end": 74.36,
+      "startFrame": 2222,
+      "endFrame": 2231
     },
     {
       "i": 184,
-      "word": "He",
-      "start": 77.42,
-      "end": 77.78,
-      "startFrame": 2323,
-      "endFrame": 2333
+      "word": "his",
+      "start": 74.36,
+      "end": 74.56,
+      "startFrame": 2231,
+      "endFrame": 2237
     },
     {
       "i": 185,
-      "word": "doesn't",
-      "start": 77.78,
-      "end": 78.1,
-      "startFrame": 2333,
-      "endFrame": 2343
+      "word": "family",
+      "start": 74.56,
+      "end": 74.88,
+      "startFrame": 2237,
+      "endFrame": 2246
     },
     {
       "i": 186,
-      "word": "have",
-      "start": 78.1,
-      "end": 78.24,
-      "startFrame": 2343,
-      "endFrame": 2347
+      "word": "never",
+      "start": 74.88,
+      "end": 75.16,
+      "startFrame": 2246,
+      "endFrame": 2255
     },
     {
       "i": 187,
-      "word": "to",
-      "start": 78.24,
-      "end": 78.4,
-      "startFrame": 2347,
-      "endFrame": 2352
+      "word": "have",
+      "start": 75.16,
+      "end": 75.4,
+      "startFrame": 2255,
+      "endFrame": 2262
     },
     {
       "i": 188,
-      "word": "fix",
-      "start": 78.4,
-      "end": 78.64,
-      "startFrame": 2352,
-      "endFrame": 2359
+      "word": "to",
+      "start": 75.4,
+      "end": 75.54,
+      "startFrame": 2262,
+      "endFrame": 2266
     },
     {
       "i": 189,
-      "word": "anything.",
-      "start": 78.64,
-      "end": 79.0,
-      "startFrame": 2359,
-      "endFrame": 2370
+      "word": "look",
+      "start": 75.54,
+      "end": 75.7,
+      "startFrame": 2266,
+      "endFrame": 2271
     },
     {
       "i": 190,
-      "word": "He",
-      "start": 79.92,
-      "end": 80.34,
-      "startFrame": 2398,
-      "endFrame": 2410
+      "word": "at",
+      "start": 75.7,
+      "end": 75.84,
+      "startFrame": 2271,
+      "endFrame": 2275
     },
     {
       "i": 191,
-      "word": "doesn't",
-      "start": 80.34,
-      "end": 80.66,
-      "startFrame": 2410,
-      "endFrame": 2420
+      "word": "a",
+      "start": 75.84,
+      "end": 75.92,
+      "startFrame": 2275,
+      "endFrame": 2278
     },
     {
       "i": 192,
-      "word": "have",
-      "start": 80.66,
-      "end": 80.82,
-      "startFrame": 2420,
-      "endFrame": 2425
+      "word": "price",
+      "start": 75.92,
+      "end": 76.16,
+      "startFrame": 2278,
+      "endFrame": 2285
     },
     {
       "i": 193,
-      "word": "to",
-      "start": 80.82,
-      "end": 80.98,
-      "startFrame": 2425,
-      "endFrame": 2429
+      "word": "tag",
+      "start": 76.16,
+      "end": 76.52,
+      "startFrame": 2285,
+      "endFrame": 2296
     },
     {
       "i": 194,
-      "word": "be",
-      "start": 80.98,
-      "end": 81.1,
-      "startFrame": 2429,
-      "endFrame": 2433
+      "word": "is",
+      "start": 76.52,
+      "end": 76.74,
+      "startFrame": 2296,
+      "endFrame": 2302
     },
     {
       "i": 195,
-      "word": "brave.",
-      "start": 81.1,
-      "end": 81.38,
-      "startFrame": 2433,
-      "endFrame": 2441
+      "word": "the",
+      "start": 76.74,
+      "end": 76.86,
+      "startFrame": 2302,
+      "endFrame": 2306
     },
     {
       "i": 196,
-      "word": "For",
-      "start": 82.12,
-      "end": 82.76,
-      "startFrame": 2464,
-      "endFrame": 2483
+      "word": "only",
+      "start": 76.86,
+      "end": 77.14,
+      "startFrame": 2306,
+      "endFrame": 2314
     },
     {
       "i": 197,
-      "word": "10",
-      "start": 82.76,
-      "end": 83.06,
-      "startFrame": 2483,
-      "endFrame": 2492
+      "word": "luxury",
+      "start": 77.14,
+      "end": 77.5,
+      "startFrame": 2314,
+      "endFrame": 2325
     },
     {
       "i": 198,
-      "word": "minutes,",
-      "start": 83.06,
-      "end": 83.4,
-      "startFrame": 2492,
-      "endFrame": 2502
+      "word": "he",
+      "start": 77.5,
+      "end": 77.76,
+      "startFrame": 2325,
+      "endFrame": 2333
     },
     {
       "i": 199,
-      "word": "he",
-      "start": 83.72,
-      "end": 83.84,
-      "startFrame": 2512,
-      "endFrame": 2515
+      "word": "actually",
+      "start": 77.76,
+      "end": 78.12,
+      "startFrame": 2333,
+      "endFrame": 2344
     },
     {
       "i": 200,
-      "word": "is",
-      "start": 83.84,
-      "end": 83.98,
-      "startFrame": 2515,
-      "endFrame": 2519
+      "word": "cares",
+      "start": 78.12,
+      "end": 78.4,
+      "startFrame": 2344,
+      "endFrame": 2352
     },
     {
       "i": 201,
-      "word": "just",
-      "start": 83.98,
-      "end": 84.2,
-      "startFrame": 2519,
-      "endFrame": 2526
+      "word": "about.",
+      "start": 78.4,
+      "end": 78.74,
+      "startFrame": 2352,
+      "endFrame": 2362
     },
     {
       "i": 202,
-      "word": "human.",
-      "start": 84.2,
-      "end": 84.54,
-      "startFrame": 2526,
-      "endFrame": 2536
+      "word": "By",
+      "start": 79.56,
+      "end": 79.92,
+      "startFrame": 2387,
+      "endFrame": 2398
     },
     {
       "i": 203,
-      "word": "A",
-      "start": 85.56,
-      "end": 85.78,
-      "startFrame": 2567,
-      "endFrame": 2573
+      "word": "40,",
+      "start": 79.92,
+      "end": 80.28,
+      "startFrame": 2398,
+      "endFrame": 2408
     },
     {
       "i": 204,
-      "word": "gentle",
-      "start": 85.78,
-      "end": 86.1,
-      "startFrame": 2573,
-      "endFrame": 2583
+      "word": "he",
+      "start": 80.64,
+      "end": 80.76,
+      "startFrame": 2419,
+      "endFrame": 2423
     },
     {
       "i": 205,
-      "word": "knock",
-      "start": 86.1,
-      "end": 86.48,
-      "startFrame": 2583,
-      "endFrame": 2594
+      "word": "becomes",
+      "start": 80.76,
+      "end": 81.08,
+      "startFrame": 2423,
+      "endFrame": 2432
     },
     {
       "i": 206,
-      "word": "on",
-      "start": 86.48,
-      "end": 86.64,
-      "startFrame": 2594,
-      "endFrame": 2599
+      "word": "a",
+      "start": 81.08,
+      "end": 81.28,
+      "startFrame": 2432,
+      "endFrame": 2438
     },
     {
       "i": 207,
-      "word": "the",
-      "start": 86.64,
-      "end": 86.76,
-      "startFrame": 2599,
-      "endFrame": 2603
+      "word": "shield.",
+      "start": 81.28,
+      "end": 81.52,
+      "startFrame": 2438,
+      "endFrame": 2446
     },
     {
       "i": 208,
-      "word": "window",
-      "start": 86.76,
-      "end": 86.98,
-      "startFrame": 2603,
-      "endFrame": 2609
+      "word": "To",
+      "start": 82.46,
+      "end": 82.8,
+      "startFrame": 2474,
+      "endFrame": 2484
     },
     {
       "i": 209,
-      "word": "breaks",
-      "start": 86.98,
-      "end": 87.4,
-      "startFrame": 2609,
-      "endFrame": 2622
+      "word": "his",
+      "start": 82.8,
+      "end": 82.96,
+      "startFrame": 2484,
+      "endFrame": 2489
     },
     {
       "i": 210,
-      "word": "the",
-      "start": 87.4,
-      "end": 87.6,
-      "startFrame": 2622,
-      "endFrame": 2628
+      "word": "children,",
+      "start": 82.96,
+      "end": 83.38,
+      "startFrame": 2489,
+      "endFrame": 2501
     },
     {
       "i": 211,
-      "word": "silence.",
-      "start": 87.6,
-      "end": 87.96,
-      "startFrame": 2628,
-      "endFrame": 2639
+      "word": "he",
+      "start": 83.7,
+      "end": 83.82,
+      "startFrame": 2511,
+      "endFrame": 2515
     },
     {
       "i": 212,
-      "word": "It's",
-      "start": 89.16,
-      "end": 89.38,
-      "startFrame": 2675,
-      "endFrame": 2681
+      "word": "is",
+      "start": 83.82,
+      "end": 83.94,
+      "startFrame": 2515,
+      "endFrame": 2518
     },
     {
       "i": 213,
-      "word": "his",
-      "start": 89.38,
-      "end": 89.5,
-      "startFrame": 2681,
-      "endFrame": 2685
+      "word": "invincible.",
+      "start": 83.94,
+      "end": 84.34,
+      "startFrame": 2518,
+      "endFrame": 2530
     },
     {
       "i": 214,
-      "word": "brother,",
-      "start": 89.5,
-      "end": 89.78,
-      "startFrame": 2685,
-      "endFrame": 2693
+      "word": "A",
+      "start": 85.06,
+      "end": 85.58,
+      "startFrame": 2552,
+      "endFrame": 2567
     },
     {
       "i": 215,
-      "word": "holding",
-      "start": 90.2,
-      "end": 90.44,
-      "startFrame": 2706,
-      "endFrame": 2713
+      "word": "towering",
+      "start": 85.58,
+      "end": 86.1,
+      "startFrame": 2567,
+      "endFrame": 2583
     },
     {
       "i": 216,
-      "word": "two",
-      "start": 90.44,
-      "end": 90.76,
-      "startFrame": 2713,
-      "endFrame": 2723
+      "word": "giant",
+      "start": 86.1,
+      "end": 86.42,
+      "startFrame": 2583,
+      "endFrame": 2593
     },
     {
       "i": 217,
-      "word": "cups",
-      "start": 90.76,
-      "end": 91.04,
-      "startFrame": 2723,
-      "endFrame": 2731
+      "word": "who",
+      "start": 86.42,
+      "end": 86.66,
+      "startFrame": 2593,
+      "endFrame": 2600
     },
     {
       "i": 218,
-      "word": "of",
-      "start": 91.04,
-      "end": 91.26,
-      "startFrame": 2731,
-      "endFrame": 2738
+      "word": "knows",
+      "start": 86.66,
+      "end": 86.92,
+      "startFrame": 2600,
+      "endFrame": 2608
     },
     {
       "i": 219,
-      "word": "warm",
-      "start": 91.26,
-      "end": 91.54,
-      "startFrame": 2738,
-      "endFrame": 2746
+      "word": "all",
+      "start": 86.92,
+      "end": 87.16,
+      "startFrame": 2608,
+      "endFrame": 2615
     },
     {
       "i": 220,
-      "word": "chai.",
-      "start": 91.54,
-      "end": 91.94,
-      "startFrame": 2746,
-      "endFrame": 2758
+      "word": "the",
+      "start": 87.16,
+      "end": 87.3,
+      "startFrame": 2615,
+      "endFrame": 2619
     },
     {
       "i": 221,
-      "word": "No",
-      "start": 92.98,
-      "end": 93.22,
-      "startFrame": 2789,
-      "endFrame": 2797
+      "word": "answers",
+      "start": 87.3,
+      "end": 87.6,
+      "startFrame": 2619,
+      "endFrame": 2628
     },
     {
       "i": 222,
-      "word": "questions",
-      "start": 93.22,
-      "end": 93.62,
-      "startFrame": 2797,
-      "endFrame": 2809
+      "word": "and",
+      "start": 87.6,
+      "end": 87.94,
+      "startFrame": 2628,
+      "endFrame": 2638
     },
     {
       "i": 223,
-      "word": "about",
-      "start": 93.62,
-      "end": 93.96,
-      "startFrame": 2809,
-      "endFrame": 2819
+      "word": "fears",
+      "start": 87.94,
+      "end": 88.18,
+      "startFrame": 2638,
+      "endFrame": 2645
     },
     {
       "i": 224,
-      "word": "work.",
-      "start": 93.96,
-      "end": 94.34,
-      "startFrame": 2819,
-      "endFrame": 2830
+      "word": "nothing.",
+      "start": 88.18,
+      "end": 88.54,
+      "startFrame": 2645,
+      "endFrame": 2656
     },
     {
       "i": 225,
-      "word": "No",
-      "start": 95.28,
-      "end": 95.7,
-      "startFrame": 2858,
-      "endFrame": 2871
+      "word": "They",
+      "start": 89.42,
+      "end": 89.74,
+      "startFrame": 2683,
+      "endFrame": 2692
     },
     {
       "i": 226,
-      "word": "demands.",
-      "start": 95.7,
-      "end": 96.06,
-      "startFrame": 2871,
-      "endFrame": 2882
+      "word": "don't",
+      "start": 89.74,
+      "end": 89.98,
+      "startFrame": 2692,
+      "endFrame": 2699
     },
     {
       "i": 227,
-      "word": "No",
-      "start": 97.04,
-      "end": 97.62,
-      "startFrame": 2911,
-      "endFrame": 2929
+      "word": "see",
+      "start": 89.98,
+      "end": 90.16,
+      "startFrame": 2699,
+      "endFrame": 2705
     },
     {
       "i": 228,
-      "word": "expectations.",
-      "start": 97.62,
-      "end": 98.14,
-      "startFrame": 2929,
-      "endFrame": 2944
+      "word": "him",
+      "start": 90.16,
+      "end": 90.32,
+      "startFrame": 2705,
+      "endFrame": 2710
     },
     {
       "i": 229,
-      "word": "Just",
-      "start": 99.62,
-      "end": 99.88,
-      "startFrame": 2989,
-      "endFrame": 2996
+      "word": "staring",
+      "start": 90.32,
+      "end": 90.68,
+      "startFrame": 2710,
+      "endFrame": 2720
     },
     {
       "i": 230,
-      "word": "a",
-      "start": 99.88,
-      "end": 100.08,
-      "startFrame": 2996,
-      "endFrame": 3002
+      "word": "at",
+      "start": 90.68,
+      "end": 90.88,
+      "startFrame": 2720,
+      "endFrame": 2726
     },
     {
       "i": 231,
-      "word": "warm",
-      "start": 100.08,
-      "end": 100.32,
-      "startFrame": 3002,
-      "endFrame": 3010
+      "word": "hospital",
+      "start": 90.88,
+      "end": 91.2,
+      "startFrame": 2726,
+      "endFrame": 2736
     },
     {
       "i": 232,
-      "word": "smile,",
-      "start": 100.32,
-      "end": 100.8,
-      "startFrame": 3010,
-      "endFrame": 3024
+      "word": "bills",
+      "start": 91.2,
+      "end": 91.56,
+      "startFrame": 2736,
+      "endFrame": 2747
     },
     {
       "i": 233,
-      "word": "and",
-      "start": 101.18,
-      "end": 101.36,
-      "startFrame": 3035,
-      "endFrame": 3041
+      "word": "late",
+      "start": 91.56,
+      "end": 91.82,
+      "startFrame": 2747,
+      "endFrame": 2755
     },
     {
       "i": 234,
-      "word": "four",
-      "start": 101.36,
-      "end": 101.62,
-      "startFrame": 3041,
-      "endFrame": 3049
+      "word": "at",
+      "start": 91.82,
+      "end": 91.98,
+      "startFrame": 2755,
+      "endFrame": 2759
     },
     {
       "i": 235,
-      "word": "simple",
-      "start": 101.62,
-      "end": 101.94,
-      "startFrame": 3049,
-      "endFrame": 3058
+      "word": "night.",
+      "start": 91.98,
+      "end": 92.2,
+      "startFrame": 2759,
+      "endFrame": 2766
     },
     {
       "i": 236,
-      "word": "words,",
-      "start": 101.94,
-      "end": 102.32,
-      "startFrame": 3058,
-      "endFrame": 3070
+      "word": "They",
+      "start": 93.12,
+      "end": 93.36,
+      "startFrame": 2794,
+      "endFrame": 2801
     },
     {
       "i": 237,
-      "word": "to",
-      "start": 102.82,
-      "end": 102.96,
-      "startFrame": 3085,
-      "endFrame": 3089
+      "word": "don't",
+      "start": 93.36,
+      "end": 93.62,
+      "startFrame": 2801,
+      "endFrame": 2809
     },
     {
       "i": 238,
-      "word": "thik",
-      "start": 102.96,
-      "end": 103.24,
-      "startFrame": 3089,
-      "endFrame": 3097
+      "word": "see",
+      "start": 93.62,
+      "end": 93.8,
+      "startFrame": 2809,
+      "endFrame": 2814
     },
     {
       "i": 239,
-      "word": "hai",
-      "start": 103.24,
-      "end": 103.54,
-      "startFrame": 3097,
-      "endFrame": 3106
+      "word": "the",
+      "start": 93.8,
+      "end": 93.94,
+      "startFrame": 2814,
+      "endFrame": 2818
     },
     {
       "i": 240,
-      "word": "na,",
-      "start": 103.54,
-      "end": 103.78,
-      "startFrame": 3106,
-      "endFrame": 3113
+      "word": "knot",
+      "start": 93.94,
+      "end": 94.14,
+      "startFrame": 2818,
+      "endFrame": 2824
     },
     {
       "i": 241,
-      "word": "bye.",
-      "start": 104.14,
-      "end": 104.32,
-      "startFrame": 3124,
-      "endFrame": 3130
+      "word": "of",
+      "start": 94.14,
+      "end": 94.26,
+      "startFrame": 2824,
+      "endFrame": 2828
     },
     {
       "i": 242,
-      "word": "And",
-      "start": 105.28,
-      "end": 105.6,
-      "startFrame": 3158,
-      "endFrame": 3168
+      "word": "panic",
+      "start": 94.26,
+      "end": 94.58,
+      "startFrame": 2828,
+      "endFrame": 2837
     },
     {
       "i": 243,
-      "word": "right",
-      "start": 105.6,
-      "end": 105.8,
-      "startFrame": 3168,
-      "endFrame": 3174
+      "word": "in",
+      "start": 94.58,
+      "end": 94.8,
+      "startFrame": 2837,
+      "endFrame": 2844
     },
     {
       "i": 244,
-      "word": "there,",
-      "start": 105.8,
-      "end": 106.12,
-      "startFrame": 3174,
-      "endFrame": 3184
+      "word": "his",
+      "start": 94.8,
+      "end": 94.92,
+      "startFrame": 2844,
+      "endFrame": 2848
     },
     {
       "i": 245,
-      "word": "the",
-      "start": 106.42,
-      "end": 106.52,
-      "startFrame": 3193,
-      "endFrame": 3196
+      "word": "stomach",
+      "start": 94.92,
+      "end": 95.22,
+      "startFrame": 2848,
+      "endFrame": 2857
     },
     {
       "i": 246,
-      "word": "invisible",
-      "start": 106.52,
-      "end": 106.88,
-      "startFrame": 3196,
-      "endFrame": 3206
+      "word": "when",
+      "start": 95.22,
+      "end": 95.5,
+      "startFrame": 2857,
+      "endFrame": 2865
     },
     {
       "i": 247,
-      "word": "armor",
-      "start": 106.88,
-      "end": 107.28,
-      "startFrame": 3206,
-      "endFrame": 3218
+      "word": "work",
+      "start": 95.5,
+      "end": 95.78,
+      "startFrame": 2865,
+      "endFrame": 2873
     },
     {
       "i": 248,
-      "word": "finally",
-      "start": 107.28,
-      "end": 107.76,
-      "startFrame": 3218,
-      "endFrame": 3233
+      "word": "slows",
+      "start": 95.78,
+      "end": 96.0,
+      "startFrame": 2873,
+      "endFrame": 2880
     },
     {
       "i": 249,
-      "word": "melts",
-      "start": 107.76,
-      "end": 108.08,
-      "startFrame": 3233,
-      "endFrame": 3242
+      "word": "down.",
+      "start": 96.0,
+      "end": 96.42,
+      "startFrame": 2880,
+      "endFrame": 2893
     },
     {
       "i": 250,
-      "word": "away.",
-      "start": 108.08,
-      "end": 108.48,
-      "startFrame": 3242,
-      "endFrame": 3254
+      "word": "Because",
+      "start": 97.24,
+      "end": 97.68,
+      "startFrame": 2917,
+      "endFrame": 2930
     },
     {
       "i": 251,
-      "word": "To",
-      "start": 109.1,
-      "end": 109.66,
-      "startFrame": 3273,
-      "endFrame": 3290
+      "word": "a",
+      "start": 97.68,
+      "end": 97.86,
+      "startFrame": 2930,
+      "endFrame": 2936
     },
     {
       "i": 252,
-      "word": "every",
-      "start": 109.66,
-      "end": 109.92,
-      "startFrame": 3290,
-      "endFrame": 3298
+      "word": "father",
+      "start": 97.86,
+      "end": 98.1,
+      "startFrame": 2936,
+      "endFrame": 2943
     },
     {
       "i": 253,
-      "word": "man",
-      "start": 109.92,
-      "end": 110.22,
-      "startFrame": 3298,
-      "endFrame": 3307
+      "word": "absorbs",
+      "start": 98.1,
+      "end": 98.58,
+      "startFrame": 2943,
+      "endFrame": 2957
     },
     {
       "i": 254,
-      "word": "who",
-      "start": 110.22,
-      "end": 110.46,
-      "startFrame": 3307,
-      "endFrame": 3314
+      "word": "the",
+      "start": 98.58,
+      "end": 98.8,
+      "startFrame": 2957,
+      "endFrame": 2964
     },
     {
       "i": 255,
-      "word": "carries",
-      "start": 110.46,
-      "end": 110.82,
-      "startFrame": 3314,
-      "endFrame": 3325
+      "word": "lightning",
+      "start": 98.8,
+      "end": 99.1,
+      "startFrame": 2964,
+      "endFrame": 2973
     },
     {
       "i": 256,
-      "word": "silent",
-      "start": 110.82,
-      "end": 111.24,
-      "startFrame": 3325,
-      "endFrame": 3337
+      "word": "so",
+      "start": 99.1,
+      "end": 99.4,
+      "startFrame": 2973,
+      "endFrame": 2982
     },
     {
       "i": 257,
-      "word": "burdens",
-      "start": 111.24,
-      "end": 111.56,
-      "startFrame": 3337,
-      "endFrame": 3347
+      "word": "the",
+      "start": 99.4,
+      "end": 99.56,
+      "startFrame": 2982,
+      "endFrame": 2987
     },
     {
       "i": 258,
-      "word": "without",
-      "start": 111.56,
-      "end": 111.96,
-      "startFrame": 3347,
-      "endFrame": 3359
+      "word": "storm",
+      "start": 99.56,
+      "end": 99.82,
+      "startFrame": 2987,
+      "endFrame": 2995
     },
     {
       "i": 259,
-      "word": "asking",
-      "start": 111.96,
-      "end": 112.44,
-      "startFrame": 3359,
-      "endFrame": 3373
+      "word": "never",
+      "start": 99.82,
+      "end": 100.06,
+      "startFrame": 2995,
+      "endFrame": 3002
     },
     {
       "i": 260,
-      "word": "for",
-      "start": 112.44,
-      "end": 112.7,
-      "startFrame": 3373,
-      "endFrame": 3381
+      "word": "touches",
+      "start": 100.06,
+      "end": 100.42,
+      "startFrame": 3002,
+      "endFrame": 3013
     },
     {
       "i": 261,
-      "word": "applause.",
-      "start": 112.7,
-      "end": 113.1,
-      "startFrame": 3381,
-      "endFrame": 3393
+      "word": "his",
+      "start": 100.42,
+      "end": 100.66,
+      "startFrame": 3013,
+      "endFrame": 3020
     },
     {
       "i": 262,
-      "word": "To",
-      "start": 113.92,
-      "end": 114.44,
-      "startFrame": 3418,
-      "endFrame": 3433
+      "word": "house.",
+      "start": 100.66,
+      "end": 101.0,
+      "startFrame": 3020,
+      "endFrame": 3030
     },
     {
       "i": 263,
-      "word": "every",
-      "start": 114.44,
-      "end": 114.72,
-      "startFrame": 3433,
-      "endFrame": 3442
+      "word": "He",
+      "start": 101.96,
+      "end": 102.22,
+      "startFrame": 3059,
+      "endFrame": 3067
     },
     {
       "i": 264,
-      "word": "man",
-      "start": 114.72,
-      "end": 115.02,
-      "startFrame": 3442,
-      "endFrame": 3451
+      "word": "cries",
+      "start": 102.22,
+      "end": 102.5,
+      "startFrame": 3067,
+      "endFrame": 3075
     },
     {
       "i": 265,
-      "word": "who",
-      "start": 115.02,
-      "end": 115.22,
-      "startFrame": 3451,
-      "endFrame": 3457
+      "word": "only",
+      "start": 102.5,
+      "end": 102.84,
+      "startFrame": 3075,
+      "endFrame": 3085
     },
     {
       "i": 266,
-      "word": "builds",
-      "start": 115.22,
-      "end": 115.48,
-      "startFrame": 3457,
-      "endFrame": 3464
+      "word": "when",
+      "start": 102.84,
+      "end": 103.08,
+      "startFrame": 3085,
+      "endFrame": 3092
     },
     {
       "i": 267,
-      "word": "a",
-      "start": 115.48,
-      "end": 115.68,
-      "startFrame": 3464,
-      "endFrame": 3470
+      "word": "everyone",
+      "start": 103.08,
+      "end": 103.34,
+      "startFrame": 3092,
+      "endFrame": 3100
     },
     {
       "i": 268,
-      "word": "shelter",
-      "start": 115.68,
-      "end": 115.96,
-      "startFrame": 3470,
-      "endFrame": 3479
+      "word": "else",
+      "start": 103.34,
+      "end": 103.66,
+      "startFrame": 3100,
+      "endFrame": 3110
     },
     {
       "i": 269,
-      "word": "for",
-      "start": 115.96,
+      "word": "is",
+      "start": 103.66,
+      "end": 103.86,
+      "startFrame": 3110,
+      "endFrame": 3116
+    },
+    {
+      "i": 270,
+      "word": "asleep,",
+      "start": 103.86,
+      "end": 104.24,
+      "startFrame": 3116,
+      "endFrame": 3127
+    },
+    {
+      "i": 271,
+      "word": "and",
+      "start": 104.52,
+      "end": 104.68,
+      "startFrame": 3136,
+      "endFrame": 3140
+    },
+    {
+      "i": 272,
+      "word": "by",
+      "start": 104.68,
+      "end": 104.84,
+      "startFrame": 3140,
+      "endFrame": 3145
+    },
+    {
+      "i": 273,
+      "word": "sunrise,",
+      "start": 104.84,
+      "end": 105.2,
+      "startFrame": 3145,
+      "endFrame": 3156
+    },
+    {
+      "i": 274,
+      "word": "the",
+      "start": 105.76,
+      "end": 105.9,
+      "startFrame": 3173,
+      "endFrame": 3177
+    },
+    {
+      "i": 275,
+      "word": "armor",
+      "start": 105.9,
+      "end": 106.16,
+      "startFrame": 3177,
+      "endFrame": 3185
+    },
+    {
+      "i": 276,
+      "word": "is",
+      "start": 106.16,
+      "end": 106.4,
+      "startFrame": 3185,
+      "endFrame": 3192
+    },
+    {
+      "i": 277,
+      "word": "right",
+      "start": 106.4,
+      "end": 106.62,
+      "startFrame": 3192,
+      "endFrame": 3199
+    },
+    {
+      "i": 278,
+      "word": "back",
+      "start": 106.62,
+      "end": 106.84,
+      "startFrame": 3199,
+      "endFrame": 3205
+    },
+    {
+      "i": 279,
+      "word": "on.",
+      "start": 106.84,
+      "end": 107.16,
+      "startFrame": 3205,
+      "endFrame": 3215
+    },
+    {
+      "i": 280,
+      "word": "And",
+      "start": 108.08,
+      "end": 108.3,
+      "startFrame": 3242,
+      "endFrame": 3249
+    },
+    {
+      "i": 281,
+      "word": "then,",
+      "start": 108.3,
+      "end": 108.58,
+      "startFrame": 3249,
+      "endFrame": 3257
+    },
+    {
+      "i": 282,
+      "word": "the",
+      "start": 108.88,
+      "end": 108.98,
+      "startFrame": 3266,
+      "endFrame": 3269
+    },
+    {
+      "i": 283,
+      "word": "rush",
+      "start": 108.98,
+      "end": 109.24,
+      "startFrame": 3269,
+      "endFrame": 3277
+    },
+    {
+      "i": 284,
+      "word": "slows",
+      "start": 109.24,
+      "end": 109.54,
+      "startFrame": 3277,
+      "endFrame": 3286
+    },
+    {
+      "i": 285,
+      "word": "down.",
+      "start": 109.54,
+      "end": 109.96,
+      "startFrame": 3286,
+      "endFrame": 3299
+    },
+    {
+      "i": 286,
+      "word": "He",
+      "start": 110.92,
+      "end": 111.14,
+      "startFrame": 3328,
+      "endFrame": 3334
+    },
+    {
+      "i": 287,
+      "word": "sits",
+      "start": 111.14,
+      "end": 111.36,
+      "startFrame": 3334,
+      "endFrame": 3341
+    },
+    {
+      "i": 288,
+      "word": "on",
+      "start": 111.36,
+      "end": 111.56,
+      "startFrame": 3341,
+      "endFrame": 3347
+    },
+    {
+      "i": 289,
+      "word": "the",
+      "start": 111.56,
+      "end": 111.66,
+      "startFrame": 3347,
+      "endFrame": 3350
+    },
+    {
+      "i": 290,
+      "word": "porch",
+      "start": 111.66,
+      "end": 111.9,
+      "startFrame": 3350,
+      "endFrame": 3357
+    },
+    {
+      "i": 291,
+      "word": "in",
+      "start": 111.9,
+      "end": 112.12,
+      "startFrame": 3357,
+      "endFrame": 3364
+    },
+    {
+      "i": 292,
+      "word": "the",
+      "start": 112.12,
+      "end": 112.24,
+      "startFrame": 3364,
+      "endFrame": 3367
+    },
+    {
+      "i": 293,
+      "word": "autumn",
+      "start": 112.24,
+      "end": 112.46,
+      "startFrame": 3367,
+      "endFrame": 3374
+    },
+    {
+      "i": 294,
+      "word": "evening.",
+      "start": 112.46,
+      "end": 112.8,
+      "startFrame": 3374,
+      "endFrame": 3384
+    },
+    {
+      "i": 295,
+      "word": "Silver",
+      "start": 113.62,
+      "end": 114.18,
+      "startFrame": 3409,
+      "endFrame": 3425
+    },
+    {
+      "i": 296,
+      "word": "hair,",
+      "start": 114.18,
+      "end": 114.54,
+      "startFrame": 3425,
+      "endFrame": 3436
+    },
+    {
+      "i": 297,
+      "word": "hands",
+      "start": 114.82,
+      "end": 115.12,
+      "startFrame": 3445,
+      "endFrame": 3454
+    },
+    {
+      "i": 298,
+      "word": "weathered",
+      "start": 115.12,
+      "end": 115.5,
+      "startFrame": 3454,
+      "endFrame": 3465
+    },
+    {
+      "i": 299,
+      "word": "by",
+      "start": 115.5,
+      "end": 115.62,
+      "startFrame": 3465,
+      "endFrame": 3469
+    },
+    {
+      "i": 300,
+      "word": "decades",
+      "start": 115.62,
+      "end": 115.98,
+      "startFrame": 3469,
+      "endFrame": 3479
+    },
+    {
+      "i": 301,
+      "word": "of",
+      "start": 115.98,
       "end": 116.26,
       "startFrame": 3479,
       "endFrame": 3488
     },
     {
-      "i": 270,
-      "word": "others",
+      "i": 302,
+      "word": "honest",
       "start": 116.26,
-      "end": 116.6,
+      "end": 116.56,
       "startFrame": 3488,
-      "endFrame": 3498
+      "endFrame": 3497
     },
     {
-      "i": 271,
-      "word": "while",
-      "start": 116.6,
+      "i": 303,
+      "word": "toil.",
+      "start": 116.56,
       "end": 116.92,
-      "startFrame": 3498,
+      "startFrame": 3497,
       "endFrame": 3508
     },
     {
-      "i": 272,
-      "word": "standing",
-      "start": 116.92,
-      "end": 117.32,
-      "startFrame": 3508,
-      "endFrame": 3520
+      "i": 304,
+      "word": "He",
+      "start": 117.94,
+      "end": 118.1,
+      "startFrame": 3538,
+      "endFrame": 3543
     },
     {
-      "i": 273,
-      "word": "in",
-      "start": 117.32,
-      "end": 117.5,
-      "startFrame": 3520,
-      "endFrame": 3525
+      "i": 305,
+      "word": "looks",
+      "start": 118.1,
+      "end": 118.32,
+      "startFrame": 3543,
+      "endFrame": 3550
     },
     {
-      "i": 274,
+      "i": 306,
+      "word": "across",
+      "start": 118.32,
+      "end": 118.58,
+      "startFrame": 3550,
+      "endFrame": 3557
+    },
+    {
+      "i": 307,
       "word": "the",
-      "start": 117.5,
-      "end": 117.6,
-      "startFrame": 3525,
-      "endFrame": 3528
+      "start": 118.58,
+      "end": 118.88,
+      "startFrame": 3557,
+      "endFrame": 3566
     },
     {
-      "i": 275,
-      "word": "storm.",
-      "start": 117.6,
-      "end": 117.92,
-      "startFrame": 3528,
-      "endFrame": 3538
-    },
-    {
-      "i": 276,
-      "word": "You",
-      "start": 119.02,
-      "end": 119.14,
-      "startFrame": 3571,
+      "i": 308,
+      "word": "lawn",
+      "start": 118.88,
+      "end": 119.12,
+      "startFrame": 3566,
       "endFrame": 3574
     },
     {
-      "i": 277,
-      "word": "don't",
-      "start": 119.14,
+      "i": 309,
+      "word": "and",
+      "start": 119.12,
       "end": 119.34,
       "startFrame": 3574,
       "endFrame": 3580
     },
     {
-      "i": 278,
-      "word": "have",
+      "i": 310,
+      "word": "watches",
       "start": 119.34,
-      "end": 119.46,
+      "end": 119.66,
       "startFrame": 3580,
-      "endFrame": 3584
+      "endFrame": 3590
     },
     {
-      "i": 279,
-      "word": "to",
-      "start": 119.46,
-      "end": 119.6,
-      "startFrame": 3584,
-      "endFrame": 3588
+      "i": 311,
+      "word": "his",
+      "start": 119.66,
+      "end": 119.92,
+      "startFrame": 3590,
+      "endFrame": 3598
     },
     {
-      "i": 280,
-      "word": "carry",
-      "start": 119.6,
-      "end": 119.88,
-      "startFrame": 3588,
-      "endFrame": 3596
+      "i": 312,
+      "word": "children",
+      "start": 119.92,
+      "end": 120.26,
+      "startFrame": 3598,
+      "endFrame": 3608
     },
     {
-      "i": 281,
+      "i": 313,
+      "word": "and",
+      "start": 120.26,
+      "end": 120.46,
+      "startFrame": 3608,
+      "endFrame": 3614
+    },
+    {
+      "i": 314,
+      "word": "grandchildren",
+      "start": 120.46,
+      "end": 120.8,
+      "startFrame": 3614,
+      "endFrame": 3624
+    },
+    {
+      "i": 315,
+      "word": "laughing",
+      "start": 120.8,
+      "end": 121.34,
+      "startFrame": 3624,
+      "endFrame": 3640
+    },
+    {
+      "i": 316,
+      "word": "in",
+      "start": 121.34,
+      "end": 121.58,
+      "startFrame": 3640,
+      "endFrame": 3647
+    },
+    {
+      "i": 317,
       "word": "the",
-      "start": 119.88,
-      "end": 120.06,
-      "startFrame": 3596,
-      "endFrame": 3602
+      "start": 121.58,
+      "end": 121.66,
+      "startFrame": 3647,
+      "endFrame": 3650
     },
     {
-      "i": 282,
-      "word": "whole",
-      "start": 120.06,
-      "end": 120.34,
-      "startFrame": 3602,
-      "endFrame": 3610
+      "i": 318,
+      "word": "home",
+      "start": 121.66,
+      "end": 121.9,
+      "startFrame": 3650,
+      "endFrame": 3657
     },
     {
-      "i": 283,
-      "word": "world",
-      "start": 120.34,
-      "end": 120.68,
-      "startFrame": 3610,
-      "endFrame": 3620
+      "i": 319,
+      "word": "he",
+      "start": 121.9,
+      "end": 122.06,
+      "startFrame": 3657,
+      "endFrame": 3662
     },
     {
-      "i": 284,
-      "word": "alone.",
-      "start": 120.68,
-      "end": 121.0,
-      "startFrame": 3620,
-      "endFrame": 3630
-    },
-    {
-      "i": 285,
-      "word": "It's",
+      "i": 320,
+      "word": "built",
       "start": 122.06,
-      "end": 122.36,
+      "end": 122.24,
       "startFrame": 3662,
-      "endFrame": 3671
+      "endFrame": 3667
     },
     {
-      "i": 286,
-      "word": "okay",
-      "start": 122.36,
+      "i": 321,
+      "word": "stone",
+      "start": 122.24,
       "end": 122.6,
-      "startFrame": 3671,
+      "startFrame": 3667,
       "endFrame": 3678
     },
     {
-      "i": 287,
-      "word": "to",
+      "i": 322,
+      "word": "by",
       "start": 122.6,
-      "end": 122.82,
+      "end": 122.84,
       "startFrame": 3678,
       "endFrame": 3685
     },
     {
-      "i": 288,
-      "word": "feel.",
-      "start": 122.82,
-      "end": 123.1,
+      "i": 323,
+      "word": "stone.",
+      "start": 122.84,
+      "end": 123.16,
       "startFrame": 3685,
-      "endFrame": 3693
+      "endFrame": 3695
     },
     {
-      "i": 289,
-      "word": "It's",
-      "start": 124.16,
-      "end": 124.46,
-      "startFrame": 3725,
-      "endFrame": 3734
+      "i": 324,
+      "word": "There",
+      "start": 124.2,
+      "end": 124.38,
+      "startFrame": 3726,
+      "endFrame": 3731
     },
     {
-      "i": 290,
-      "word": "okay",
-      "start": 124.46,
-      "end": 124.74,
-      "startFrame": 3734,
-      "endFrame": 3742
+      "i": 325,
+      "word": "are",
+      "start": 124.38,
+      "end": 124.5,
+      "startFrame": 3731,
+      "endFrame": 3735
     },
     {
-      "i": 291,
-      "word": "to",
-      "start": 124.74,
-      "end": 124.96,
-      "startFrame": 3742,
-      "endFrame": 3749
+      "i": 326,
+      "word": "no",
+      "start": 124.5,
+      "end": 124.68,
+      "startFrame": 3735,
+      "endFrame": 3740
     },
     {
-      "i": 292,
-      "word": "rest.",
-      "start": 124.96,
-      "end": 125.3,
-      "startFrame": 3749,
-      "endFrame": 3759
+      "i": 327,
+      "word": "statues",
+      "start": 124.68,
+      "end": 125.02,
+      "startFrame": 3740,
+      "endFrame": 3751
     },
     {
-      "i": 293,
-      "word": "It's",
-      "start": 126.38,
-      "end": 126.64,
-      "startFrame": 3791,
-      "endFrame": 3799
+      "i": 328,
+      "word": "built",
+      "start": 125.02,
+      "end": 125.42,
+      "startFrame": 3751,
+      "endFrame": 3763
     },
     {
-      "i": 294,
-      "word": "okay",
-      "start": 126.64,
-      "end": 126.9,
-      "startFrame": 3799,
-      "endFrame": 3807
-    },
-    {
-      "i": 295,
-      "word": "to",
-      "start": 126.9,
-      "end": 127.1,
-      "startFrame": 3807,
-      "endFrame": 3813
-    },
-    {
-      "i": 296,
-      "word": "ask",
-      "start": 127.1,
-      "end": 127.4,
-      "startFrame": 3813,
-      "endFrame": 3822
-    },
-    {
-      "i": 297,
+      "i": 329,
       "word": "for",
-      "start": 127.4,
-      "end": 127.58,
-      "startFrame": 3822,
-      "endFrame": 3827
+      "start": 125.42,
+      "end": 125.62,
+      "startFrame": 3763,
+      "endFrame": 3769
     },
     {
-      "i": 298,
-      "word": "a",
-      "start": 127.58,
-      "end": 127.74,
-      "startFrame": 3827,
-      "endFrame": 3832
+      "i": 330,
+      "word": "him",
+      "start": 125.62,
+      "end": 125.76,
+      "startFrame": 3769,
+      "endFrame": 3773
     },
     {
-      "i": 299,
-      "word": "hand.",
-      "start": 127.74,
-      "end": 128.0,
-      "startFrame": 3832,
-      "endFrame": 3840
+      "i": 331,
+      "word": "in",
+      "start": 125.76,
+      "end": 125.86,
+      "startFrame": 3773,
+      "endFrame": 3776
     },
     {
-      "i": 300,
-      "word": "Today,",
-      "start": 129.02,
-      "end": 129.38,
-      "startFrame": 3871,
-      "endFrame": 3881
+      "i": 332,
+      "word": "the",
+      "start": 125.86,
+      "end": 126.0,
+      "startFrame": 3776,
+      "endFrame": 3780
     },
     {
-      "i": 301,
-      "word": "we",
-      "start": 129.78,
-      "end": 129.94,
-      "startFrame": 3893,
-      "endFrame": 3898
+      "i": 333,
+      "word": "city",
+      "start": 126.0,
+      "end": 126.16,
+      "startFrame": 3780,
+      "endFrame": 3785
     },
     {
-      "i": 302,
-      "word": "see",
-      "start": 129.94,
-      "end": 130.22,
-      "startFrame": 3898,
-      "endFrame": 3907
+      "i": 334,
+      "word": "square.",
+      "start": 126.16,
+      "end": 126.48,
+      "startFrame": 3785,
+      "endFrame": 3794
     },
     {
-      "i": 303,
-      "word": "you,",
-      "start": 130.22,
+      "i": 335,
+      "word": "No",
+      "start": 127.34,
+      "end": 127.78,
+      "startFrame": 3820,
+      "endFrame": 3833
+    },
+    {
+      "i": 336,
+      "word": "parades",
+      "start": 127.78,
+      "end": 128.24,
+      "startFrame": 3833,
+      "endFrame": 3847
+    },
+    {
+      "i": 337,
+      "word": "in",
+      "start": 128.24,
+      "end": 128.44,
+      "startFrame": 3847,
+      "endFrame": 3853
+    },
+    {
+      "i": 338,
+      "word": "his",
+      "start": 128.44,
+      "end": 128.56,
+      "startFrame": 3853,
+      "endFrame": 3857
+    },
+    {
+      "i": 339,
+      "word": "name.",
+      "start": 128.56,
+      "end": 128.84,
+      "startFrame": 3857,
+      "endFrame": 3865
+    },
+    {
+      "i": 340,
+      "word": "His",
+      "start": 129.86,
+      "end": 130.04,
+      "startFrame": 3896,
+      "endFrame": 3901
+    },
+    {
+      "i": 341,
+      "word": "monument",
+      "start": 130.04,
       "end": 130.42,
-      "startFrame": 3907,
+      "startFrame": 3901,
       "endFrame": 3913
     },
     {
-      "i": 304,
-      "word": "we",
-      "start": 130.7,
-      "end": 130.8,
-      "startFrame": 3921,
-      "endFrame": 3924
+      "i": 342,
+      "word": "is",
+      "start": 130.42,
+      "end": 130.68,
+      "startFrame": 3913,
+      "endFrame": 3920
     },
     {
-      "i": 305,
-      "word": "appreciate",
-      "start": 130.8,
-      "end": 131.22,
-      "startFrame": 3924,
-      "endFrame": 3937
+      "i": 343,
+      "word": "living",
+      "start": 130.68,
+      "end": 130.88,
+      "startFrame": 3920,
+      "endFrame": 3926
     },
     {
-      "i": 306,
-      "word": "you,",
-      "start": 131.22,
-      "end": 131.64,
-      "startFrame": 3937,
-      "endFrame": 3949
+      "i": 344,
+      "word": "right",
+      "start": 130.88,
+      "end": 131.18,
+      "startFrame": 3926,
+      "endFrame": 3935
     },
     {
-      "i": 307,
-      "word": "and",
-      "start": 131.92,
-      "end": 132.02,
-      "startFrame": 3958,
-      "endFrame": 3961
+      "i": 345,
+      "word": "in",
+      "start": 131.18,
+      "end": 131.36,
+      "startFrame": 3935,
+      "endFrame": 3941
     },
     {
-      "i": 308,
-      "word": "we",
-      "start": 132.02,
-      "end": 132.18,
-      "startFrame": 3961,
-      "endFrame": 3965
+      "i": 346,
+      "word": "front",
+      "start": 131.36,
+      "end": 131.52,
+      "startFrame": 3941,
+      "endFrame": 3946
     },
     {
-      "i": 309,
-      "word": "honor",
-      "start": 132.18,
-      "end": 132.42,
-      "startFrame": 3965,
-      "endFrame": 3973
+      "i": 347,
+      "word": "of",
+      "start": 131.52,
+      "end": 131.68,
+      "startFrame": 3946,
+      "endFrame": 3950
     },
     {
-      "i": 310,
-      "word": "you.",
-      "start": 132.42,
-      "end": 132.72,
-      "startFrame": 3973,
-      "endFrame": 3982
+      "i": 348,
+      "word": "him,",
+      "start": 131.68,
+      "end": 131.84,
+      "startFrame": 3950,
+      "endFrame": 3955
     },
     {
-      "i": 311,
-      "word": "Happy",
-      "start": 133.74,
-      "end": 134.0,
+      "i": 349,
+      "word": "a",
+      "start": 132.08,
+      "end": 132.22,
+      "startFrame": 3962,
+      "endFrame": 3967
+    },
+    {
+      "i": 350,
+      "word": "family",
+      "start": 132.22,
+      "end": 132.52,
+      "startFrame": 3967,
+      "endFrame": 3976
+    },
+    {
+      "i": 351,
+      "word": "that",
+      "start": 132.52,
+      "end": 132.78,
+      "startFrame": 3976,
+      "endFrame": 3983
+    },
+    {
+      "i": 352,
+      "word": "was",
+      "start": 132.78,
+      "end": 132.94,
+      "startFrame": 3983,
+      "endFrame": 3988
+    },
+    {
+      "i": 353,
+      "word": "loved,",
+      "start": 132.94,
+      "end": 133.34,
+      "startFrame": 3988,
+      "endFrame": 4000
+    },
+    {
+      "i": 354,
+      "word": "protected,",
+      "start": 133.72,
+      "end": 134.02,
       "startFrame": 4012,
-      "endFrame": 4020
+      "endFrame": 4021
     },
     {
-      "i": 312,
-      "word": "International",
-      "start": 134.0,
+      "i": 355,
+      "word": "and",
+      "start": 134.48,
       "end": 134.56,
-      "startFrame": 4020,
+      "startFrame": 4034,
       "endFrame": 4037
     },
     {
-      "i": 313,
-      "word": "Men's",
+      "i": 356,
+      "word": "safe.",
       "start": 134.56,
-      "end": 135.14,
+      "end": 134.9,
       "startFrame": 4037,
-      "endFrame": 4054
+      "endFrame": 4047
     },
     {
-      "i": 314,
+      "i": 357,
+      "word": "To",
+      "start": 135.84,
+      "end": 136.06,
+      "startFrame": 4075,
+      "endFrame": 4082
+    },
+    {
+      "i": 358,
+      "word": "the",
+      "start": 136.06,
+      "end": 136.18,
+      "startFrame": 4082,
+      "endFrame": 4085
+    },
+    {
+      "i": 359,
+      "word": "boys",
+      "start": 136.18,
+      "end": 136.46,
+      "startFrame": 4085,
+      "endFrame": 4094
+    },
+    {
+      "i": 360,
+      "word": "learning",
+      "start": 136.46,
+      "end": 136.78,
+      "startFrame": 4094,
+      "endFrame": 4103
+    },
+    {
+      "i": 361,
+      "word": "to",
+      "start": 136.78,
+      "end": 137.02,
+      "startFrame": 4103,
+      "endFrame": 4111
+    },
+    {
+      "i": 362,
+      "word": "be",
+      "start": 137.02,
+      "end": 137.12,
+      "startFrame": 4111,
+      "endFrame": 4114
+    },
+    {
+      "i": 363,
+      "word": "brave.",
+      "start": 137.12,
+      "end": 137.4,
+      "startFrame": 4114,
+      "endFrame": 4122
+    },
+    {
+      "i": 364,
+      "word": "To",
+      "start": 138.42,
+      "end": 138.66,
+      "startFrame": 4153,
+      "endFrame": 4160
+    },
+    {
+      "i": 365,
+      "word": "the",
+      "start": 138.66,
+      "end": 138.78,
+      "startFrame": 4160,
+      "endFrame": 4163
+    },
+    {
+      "i": 366,
+      "word": "young",
+      "start": 138.78,
+      "end": 139.0,
+      "startFrame": 4163,
+      "endFrame": 4170
+    },
+    {
+      "i": 367,
+      "word": "men",
+      "start": 139.0,
+      "end": 139.18,
+      "startFrame": 4170,
+      "endFrame": 4175
+    },
+    {
+      "i": 368,
+      "word": "fighting",
+      "start": 139.18,
+      "end": 139.52,
+      "startFrame": 4175,
+      "endFrame": 4186
+    },
+    {
+      "i": 369,
+      "word": "battles",
+      "start": 139.52,
+      "end": 140.02,
+      "startFrame": 4186,
+      "endFrame": 4201
+    },
+    {
+      "i": 370,
+      "word": "nobody",
+      "start": 140.02,
+      "end": 140.34,
+      "startFrame": 4201,
+      "endFrame": 4210
+    },
+    {
+      "i": 371,
+      "word": "talks",
+      "start": 140.34,
+      "end": 140.72,
+      "startFrame": 4210,
+      "endFrame": 4222
+    },
+    {
+      "i": 372,
+      "word": "about.",
+      "start": 140.72,
+      "end": 141.08,
+      "startFrame": 4222,
+      "endFrame": 4232
+    },
+    {
+      "i": 373,
+      "word": "To",
+      "start": 141.7,
+      "end": 142.22,
+      "startFrame": 4251,
+      "endFrame": 4267
+    },
+    {
+      "i": 374,
+      "word": "the",
+      "start": 142.22,
+      "end": 142.36,
+      "startFrame": 4267,
+      "endFrame": 4271
+    },
+    {
+      "i": 375,
+      "word": "fathers",
+      "start": 142.36,
+      "end": 142.66,
+      "startFrame": 4271,
+      "endFrame": 4280
+    },
+    {
+      "i": 376,
+      "word": "working",
+      "start": 142.66,
+      "end": 143.02,
+      "startFrame": 4280,
+      "endFrame": 4291
+    },
+    {
+      "i": 377,
+      "word": "12",
+      "start": 143.02,
+      "end": 143.34,
+      "startFrame": 4291,
+      "endFrame": 4300
+    },
+    {
+      "i": 378,
+      "word": "-hour",
+      "start": 143.34,
+      "end": 143.64,
+      "startFrame": 4300,
+      "endFrame": 4309
+    },
+    {
+      "i": 379,
+      "word": "shifts",
+      "start": 143.64,
+      "end": 144.0,
+      "startFrame": 4309,
+      "endFrame": 4320
+    },
+    {
+      "i": 380,
+      "word": "with",
+      "start": 144.0,
+      "end": 144.28,
+      "startFrame": 4320,
+      "endFrame": 4328
+    },
+    {
+      "i": 381,
+      "word": "a",
+      "start": 144.28,
+      "end": 144.4,
+      "startFrame": 4328,
+      "endFrame": 4332
+    },
+    {
+      "i": 382,
+      "word": "smile",
+      "start": 144.4,
+      "end": 144.72,
+      "startFrame": 4332,
+      "endFrame": 4342
+    },
+    {
+      "i": 383,
+      "word": "on",
+      "start": 144.72,
+      "end": 144.94,
+      "startFrame": 4342,
+      "endFrame": 4348
+    },
+    {
+      "i": 384,
+      "word": "their",
+      "start": 144.94,
+      "end": 145.08,
+      "startFrame": 4348,
+      "endFrame": 4352
+    },
+    {
+      "i": 385,
+      "word": "faces.",
+      "start": 145.08,
+      "end": 145.4,
+      "startFrame": 4352,
+      "endFrame": 4362
+    },
+    {
+      "i": 386,
+      "word": "And",
+      "start": 146.5,
+      "end": 146.68,
+      "startFrame": 4395,
+      "endFrame": 4400
+    },
+    {
+      "i": 387,
+      "word": "to",
+      "start": 146.68,
+      "end": 146.82,
+      "startFrame": 4400,
+      "endFrame": 4405
+    },
+    {
+      "i": 388,
+      "word": "every",
+      "start": 146.82,
+      "end": 147.08,
+      "startFrame": 4405,
+      "endFrame": 4412
+    },
+    {
+      "i": 389,
+      "word": "man",
+      "start": 147.08,
+      "end": 147.34,
+      "startFrame": 4412,
+      "endFrame": 4420
+    },
+    {
+      "i": 390,
+      "word": "who",
+      "start": 147.34,
+      "end": 147.56,
+      "startFrame": 4420,
+      "endFrame": 4427
+    },
+    {
+      "i": 391,
+      "word": "built",
+      "start": 147.56,
+      "end": 147.78,
+      "startFrame": 4427,
+      "endFrame": 4433
+    },
+    {
+      "i": 392,
+      "word": "a",
+      "start": 147.78,
+      "end": 147.92,
+      "startFrame": 4433,
+      "endFrame": 4438
+    },
+    {
+      "i": 393,
+      "word": "shelter",
+      "start": 147.92,
+      "end": 148.2,
+      "startFrame": 4438,
+      "endFrame": 4446
+    },
+    {
+      "i": 394,
+      "word": "for",
+      "start": 148.2,
+      "end": 148.46,
+      "startFrame": 4446,
+      "endFrame": 4454
+    },
+    {
+      "i": 395,
+      "word": "others",
+      "start": 148.46,
+      "end": 148.74,
+      "startFrame": 4454,
+      "endFrame": 4462
+    },
+    {
+      "i": 396,
+      "word": "while",
+      "start": 148.74,
+      "end": 149.02,
+      "startFrame": 4462,
+      "endFrame": 4471
+    },
+    {
+      "i": 397,
+      "word": "standing",
+      "start": 149.02,
+      "end": 149.42,
+      "startFrame": 4471,
+      "endFrame": 4483
+    },
+    {
+      "i": 398,
+      "word": "in",
+      "start": 149.42,
+      "end": 149.58,
+      "startFrame": 4483,
+      "endFrame": 4487
+    },
+    {
+      "i": 399,
+      "word": "the",
+      "start": 149.58,
+      "end": 149.68,
+      "startFrame": 4487,
+      "endFrame": 4490
+    },
+    {
+      "i": 400,
+      "word": "pouring",
+      "start": 149.68,
+      "end": 149.92,
+      "startFrame": 4490,
+      "endFrame": 4498
+    },
+    {
+      "i": 401,
+      "word": "rain,",
+      "start": 149.92,
+      "end": 150.28,
+      "startFrame": 4498,
+      "endFrame": 4508
+    },
+    {
+      "i": 402,
+      "word": "you",
+      "start": 150.72,
+      "end": 150.8,
+      "startFrame": 4522,
+      "endFrame": 4524
+    },
+    {
+      "i": 403,
+      "word": "don't",
+      "start": 150.8,
+      "end": 151.0,
+      "startFrame": 4524,
+      "endFrame": 4530
+    },
+    {
+      "i": 404,
+      "word": "have",
+      "start": 151.0,
+      "end": 151.12,
+      "startFrame": 4530,
+      "endFrame": 4534
+    },
+    {
+      "i": 405,
+      "word": "to",
+      "start": 151.12,
+      "end": 151.24,
+      "startFrame": 4534,
+      "endFrame": 4537
+    },
+    {
+      "i": 406,
+      "word": "carry",
+      "start": 151.24,
+      "end": 151.52,
+      "startFrame": 4537,
+      "endFrame": 4546
+    },
+    {
+      "i": 407,
+      "word": "the",
+      "start": 151.52,
+      "end": 151.68,
+      "startFrame": 4546,
+      "endFrame": 4550
+    },
+    {
+      "i": 408,
+      "word": "whole",
+      "start": 151.68,
+      "end": 151.92,
+      "startFrame": 4550,
+      "endFrame": 4558
+    },
+    {
+      "i": 409,
+      "word": "world",
+      "start": 151.92,
+      "end": 152.28,
+      "startFrame": 4558,
+      "endFrame": 4568
+    },
+    {
+      "i": 410,
+      "word": "without",
+      "start": 152.28,
+      "end": 152.52,
+      "startFrame": 4568,
+      "endFrame": 4576
+    },
+    {
+      "i": 411,
+      "word": "a",
+      "start": 152.52,
+      "end": 152.64,
+      "startFrame": 4576,
+      "endFrame": 4579
+    },
+    {
+      "i": 412,
+      "word": "word.",
+      "start": 152.64,
+      "end": 152.88,
+      "startFrame": 4579,
+      "endFrame": 4586
+    },
+    {
+      "i": 413,
+      "word": "Today,",
+      "start": 153.9,
+      "end": 154.16,
+      "startFrame": 4617,
+      "endFrame": 4625
+    },
+    {
+      "i": 414,
+      "word": "we",
+      "start": 154.56,
+      "end": 154.7,
+      "startFrame": 4637,
+      "endFrame": 4641
+    },
+    {
+      "i": 415,
+      "word": "see",
+      "start": 154.7,
+      "end": 154.92,
+      "startFrame": 4641,
+      "endFrame": 4648
+    },
+    {
+      "i": 416,
+      "word": "your",
+      "start": 154.92,
+      "end": 155.06,
+      "startFrame": 4648,
+      "endFrame": 4652
+    },
+    {
+      "i": 417,
+      "word": "sweat.",
+      "start": 155.06,
+      "end": 155.38,
+      "startFrame": 4652,
+      "endFrame": 4661
+    },
+    {
+      "i": 418,
+      "word": "We",
+      "start": 156.3,
+      "end": 156.54,
+      "startFrame": 4689,
+      "endFrame": 4696
+    },
+    {
+      "i": 419,
+      "word": "see",
+      "start": 156.54,
+      "end": 156.8,
+      "startFrame": 4696,
+      "endFrame": 4704
+    },
+    {
+      "i": 420,
+      "word": "your",
+      "start": 156.8,
+      "end": 156.94,
+      "startFrame": 4704,
+      "endFrame": 4708
+    },
+    {
+      "i": 421,
+      "word": "sacrifices.",
+      "start": 156.94,
+      "end": 157.48,
+      "startFrame": 4708,
+      "endFrame": 4724
+    },
+    {
+      "i": 422,
+      "word": "And",
+      "start": 158.74,
+      "end": 158.92,
+      "startFrame": 4762,
+      "endFrame": 4768
+    },
+    {
+      "i": 423,
+      "word": "we",
+      "start": 158.92,
+      "end": 159.08,
+      "startFrame": 4768,
+      "endFrame": 4772
+    },
+    {
+      "i": 424,
+      "word": "honor",
+      "start": 159.08,
+      "end": 159.34,
+      "startFrame": 4772,
+      "endFrame": 4780
+    },
+    {
+      "i": 425,
+      "word": "your",
+      "start": 159.34,
+      "end": 159.54,
+      "startFrame": 4780,
+      "endFrame": 4786
+    },
+    {
+      "i": 426,
+      "word": "heart.",
+      "start": 159.54,
+      "end": 159.82,
+      "startFrame": 4786,
+      "endFrame": 4795
+    },
+    {
+      "i": 427,
+      "word": "To",
+      "start": 160.88,
+      "end": 161.0,
+      "startFrame": 4826,
+      "endFrame": 4830
+    },
+    {
+      "i": 428,
+      "word": "every",
+      "start": 161.0,
+      "end": 161.28,
+      "startFrame": 4830,
+      "endFrame": 4838
+    },
+    {
+      "i": 429,
+      "word": "man,",
+      "start": 161.28,
+      "end": 161.62,
+      "startFrame": 4838,
+      "endFrame": 4849
+    },
+    {
+      "i": 430,
+      "word": "happy",
+      "start": 161.92,
+      "end": 162.14,
+      "startFrame": 4858,
+      "endFrame": 4864
+    },
+    {
+      "i": 431,
+      "word": "International",
+      "start": 162.14,
+      "end": 162.68,
+      "startFrame": 4864,
+      "endFrame": 4880
+    },
+    {
+      "i": 432,
+      "word": "Men's",
+      "start": 162.68,
+      "end": 163.14,
+      "startFrame": 4880,
+      "endFrame": 4894
+    },
+    {
+      "i": 433,
       "word": "Day.",
-      "start": 135.14,
-      "end": 135.32,
-      "startFrame": 4054,
-      "endFrame": 4060
+      "start": 163.14,
+      "end": 163.36,
+      "startFrame": 4894,
+      "endFrame": 4901
     }
   ],
   "segments": [
     {
       "start": 0.0,
-      "end": 5.36,
-      "text": "Every single morning, before the city even wakes up, millions of men quietly put on an"
+      "end": 3.58,
+      "text": "Nobody warns a little boy about the exact day his childhood ends."
     },
     {
-      "start": 5.36,
-      "end": 6.52,
-      "text": "invisible suit of armor."
+      "start": 4.44,
+      "end": 6.72,
+      "text": "At seven years old, life is simple."
     },
     {
-      "start": 7.46,
-      "end": 12.0,
-      "text": "They step out into the rush, a son, a brother, a father, a provider."
+      "start": 7.7,
+      "end": 9.4,
+      "text": "Scraped knees are his only scars."
     },
     {
-      "start": 13.12,
-      "end": 16.06,
-      "text": "Their shoulders might be heavy, but their backs stay straight."
+      "start": 10.52,
+      "end": 16.3,
+      "text": "A cardboard box is a spaceship, and his only mission is chasing paper airplanes until the streetlights flicker on."
     },
     {
-      "start": 16.88,
-      "end": 21.74,
-      "text": "Because from the time they are little boys, they are taught one unspoken rule, be the"
+      "start": 17.3,
+      "end": 18.72,
+      "text": "He doesn't know what rent is."
     },
     {
-      "start": 21.74,
-      "end": 22.92,
-      "text": "pillar that never bends."
+      "start": 19.62,
+      "end": 21.46,
+      "text": "He doesn't know what fear tastes like."
     },
     {
-      "start": 23.98,
-      "end": 26.08,
-      "text": "At the desk, deadlines stack up."
+      "start": 22.38,
+      "end": 24.84,
+      "text": "He is wild, curious, and fearless."
     },
     {
-      "start": 27.04,
-      "end": 27.76,
-      "text": "Rent is due."
+      "start": 26.02,
+      "end": 27.0,
+      "text": "Then comes 19."
     },
     {
-      "start": 28.5,
-      "end": 31.38,
-      "text": "Medical bills arrive in quiet envelopes."
+      "start": 27.0,
+      "end": 31.6,
+      "text": "And with it, a phrase that changes everything, you're a man now."
     },
     {
-      "start": 32.2,
-      "end": 35.72,
-      "text": "A message pings on his phone, beta, did you manage the payment?"
+      "start": 32.56,
+      "end": 33.52,
+      "text": "You have to be strong."
     },
     {
-      "start": 36.82,
-      "end": 41.46,
-      "text": "Without hesitating for even a second, his fingers type back, don't worry papa,"
+      "start": 34.46,
+      "end": 40.96,
+      "text": "Suddenly, playtime is replaced by midnight study lamps, competitive exams, and stacks of rejection letters."
     },
     {
-      "start": 41.9,
-      "end": 42.86,
-      "text": "saps sorted high."
+      "start": 41.98,
+      "end": 46.52,
+      "text": "For the first time, he realizes, nobody is coming to build his future for him."
     },
     {
-      "start": 43.76,
-      "end": 47.32,
-      "text": "Even when his own bank account is scraping zero, he smiles."
+      "start": 47.34,
+      "end": 49.56,
+      "text": "If he falls, there is no safety net."
     },
     {
-      "start": 48.46,
-      "end": 52.96,
-      "text": "Men learn to swallow fear until holding everything together feels like their only job."
+      "start": 50.5,
+      "end": 52.12,
+      "text": "He has to become the safety net."
     },
     {
-      "start": 53.8,
-      "end": 54.98,
-      "text": "And then comes midnight."
+      "start": 52.96,
+      "end": 55.9,
+      "text": "By 30, he learns the art of the quiet trade-off."
     },
     {
-      "start": 55.72,
-      "end": 57.6,
-      "text": "The commute finally ends."
+      "start": 56.52,
+      "end": 58.96,
+      "text": "He buys his partner the jacket she wanted."
     },
     {
-      "start": 58.62,
-      "end": 62.32,
-      "text": "He pulls into the driveway, turns off the engine, and just sits."
+      "start": 59.66,
+      "end": 61.9,
+      "text": "He gets his parents their medicine on time."
     },
     {
-      "start": 63.38,
-      "end": 68.62,
-      "text": "In that dark, quiet car, under the rainy amber streetlights, he doesn't check his phone."
+      "start": 62.72,
+      "end": 65.18,
+      "text": "He buys his daughter the doll from the store window."
     },
     {
-      "start": 69.58,
-      "end": 70.74,
-      "text": "He doesn't go inside."
+      "start": 66.18,
+      "end": 71.42,
+      "text": "And for himself, he wears the same pair of scuffed leather shoes for four straight years."
     },
     {
-      "start": 71.84,
-      "end": 72.18,
+      "start": 72.44,
+      "end": 72.76,
       "text": "Why?"
     },
     {
-      "start": 73.12,
-      "end": 76.4,
-      "text": "Because for 10 fleeting minutes, he doesn't have to be a protector."
+      "start": 73.66,
+      "end": 78.74,
+      "text": "Because seeing his family never have to look at a price tag is the only luxury he actually cares about."
     },
     {
-      "start": 77.42,
-      "end": 79.0,
-      "text": "He doesn't have to fix anything."
+      "start": 79.56,
+      "end": 81.52,
+      "text": "By 40, he becomes a shield."
     },
     {
-      "start": 79.92,
-      "end": 81.38,
-      "text": "He doesn't have to be brave."
+      "start": 82.46,
+      "end": 84.34,
+      "text": "To his children, he is invincible."
     },
     {
-      "start": 82.12,
-      "end": 84.54,
-      "text": "For 10 minutes, he is just human."
+      "start": 85.06,
+      "end": 88.54,
+      "text": "A towering giant who knows all the answers and fears nothing."
     },
     {
-      "start": 85.56,
-      "end": 87.96,
-      "text": "A gentle knock on the window breaks the silence."
+      "start": 89.42,
+      "end": 92.2,
+      "text": "They don't see him staring at hospital bills late at night."
     },
     {
-      "start": 89.16,
-      "end": 91.94,
-      "text": "It's his brother, holding two cups of warm chai."
+      "start": 93.12,
+      "end": 96.42,
+      "text": "They don't see the knot of panic in his stomach when work slows down."
     },
     {
-      "start": 92.98,
-      "end": 94.34,
-      "text": "No questions about work."
+      "start": 97.24,
+      "end": 101.0,
+      "text": "Because a father absorbs the lightning so the storm never touches his house."
     },
     {
-      "start": 95.28,
-      "end": 96.06,
-      "text": "No demands."
+      "start": 101.96,
+      "end": 107.16,
+      "text": "He cries only when everyone else is asleep, and by sunrise, the armor is right back on."
     },
     {
-      "start": 97.04,
-      "end": 98.14,
-      "text": "No expectations."
+      "start": 108.08,
+      "end": 109.96,
+      "text": "And then, the rush slows down."
     },
     {
-      "start": 99.62,
-      "end": 104.32,
-      "text": "Just a warm smile, and four simple words, to thik hai na, bye."
+      "start": 110.92,
+      "end": 112.8,
+      "text": "He sits on the porch in the autumn evening."
     },
     {
-      "start": 105.28,
-      "end": 108.48,
-      "text": "And right there, the invisible armor finally melts away."
+      "start": 113.62,
+      "end": 116.92,
+      "text": "Silver hair, hands weathered by decades of honest toil."
     },
     {
-      "start": 109.1,
-      "end": 113.1,
-      "text": "To every man who carries silent burdens without asking for applause."
+      "start": 117.94,
+      "end": 121.34,
+      "text": "He looks across the lawn and watches his children and grandchildren laughing"
     },
     {
-      "start": 113.92,
-      "end": 117.92,
-      "text": "To every man who builds a shelter for others while standing in the storm."
+      "start": 121.34,
+      "end": 123.16,
+      "text": "in the home he built stone by stone."
     },
     {
-      "start": 119.02,
-      "end": 121.0,
-      "text": "You don't have to carry the whole world alone."
+      "start": 124.2,
+      "end": 126.48,
+      "text": "There are no statues built for him in the city square."
     },
     {
-      "start": 122.06,
-      "end": 123.1,
-      "text": "It's okay to feel."
+      "start": 127.34,
+      "end": 128.84,
+      "text": "No parades in his name."
     },
     {
-      "start": 124.16,
-      "end": 125.3,
-      "text": "It's okay to rest."
+      "start": 129.86,
+      "end": 134.9,
+      "text": "His monument is living right in front of him, a family that was loved, protected, and safe."
     },
     {
-      "start": 126.38,
-      "end": 128.0,
-      "text": "It's okay to ask for a hand."
+      "start": 135.84,
+      "end": 137.4,
+      "text": "To the boys learning to be brave."
     },
     {
-      "start": 129.02,
-      "end": 132.72,
-      "text": "Today, we see you, we appreciate you, and we honor you."
+      "start": 138.42,
+      "end": 141.08,
+      "text": "To the young men fighting battles nobody talks about."
     },
     {
-      "start": 133.74,
-      "end": 135.32,
-      "text": "Happy International Men's Day."
+      "start": 141.7,
+      "end": 145.4,
+      "text": "To the fathers working 12-hour shifts with a smile on their faces."
+    },
+    {
+      "start": 146.5,
+      "end": 150.28,
+      "text": "And to every man who built a shelter for others while standing in the pouring rain,"
+    },
+    {
+      "start": 150.72,
+      "end": 152.88,
+      "text": "you don't have to carry the whole world without a word."
+    },
+    {
+      "start": 153.9,
+      "end": 155.38,
+      "text": "Today, we see your sweat."
+    },
+    {
+      "start": 156.3,
+      "end": 157.48,
+      "text": "We see your sacrifices."
+    },
+    {
+      "start": 158.74,
+      "end": 159.82,
+      "text": "And we honor your heart."
+    },
+    {
+      "start": 160.88,
+      "end": 163.36,
+      "text": "To every man, happy International Men's Day."
     }
   ]
 }

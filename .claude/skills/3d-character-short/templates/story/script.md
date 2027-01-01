@@ -7,6 +7,19 @@
 - **Hook claim (sentence 1, no setup, 10-16 words):** a person did something absurd with stakes, or "If you X, you'd Y".
 - **Visual hook (frame 0):** what is on screen while that sentence is spoken (it must literally show the claim).
 
+## Master prompt (fill first; see MASTER-PROMPT.md)
+- Niche:
+- Target audience:
+- Raw idea:
+- Reel goal: <Follow | Comment | Save>
+- Top problem and score:
+- Viral angle:
+- Text hook:
+- Verbal hook:
+- CTA:
+
+Script order: Hook, Value, Solution, CTA.
+
 ## Voice-over (exactly what is spoken)
 
 1. **Hook:** This man once burned water.
@@ -30,3 +43,22 @@
 | ... | | | | |
 
 - [ ] Script approved (date / by):
+
+## Craft card
+- Viewer and why they care:
+- Feeling, and the moment they recognise:
+- Hook options (3):
+  1.
+  2.
+  3.
+- Chosen hook:
+- Open question:
+- Answered at line:
+- Conflict or obstacle:
+- Pattern changes (time or line: what changes):
+- Viewer takes away:
+- Differs from existing videos and our last two films by:
+- Description adds:
+- OWNER LINE:
+- [ ] Pacing watch-through done
+- [ ] Owner watched the finished film

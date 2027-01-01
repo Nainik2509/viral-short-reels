@@ -1,5 +1,7 @@
 # 🕐 Posting Timing Guide — Instagram Reels & YouTube Shorts
 
+> **2026-12-05:** posting time is not a growth lever (see `~/Documents/Nainik/Nainik2509/Projects/claude-shorts-animation-refined/claude-animated-shorts-main/GROWTH-RULES.md`). The channel keeps 18:00 and 20:00 IST as a habit. Do not spend effort tuning slots from the tables below.
+
 *Researched 19 Nov 2026. Three answers in one place: **India (IST)**, **Global (local-time)**, and **Whole-world overlap (UTC)**.*
 
 ---

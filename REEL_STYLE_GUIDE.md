@@ -1,4 +1,9 @@
 # 📱 Reusable Viral Reel & Short Style Guide
+
+> **2026-12-05:** for @DoodleStoryTalesOfficial read `~/Documents/Nainik/Nainik2509/Projects/claude-shorts-animation-refined/claude-animated-shorts-main/GROWTH-RULES.md` first. It wins on topic, hook, ending, packaging and publishing.
+> Every new story starts with `MASTER-PROMPT.md`.
+> Every script uses `~/Documents/Nainik/Nainik2509/Projects/claude-shorts-animation-refined/claude-animated-shorts-main/CRAFT-CARD.md`.
+
 *Reverse-engineered from top-performing reference reels in Viral Reel Studio*
 
 ---
@@ -78,7 +83,7 @@ Style: ViralDefault,Montserrat,22,&H00FFFFFF,&H000000FF,&H00000000,&H80000000,-1
 
 ---
 
-## 3. 🎬 Motion Graphics & UI Badges (Hyperframes Components)
+## 3. 🎬 Motion Graphics & UI Badges
 
 In *Canteen Offer*, motion graphics anchor the entire video through **reusable on-screen UI components**.
 

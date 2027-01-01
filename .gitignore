@@ -19,7 +19,7 @@ __pycache__/
 .vscode/
 *.swp
 
-# ───────────── Agent skills (reinstall: see README → Setup) ─────────────
+# ───────────── Agent skills (installed tooling, not our code) ─────────────
 # Versions are pinned in skills-lock.json
 .agents/
 .claude/skills/*
@@ -48,18 +48,13 @@ References/*
 !References/.gitkeep
 style reference/*
 !style reference/.gitkeep
-Exports/*
-!Exports/.gitkeep
 
-# ───────────── Legacy export folder: keep metadata/SRT/thumbnails, not video/audio/frames ─────────────
+# ───────────── Export folder: keep metadata/SRT/thumbnails, not video/audio/frames ─────────────
 export/**/preview_frame_*
-export/**/hyperframes_raw*
+export/**/work/
 
 # ───────────── Render / tool scratch ─────────────
 out/
 .remotion/
 *.log
-motion_graphics/**/.hyperframes/
-motion_graphics/**/renders/
-motion_graphics/**/node_modules/
 *.tmp

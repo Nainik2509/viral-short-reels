@@ -108,7 +108,7 @@ async def generate_edge_voiceover(text: str, voice: str, rate: str, pitch: str, 
             async for chunk in communicate.stream():
                 if chunk["type"] == "audio":
                     file.write(chunk["data"])
-                elif chunk["type"] == "WordBoundary":
+                elif chunk["type"] in ("WordBoundary", "SentenceBoundary"):
                     sub_maker.feed(chunk)
         
         with open(subtitle_path, "w", encoding="utf-8") as file:
